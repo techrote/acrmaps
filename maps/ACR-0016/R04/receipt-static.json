@@ -1,0 +1,23 @@
+{
+  "parent": "20338aaf570c14343920377603eb0faa0d99897649e255b2df7e5a38b89d7553",
+  "candidate": "75ca3e1467a37d316f9ef4cde7661937d7d123d004683739c9cbebebea0b4e6f",
+  "changed_play_cells": 7304,
+  "outside_zones_byte_equal": true,
+  "zones": [
+    [
+      1100,
+      575,
+      94,
+      74
+    ],
+    [
+      1360,
+      575,
+      94,
+      74
+    ]
+  ],
+  "sealed_stock_per_chamber": 960,
+  "aerogel_per_chamber": 984,
+  "native_qualified": false
+}
