@@ -1,0 +1,79 @@
+{
+  "cast": {
+    "cured_mortar": 0,
+    "dry_filled_slots": 0,
+    "dry_grout": 13,
+    "dry_mortar": 50,
+    "filled_slots": 19,
+    "gate": 0,
+    "tick": 150,
+    "water_below": 1207,
+    "water_receiver": 36,
+    "water_reservoir": 0,
+    "wet_grout": 1,
+    "wet_mortar": 56
+  },
+  "extent": [
+    1536,
+    768
+  ],
+  "initial": {
+    "cured_mortar": 0,
+    "dry_filled_slots": 0,
+    "dry_grout": 13,
+    "dry_mortar": 50,
+    "filled_slots": 0,
+    "gate": 248,
+    "tick": 0,
+    "water_below": 0,
+    "water_receiver": 0,
+    "water_reservoir": 1120,
+    "wet_grout": 20,
+    "wet_mortar": 56
+  },
+  "passed": false,
+  "received": {
+    "cured_mortar": 0,
+    "dry_filled_slots": 0,
+    "dry_grout": 13,
+    "dry_mortar": 50,
+    "filled_slots": 19,
+    "gate": 0,
+    "tick": 400,
+    "water_below": 1281,
+    "water_receiver": 461,
+    "water_reservoir": 0,
+    "wet_grout": 1,
+    "wet_mortar": 56
+  },
+  "renderer": "headless",
+  "reset": {
+    "cured_mortar": 0,
+    "dry_filled_slots": 0,
+    "dry_grout": 13,
+    "dry_mortar": 50,
+    "filled_slots": 0,
+    "gate": 248,
+    "tick": 0,
+    "water_below": 0,
+    "water_receiver": 0,
+    "water_reservoir": 1120,
+    "wet_grout": 20,
+    "wet_mortar": 56
+  },
+  "sealed": {
+    "cured_mortar": 0,
+    "dry_filled_slots": 0,
+    "dry_grout": 13,
+    "dry_mortar": 50,
+    "filled_slots": 0,
+    "gate": 248,
+    "tick": 50,
+    "water_below": 0,
+    "water_receiver": 0,
+    "water_reservoir": 1154,
+    "wet_grout": 20,
+    "wet_mortar": 56
+  },
+  "source_plane_sha256": "46e4c5b292ffd9973c24cd99332e833c1555d7edf135cc12117397bd41c5e074"
+}

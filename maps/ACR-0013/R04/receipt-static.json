@@ -1,0 +1,55 @@
+{
+  "format": "source-static-only",
+  "native_qualified": false,
+  "parent_json_git": "bf6f5423c48c0931c27c9cb99d8f1b6b740d547d",
+  "parent_play_git": "50905fcff0649642e0cf4b38e854e2109c2fbc0a",
+  "parent_raw": "1f7100cff47eb6b041bf874f2ea5970b314b96f0a636024e871a2a544154904d",
+  "candidate_raw": "bedbf1ae353ac7212736b1072bfe705fa29a2a6c9b4931c6f9bd168a0802ccc8",
+  "changed_play_cells": 1632,
+  "outside_region_byte_identical": true,
+  "annex_half_open": [
+    968,
+    492,
+    1250,
+    626
+  ],
+  "panel": [
+    1040,
+    530,
+    100,
+    40
+  ],
+  "panel_cells": 4000,
+  "previous_structures": {
+    "regions": 26,
+    "joins": 7,
+    "foreground": 5
+  },
+  "joins": [
+    "twin-gate-west",
+    "twin-gate-east"
+  ],
+  "cut_points": [
+    [
+      1048,
+      500
+    ],
+    [
+      1132,
+      500
+    ]
+  ],
+  "initial_clear_aperture": [
+    1036,
+    570,
+    108,
+    56
+  ],
+  "floor": [
+    1020,
+    626,
+    140,
+    11
+  ],
+  "lights": 12
+}

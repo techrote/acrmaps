@@ -1,0 +1,27 @@
+{
+  "parent": "75ca3e1467a37d316f9ef4cde7661937d7d123d004683739c9cbebebea0b4e6f",
+  "candidate": "d1e3f4c88aa9789e3e259f1a84079f6aa1092f98183e3ed448b72b6ea404a40d",
+  "changed_play_cells": 6696,
+  "outside_zone_byte_equal": true,
+  "zone": [
+    518,
+    523,
+    264,
+    187
+  ],
+  "initial_water_cells": 1120,
+  "repair_teeth": 20,
+  "dry_teeth": 13,
+  "wet_plaster_cells": 260,
+  "dry_plaster_cells": 50,
+  "materials_changed": {
+    "58": 3636,
+    "3": 1120,
+    "76": 248,
+    "307": 33,
+    "31": 1293,
+    "70": 56,
+    "245": 310
+  },
+  "native_qualified": false
+}

@@ -453,6 +453,46 @@ window.ACR_CATALOGUE = {
         {
           "label": "R03 · Native Vulkan receipt",
           "path": "maps/ACR-0013/R03/native-vulkan-receipt-r03.json"
+        },
+        {
+          "label": "R04 · Twin suspension portal (native Vulkan-qualified)",
+          "path": "maps/ACR-0013/R04/README.md"
+        },
+        {
+          "label": "R04 · Editable exemplar manifest",
+          "path": "maps/ACR-0013/R04/sheet-hush-vault-r04.json"
+        },
+        {
+          "label": "R04 · Editable play plane",
+          "path": "maps/ACR-0013/R04/sheet-hush-vault-r04.play"
+        },
+        {
+          "label": "R04 · Source recipe",
+          "path": "maps/ACR-0013/R04/make-r04.py"
+        },
+        {
+          "label": "R04 · Native qualification",
+          "path": "maps/ACR-0013/R04/native-qualification.md"
+        },
+        {
+          "label": "R04 · Native Vulkan receipt",
+          "path": "maps/ACR-0013/R04/native-vulkan-receipt-r04.json"
+        },
+        {
+          "label": "R04 · Actual Vulkan overview",
+          "path": "maps/ACR-0013/R04/r04-overview.png"
+        },
+        {
+          "label": "R04 · Open suspended gate",
+          "path": "maps/ACR-0013/R04/r04-open-portal.png"
+        },
+        {
+          "label": "R04 · Single remaining tie holds",
+          "path": "maps/ACR-0013/R04/r04-half-held.png"
+        },
+        {
+          "label": "R04 · Native seated gate",
+          "path": "maps/ACR-0013/R04/r04-closed-portal.png"
         }
       ]
     },
@@ -638,6 +678,46 @@ window.ACR_CATALOGUE = {
         {
           "label": "R04 · Sorbent gallery in Vulkan",
           "path": "maps/ACR-0016/R04/sorbent-gallery-vulkan.png"
+        },
+        {
+          "path": "maps/ACR-0016/R05/README.md",
+          "label": "R05 · Repair and Wash Cascade Gallery (native Vulkan-qualified)"
+        },
+        {
+          "path": "maps/ACR-0016/R05/setup-Silt-Crown-v05.zip",
+          "label": "R05 · Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R05/sheet-siltcrown-r05.json",
+          "label": "R05 · Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R05/sheet-siltcrown-r05.play",
+          "label": "R05 · Editable play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R05/make-r05.py",
+          "label": "R05 · Source recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R05/receipt-native-r05.json",
+          "label": "R05 · Native matched reaction receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R05/receipt-vulkan.json",
+          "label": "R05 · Vulkan receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R05/overview-vulkan.png",
+          "label": "R05 · Native actual overview"
+        },
+        {
+          "path": "maps/ACR-0016/R05/repair-gallery-ready-vulkan.png",
+          "label": "R05 · Repair gallery ready in Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R05/repair-gallery-received-vulkan.png",
+          "label": "R05 · Repair gallery received in Vulkan"
         }
       ]
     },
