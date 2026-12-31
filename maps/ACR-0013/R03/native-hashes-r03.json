@@ -1,0 +1,91 @@
+{
+  "map_raw_sha256": "1f7100cff47eb6b041bf874f2ea5970b314b96f0a636024e871a2a544154904d",
+  "engine_source_identity": "de8cf55b6b2c (source-equivalent Deckwalker #1097 candidate)",
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "canvas_crop_xywh": {
+    "r03-overview.png": [
+      164,
+      248,
+      1272,
+      636
+    ],
+    "r03-intact-gallery.png": [
+      106,
+      298,
+      1388,
+      586
+    ],
+    "r03-shutter-descending.png": [
+      106,
+      298,
+      1388,
+      586
+    ],
+    "r03-shutter-received.png": [
+      106,
+      298,
+      1388,
+      586
+    ]
+  },
+  "original_capture_sha256": {
+    "r03-overview.png": "4380a1b3d753265e95a619cf5f97eeb4b9ce06e167bb921a96681794b40205ef",
+    "r03-intact-gallery.png": "9d0aa7535c751c3ecea0562d40145d4113ee0327c15714549fe4671743f51a58",
+    "r03-shutter-descending.png": "baabd15710523259e221673c8032208447c0be3b50dbe344b599b50bac4507f4",
+    "r03-shutter-received.png": "35ebcc0309dc5341b6a84149e3bba90944ea4a8ca88e9adab7c1ec5fc471d7fe"
+  },
+  "files": {
+    "make-r03.py": {
+      "bytes": 9356,
+      "sha256": "4d0c5dfd8209b1ddf84c2b91fc7268093d007470b66ea012bb6374d47276410c"
+    },
+    "native-headless-receipt-r03.json": {
+      "bytes": 13895,
+      "sha256": "e04c4cea72da3c534665eee2d4e34f4877beb42875f6a6daaa6559db310feef7"
+    },
+    "native-qualification.md": {
+      "bytes": 3079,
+      "sha256": "87977d6ece0fbd8a772500dbff4db84ccd89cf6e46a67a482a059921cac1b114"
+    },
+    "native-vulkan-receipt-r03.json": {
+      "bytes": 13895,
+      "sha256": "24a5475afd0a168e23db1299ad4e021599a334059e16c38cee66c8dcfa62aa40"
+    },
+    "r03-intact-gallery.png": {
+      "bytes": 698926,
+      "sha256": "e6c8576fc841cb53b53e27c10722456021f25fe85e61ea7e18db51b8343569e2"
+    },
+    "r03-overview.png": {
+      "bytes": 1240984,
+      "sha256": "ff2541b2fb841c6a94a31d252571a79087bcd64b45361172816a49aa08c5000e"
+    },
+    "r03-shutter-descending.png": {
+      "bytes": 690418,
+      "sha256": "10001a988641bc75496dba743d38cdfe806295895a7d48b471b985f9c04122fc"
+    },
+    "r03-shutter-received.png": {
+      "bytes": 699831,
+      "sha256": "77009f079070449a53d63c38719f213e68be4f9fca926b416dcc17e28f4f691a"
+    },
+    "README.md": {
+      "bytes": 2721,
+      "sha256": "5be8cc781d1086d758d4fac0749ac0ee40731bcf05230a649d73c07d8d875879"
+    },
+    "receipt-static.json": {
+      "bytes": 1397,
+      "sha256": "08cc310934ea71f2b1d1c2565af225a38437b57d82d52600ae41094ed89837d8"
+    },
+    "sheet-hush-vault-r03.json": {
+      "bytes": 241575,
+      "sha256": "b5791fab984a05fcad5da6fff5a7d51792067839f4a99031bc8b358f0cad156d"
+    },
+    "sheet-hush-vault-r03.play": {
+      "bytes": 14375,
+      "sha256": "8d22de92769d5e68e56aa659acd6a08c316ce22bc9632b576e687ef681776e8e"
+    },
+    "witness-r03.gd": {
+      "bytes": 9786,
+      "sha256": "e5ea32fc10043e10bbcd4c6747d5bc1fca9fff19228a39654095607294fbc78f"
+    }
+  }
+}

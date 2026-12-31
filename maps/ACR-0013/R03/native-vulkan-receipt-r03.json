@@ -1,0 +1,552 @@
+{
+  "checks": 41,
+  "driver": "vulkan",
+  "events": [
+    {
+      "id": "damper-shutter-link",
+      "kind": "support_loss",
+      "load": 0.0,
+      "speed": 0.0,
+      "turn": 48,
+      "x": 1270,
+      "y": 695
+    }
+  ],
+  "failed": [],
+  "godot": {
+    "build": "official",
+    "hash": "5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88",
+    "hex": 263936,
+    "major": 4,
+    "minor": 7,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.7-stable (official)",
+    "timestamp": 0
+  },
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "receipt": [
+    {
+      "actual": {},
+      "anchor_a": 62,
+      "anchor_b": 62,
+      "first_y": -1.0,
+      "fixed_plate": 1560,
+      "floor": 1,
+      "front": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      },
+      "gap": 902,
+      "joins": {
+        "crane": {
+          "active": true,
+          "id": "crane",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "damper-shutter-link": {
+          "active": true,
+          "id": "damper-shutter-link",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0
+        },
+        "east": {
+          "active": true,
+          "id": "east",
+          "limit": 104000.0,
+          "load": 3991.95703125,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0528061762452126
+        },
+        "held-reference-join": {
+          "active": true,
+          "id": "held-reference-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0877505764365196
+        },
+        "screen-drop-join": {
+          "active": true,
+          "id": "screen-drop-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0896366089582443
+        },
+        "sling": {
+          "active": true,
+          "id": "sling",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "west": {
+          "active": true,
+          "id": "west",
+          "limit": 104000.0,
+          "load": 4413.06103515625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0548853911459446
+        }
+      },
+      "left_ledge": 759,
+      "loose": 0,
+      "lowest_y": -1.0,
+      "name": "sealed",
+      "old_east": 62,
+      "old_strong": 1040,
+      "old_weak": 1040,
+      "old_west": 62,
+      "original_slot": 0,
+      "right_ledge": 759,
+      "seen": {},
+      "turn": 31
+    },
+    {
+      "actual": {},
+      "anchor_a": 62,
+      "anchor_b": 62,
+      "first_y": -1.0,
+      "fixed_plate": 1560,
+      "floor": 1,
+      "front": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      },
+      "gap": 902,
+      "joins": {
+        "crane": {
+          "active": true,
+          "id": "crane",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "damper-shutter-link": {
+          "active": true,
+          "id": "damper-shutter-link",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0
+        },
+        "east": {
+          "active": true,
+          "id": "east",
+          "limit": 104000.0,
+          "load": 3991.95703125,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0528061762452126
+        },
+        "held-reference-join": {
+          "active": true,
+          "id": "held-reference-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0877505764365196
+        },
+        "screen-drop-join": {
+          "active": true,
+          "id": "screen-drop-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0896366089582443
+        },
+        "sling": {
+          "active": true,
+          "id": "sling",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "west": {
+          "active": true,
+          "id": "west",
+          "limit": 104000.0,
+          "load": 4413.06103515625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0548853911459446
+        }
+      },
+      "left_ledge": 759,
+      "loose": 0,
+      "lowest_y": -1.0,
+      "name": "off-link",
+      "old_east": 62,
+      "old_strong": 1040,
+      "old_weak": 1040,
+      "old_west": 62,
+      "original_slot": 0,
+      "right_ledge": 759,
+      "seen": {},
+      "turn": 47
+    },
+    {
+      "actual": {
+        "applied_physics_revision": 1,
+        "com_x": 66.0,
+        "com_y": 7.0,
+        "generation": 1,
+        "geometry_revision": 1,
+        "has_body": true,
+        "id": 1,
+        "inertia": 2215720.00000003,
+        "mass": 1872.0000743866,
+        "material_revision": 1561,
+        "native_generation": 4,
+        "native_tick": 84,
+        "pose_serial": 83,
+        "position_x": 1204.0,
+        "position_y": 741.722534179688,
+        "rotation": 0.0,
+        "sleeping": false,
+        "structural": 1560,
+        "vx": 0.0,
+        "vy": 90.7741165161133
+      },
+      "anchor_a": 62,
+      "anchor_b": 62,
+      "first_y": 714.027038574219,
+      "fixed_plate": 1560,
+      "floor": 1,
+      "front": {
+        "body_id": 1,
+        "entry_turn": 47,
+        "generation": 1,
+        "phase": "physical",
+        "reason": "",
+        "release_turn": 47,
+        "traversal": "released"
+      },
+      "gap": 902,
+      "joins": {
+        "crane": {
+          "active": true,
+          "id": "crane",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "damper-shutter-link": {
+          "active": false,
+          "id": "damper-shutter-link",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": true,
+          "stress": 0.0
+        },
+        "east": {
+          "active": true,
+          "id": "east",
+          "limit": 104000.0,
+          "load": 3991.95703125,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0528061762452126
+        },
+        "held-reference-join": {
+          "active": true,
+          "id": "held-reference-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0877505764365196
+        },
+        "screen-drop-join": {
+          "active": true,
+          "id": "screen-drop-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0896366089582443
+        },
+        "sling": {
+          "active": true,
+          "id": "sling",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "west": {
+          "active": true,
+          "id": "west",
+          "limit": 104000.0,
+          "load": 4413.06103515625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0548853911459446
+        }
+      },
+      "left_ledge": 759,
+      "loose": 1,
+      "lowest_y": 741.722534179688,
+      "name": "release",
+      "old_east": 62,
+      "old_strong": 1040,
+      "old_weak": 1040,
+      "old_west": 62,
+      "original_slot": 0,
+      "right_ledge": 759,
+      "seen": {
+        "1": 1
+      },
+      "turn": 83
+    },
+    {
+      "actual": {
+        "applied_physics_revision": 1,
+        "com_x": 66.0,
+        "com_y": 7.0,
+        "generation": 1,
+        "geometry_revision": 1,
+        "has_body": true,
+        "id": 1,
+        "inertia": 2215720.00000003,
+        "mass": 1872.0000743866,
+        "material_revision": 1561,
+        "native_generation": 4,
+        "native_tick": 275,
+        "pose_serial": 274,
+        "position_x": 1203.99865722656,
+        "position_y": 813.000122070313,
+        "rotation": 0.00000413535826737643,
+        "sleeping": true,
+        "structural": 1560,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      "anchor_a": 62,
+      "anchor_b": 62,
+      "first_y": 714.027038574219,
+      "fixed_plate": 1560,
+      "floor": 1,
+      "front": {
+        "body_id": 1,
+        "entry_turn": 47,
+        "generation": 1,
+        "phase": "physical",
+        "reason": "",
+        "release_turn": 47,
+        "traversal": "released"
+      },
+      "gap": 902,
+      "joins": {
+        "crane": {
+          "active": true,
+          "id": "crane",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "damper-shutter-link": {
+          "active": false,
+          "id": "damper-shutter-link",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": true,
+          "stress": 0.0
+        },
+        "east": {
+          "active": true,
+          "id": "east",
+          "limit": 104000.0,
+          "load": 3991.95703125,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0528061762452126
+        },
+        "held-reference-join": {
+          "active": true,
+          "id": "held-reference-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0877505764365196
+        },
+        "screen-drop-join": {
+          "active": true,
+          "id": "screen-drop-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0896366089582443
+        },
+        "sling": {
+          "active": true,
+          "id": "sling",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "west": {
+          "active": true,
+          "id": "west",
+          "limit": 104000.0,
+          "load": 4413.06103515625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0548853911459446
+        }
+      },
+      "left_ledge": 759,
+      "loose": 1,
+      "lowest_y": 813.000549316406,
+      "name": "received",
+      "old_east": 62,
+      "old_strong": 1040,
+      "old_weak": 1040,
+      "old_west": 62,
+      "original_slot": 0,
+      "right_ledge": 759,
+      "seen": {
+        "1": 1
+      },
+      "turn": 274
+    },
+    {
+      "actual": {},
+      "anchor_a": 62,
+      "anchor_b": 62,
+      "first_y": -1.0,
+      "fixed_plate": 1560,
+      "floor": 1,
+      "front": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      },
+      "gap": 902,
+      "joins": {
+        "crane": {
+          "active": true,
+          "id": "crane",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "damper-shutter-link": {
+          "active": true,
+          "id": "damper-shutter-link",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0
+        },
+        "east": {
+          "active": true,
+          "id": "east",
+          "limit": 104000.0,
+          "load": 3991.95703125,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0528061762452126
+        },
+        "held-reference-join": {
+          "active": true,
+          "id": "held-reference-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0877505764365196
+        },
+        "screen-drop-join": {
+          "active": true,
+          "id": "screen-drop-join",
+          "limit": 104000.0,
+          "load": 9014.4140625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0896366089582443
+        },
+        "sling": {
+          "active": true,
+          "id": "sling",
+          "limit": 104000.0,
+          "load": 4201.29052734375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0437709502875805
+        },
+        "west": {
+          "active": true,
+          "id": "west",
+          "limit": 104000.0,
+          "load": 4413.06103515625,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0548853911459446
+        }
+      },
+      "left_ledge": 759,
+      "loose": 0,
+      "lowest_y": -1.0,
+      "name": "reset",
+      "old_east": 62,
+      "old_strong": 1040,
+      "old_weak": 1040,
+      "old_west": 62,
+      "original_slot": 0,
+      "right_ledge": 759,
+      "seen": {},
+      "turn": 0
+    }
+  ],
+  "source": "de8cf55b6b2c (source-equivalent Deckwalker #1097 candidate)"
+}

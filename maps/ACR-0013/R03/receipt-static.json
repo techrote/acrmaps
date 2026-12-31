@@ -1,0 +1,78 @@
+{
+  "format": "source-static-geometry-only",
+  "native_qualified": false,
+  "reference_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "extent": [
+    2048,
+    1024
+  ],
+  "r02_plane_sha256": "0803e36aee336b28e3f93727d9f7c14a80e48155c5274318529a3679b89309c1",
+  "r03_plane_sha256": "1f7100cff47eb6b041bf874f2ea5970b314b96f0a636024e871a2a544154904d",
+  "annex_half_open": [
+    940,
+    640,
+    1800,
+    938
+  ],
+  "preserved_cells": 1840872,
+  "shutter": [
+    1205,
+    715,
+    130,
+    12
+  ],
+  "shutter_cells": 1560,
+  "join": {
+    "id": "damper-shutter-link",
+    "a": [
+      1270,
+      657
+    ],
+    "b": [
+      1270,
+      695
+    ],
+    "ma": 62,
+    "mb": 62,
+    "strength": 40.0
+  },
+  "cut": [
+    1270,
+    676
+  ],
+  "ledges": [
+    [
+      1160,
+      826,
+      69,
+      11
+    ],
+    [
+      1311,
+      826,
+      69,
+      11
+    ]
+  ],
+  "gap": [
+    1229,
+    826,
+    82,
+    11
+  ],
+  "fixed_plate": [
+    1622,
+    727,
+    130,
+    12
+  ],
+  "checks": [
+    "outside Gallery byte-identical",
+    "real fixed anchor endpoints and empty cut",
+    "empty Play destination and clear drop corridor",
+    "real lower ledges and gap",
+    "fixed inspection plate",
+    "open buttress portal",
+    "unique region/join/foreground identities and 12 lights"
+  ]
+}

@@ -421,6 +421,38 @@ window.ACR_CATALOGUE = {
         {
           "label": "R02 · Native Vulkan receipt",
           "path": "maps/ACR-0013/R02/native-vulkan-receipt-r02.json"
+        },
+        {
+          "label": "R03 · Damper Gallery (native-qualified)",
+          "path": "maps/ACR-0013/R03/README.md"
+        },
+        {
+          "label": "R03 · Editable exemplar manifest",
+          "path": "maps/ACR-0013/R03/sheet-hush-vault-r03.json"
+        },
+        {
+          "label": "R03 · Native qualification",
+          "path": "maps/ACR-0013/R03/native-qualification.md"
+        },
+        {
+          "label": "R03 · Actual Vulkan overview",
+          "path": "maps/ACR-0013/R03/r03-overview.png"
+        },
+        {
+          "label": "R03 · Intact damper gallery",
+          "path": "maps/ACR-0013/R03/r03-intact-gallery.png"
+        },
+        {
+          "label": "R03 · Descending damper",
+          "path": "maps/ACR-0013/R03/r03-shutter-descending.png"
+        },
+        {
+          "label": "R03 · Received shutter",
+          "path": "maps/ACR-0013/R03/r03-shutter-received.png"
+        },
+        {
+          "label": "R03 · Native Vulkan receipt",
+          "path": "maps/ACR-0013/R03/native-vulkan-receipt-r03.json"
         }
       ]
     },
