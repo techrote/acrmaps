@@ -6,8 +6,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 5518,
-    "sha256": "1c97645b689517aacb42420b0dc53704ba30f5d88b21dd33a3fb1c48d509ad12"
+    "bytes": 5560,
+    "sha256": "060f33847aab18777fe22761fb9949791cd20d1c275cfdb15731903d2ed8b97d"
   },
   {
     "path": "Proof.gd",
@@ -35,7 +35,7 @@
     "sha256": "13e794763ad643e59c15e218155308e2fe81a22d82da2a248fe06bcca9ea3fbe"
   },
   {
-    "path": "setup-HushVault_R01.json",
+    "path": "setup-HushVault-R01.zip!/setup-HushVault_R01.json",
     "bytes": 6531686,
     "sha256": "49e80f280174903467090b6d6c80be74cd4ff18e7d95cdd6bc776d4e706f038a"
   },
@@ -53,5 +53,10 @@
     "path": "two-bay-release-viewport.png",
     "bytes": 548937,
     "sha256": "cf5f2006c737d0c5d127529d4317b5bc46593a7e01e5dab75e70d0e8daf0816f"
+  },
+  {
+    "path": "setup-HushVault-R01.zip",
+    "bytes": 58474,
+    "sha256": "0fd841cafa55498364f722f8dd5174b1ec265c90cf07ba067d1ead4700baffa4"
   }
 ]
