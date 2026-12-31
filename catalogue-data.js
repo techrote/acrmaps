@@ -548,7 +548,7 @@ window.ACR_CATALOGUE = {
           "path": "maps/ACR-0016/R02/receipt-static.json"
         },
         {
-          "label": "R03 · Selective Screen Annex (native headless qualified)",
+          "label": "R03 · Selective Screen Annex (native Vulkan-qualified)",
           "path": "maps/ACR-0016/R03/README.md"
         },
         {
@@ -562,6 +562,18 @@ window.ACR_CATALOGUE = {
         {
           "label": "R03 · Static geometry receipt",
           "path": "maps/ACR-0016/R03/receipt-static.json"
+        },
+        {
+          "label": "R03 · Actual Vulkan overview",
+          "path": "maps/ACR-0016/R03/overview-vulkan.png"
+        },
+        {
+          "label": "R03 · Selective annex in Vulkan",
+          "path": "maps/ACR-0016/R03/annex-vulkan.png"
+        },
+        {
+          "label": "R03 · Vulkan receipt",
+          "path": "maps/ACR-0016/R03/receipt-vulkan.json"
         }
       ]
     },

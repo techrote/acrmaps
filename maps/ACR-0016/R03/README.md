@@ -25,3 +25,7 @@ Use `witness-r03.gd` in the ordinary native Workbench environment with the R03 s
 At t150 the Salt extent reached x1174/y313, while at t390 it reached x1290/y471. Brine spans x1289..1301 and y454..485 at t390. The indicator occupies x1294..1299, beyond the observed Salt extent and within observed Brine extent. All 126 indicator cells remain accounted for, with 34 now Verdigris. This supports the intended SaltScreen → physical chute → Water/Brine → CopperLaminate conversion chain; sampling is at stated ticks, not a full per-cell provenance trace.
 
 Actual isolated DevRig native headless pass, Godot 4.7 stable console SHA256 `d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c`, native DLL `4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496`, Rapier2D 0.35.2. `receipt-native-r03.json` passed with exit 0; no real-world chemistry or industrial performance is represented. Vulkan visual capture is separate and not yet claimed by this native headless receipt.
+
+## Native Vulkan verification
+
+The independent actual Vulkan render reproduced all headless observations exactly. See [visual receipt](VISUAL-RECEIPT.md), [overview](overview-vulkan.png), [annex crop](annex-vulkan.png), and [native Vulkan data](receipt-vulkan.json).
