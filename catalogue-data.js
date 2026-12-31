@@ -498,6 +498,18 @@ window.ACR_CATALOGUE = {
         {
           "label": "Editable exemplar manifest",
           "path": "maps/ACR-0016/sheet-siltcrown.json"
+        },
+        {
+          "label": "R02 · Selective Screen Annex (source only; native pending)",
+          "path": "maps/ACR-0016/R02/README.md"
+        },
+        {
+          "label": "R02 · Editable exemplar manifest (unqualified)",
+          "path": "maps/ACR-0016/R02/sheet-siltcrown-r02.json"
+        },
+        {
+          "label": "R02 · Static geometry receipt",
+          "path": "maps/ACR-0016/R02/receipt-static.json"
         }
       ]
     },
