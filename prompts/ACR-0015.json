@@ -1,0 +1,14 @@
+{
+  "title": "Gimbal Choir · Inertial Transfer Decks",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003"
+  ],
+  "prompt": "Create ONE new original CyberSand full-map concept artwork, 'Gimbal Choir · Inertial Transfer Decks' (name is metadata only; do not depict letters). Use the attached Instrument Wells solely as visual scale, rendering mood and architectural density reference: crisp strictly side-elevation orthographic cutaway of a massive interior cross-section of a derelict but partly operating sleeper interstellar ship. Maximum genuinely available native landscape resolution, approximately 2:1 panoramic extent, zoomed out to show 6–8 connected levels and dozens of cramped small rooms across a single continuous dense ship deck. Distinct architecture: immense nested mechanical gimbal/flywheel housings, offset ring bearings and suspended counterweight carriages in several irregularly shaped individual wells, long narrow maintenance decks wrapping and crossing the wells, compact relay rooms, low-ceiling service crawlways, overhead rails, small machinery bays and salvage pockets. Give each area different proportions and believable functional openings, horizontal pathways through supporting legs, zigzag stairs, ladders and cross-deck connections. Local bounded breakable assemblies in front of layered darker background detail. Heavy gunmetal and grey worn steel plates, bronze ribs, dark iron lattice, dirty olive and oxidized copper, harsh sparse warm tungsten spots, cool white directional inspection lamps, scattered amber or acid-green status glows, dramatic local darkness and shadows; avoid pink/blue floodlight clichés. Tiny valves, grilles, visible fictional granular transfer hoppers, sealed glowing contained material tanks, clamps, pulleys, cables and railings; use varied distinctive machinery silhouettes instead of grid-copying rooms. All wells integrated into usable side-view gameplay route, no huge blank voids, no perspective or isometric, no buildings split apart. Make it dark, tactile, grimy, highly detailed, realistic but readable as a game canvas, not generic background. The reference contains tiny people; DO NOT copy them. Absolutely no people, humanoids, characters, mannequins, human silhouettes, creatures, words, text, numbers, signs, labels, legends, watermark or HUD anywhere. No collage, no frames, no title, one coherent artwork. Original concept, no existing-game asset replication.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "3819133c84a8566ccb9df562fd99b73eb0b38db988af41c66f4629fec1bb73e2",
+  "generated_at": "2026-12-31T16:12:00Z"
+}

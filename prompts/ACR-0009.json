@@ -1,0 +1,14 @@
+{
+  "title": "Threadvault · Composite Looms",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003"
+  ],
+  "prompt": "Create one new CyberSand concept art map titled privately 'Threadvault · Composite Looms' (DO NOT render title or any text). Use supplied R&D Department reference ONLY for the wide architectural scale, intricate industrial metallic finish, sharp side-on spatial reading, and small implied doorway scale. Completely redesign the district as an abandoned composite-fabrication and cable weaving deck inside the sleeper interstellar ship. Maximum genuinely available native wide landscape 2:1. STRICT orthographic SIDE ELEVATION, continuous cross section of ONE dense city district, no perspective, no skyline. Five or six tightly staggered interlocked floors with many distinct cramped rooms, full framed wall and floor paths plus vertical shafts, real clear passages, stairs and traversable ledges. A huge horizontally oriented set of copper-black cable spools in three separate smaller bays, suspended parallel ribbons of off-white composite fed into deep looms, optical inspection galleries with clean pearly light, rich tarnished copper and charcoal ribs, small amber-hot curing chambers enclosed in thick glass, old crumbling insulation falling into catch nets, cold white work beams, muted acid-green status lamps and gaps in light. Varied machinery shapes and silhouettes, one long weaving hall with upper gangway but no large unfilled void, lower tangled salvage corridor, several glassed-in repair rooms, angled transport chutes and interrupted narrow mezzanines, small sealed pockets with interesting fictional reactive materials. Dense logical paths across bays and levels, walls and joins visibly locally separable, original authorable scene. Beautiful steel details and painted worn finishes, harsh directional lighting, deep shadows, varied contrast, deliberately limited palette, select bright colors only in tiny spots. Do not reproduce the reference's people: ALL rooms entirely unoccupied, absolutely no humans, people, humanoids, mannequin shapes, suits, faces, standing or seated figures, or human-like robots; machinery clearly geometric and mechanical, no small upright silhouettes that could be mistaken for a person. No text, lettering, numbers, signs, annotations, watermark or HUD anywhere. No title bar. Single artwork, exact continuous overall extent and visual density. Prioritize visually distinctive cable and composite looms over another repeating collection of identical rooms.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "81085d0e3c5a0d5a6ee67e64813d56afc2bff787d10c88ba368061d8a556f1e4",
+  "inspection": "Original image inspected; no visible people or lettering. Entire continuous side-on district; original native PNG, not upscaled."
+}

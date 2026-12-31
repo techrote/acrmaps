@@ -1,0 +1,13 @@
+{
+  "title": "Silt Crown · Settling Galleries",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003"
+  ],
+  "prompt": "Create one original wide 2:1 landscape high-detail full district side elevation cutaway concept art at the maximum native resolution: SILT CROWN — SETTLING GALLERIES, an ancient sleeper-interstellar-ship water reclamation and sediment sorting district whose architecture is characterized by stacked angular wedge-shaped settling vessels of pale ceramic and embossed gunmetal, water-glass inspection passages, staggered spillway dams, rusty orange slurry, clear mint-green effluent, drips and dry cracked banks. Inspired by the supplied R&D Department art's tiny human-scale doorways, game-ready side elevation, extreme multi-tier room density, large detailed sections, restrained metallic material palette and dramatic local directional lights, not its specific architecture or people. The composition should feel dark imposing and richly habitable metallic cyberpunk/grunge, with six to ten floors of dense varied infrastructure. Make left third a series of shallow staggered interconnected sloping sediment raceways with horizontal access galleries; center a nested cascade of asymmetric deep broad wedge hoppers, buttresses, gates, ceramic-lined vessels and metal stairways/catwalks passing laterally THROUGH real doorways; right a dense forest of narrow filtering cabinets, low-lit maintenance chambers, intermediate mechanical bridges, raised auxiliary reservoirs. Crescents of amber task-light, cold jade inspection light, occasional bright warm reflection, shadows deep in background, coherent materials. Local dividers, supported platform spans, readable routes and plausible gameplay destruction opportunities, sensible scale. Fill the whole image with physically rich architecture, no exterior, no giant empty area, no repeated identical rooms. Strict flat orthographic SIDE VIEW like a 2D platformer map; no perspective, isometric, 3D dollhouse, split panels or collage. No people or character silhouettes or robots that look like people, no text, no lettering, no numerals, no signs or UI. One continuous rendered piece with maximum native resolution, finely layered background and sharply readable foreground. Concept illustration only.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "1bce86ae649f7c9fabd5492b44eb59506b895653a020049bc01ec7d2da229a1c"
+}

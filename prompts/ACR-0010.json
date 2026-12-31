@@ -1,0 +1,14 @@
+{
+  "title": "Quilt Haven · Commons",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0001"
+  ],
+  "prompt": "Create an original single CyberSand map concept, privately titled 'Quilt Haven · Commons' (do NOT render the title). Use supplied Grow Ladder Terraces image ONLY as guide for scale, wide continuous orthographic side-elevation, detailed material texture, dense architecture and harsh separated room lighting. Maximum genuinely available native landscape 2:1. The new theme is distinctly a deserted habitation/service commons in a sleeper interstellar ship, not a greenhouse, not a cryostasis array or repetitive industrial machinery. Dense continuous cross-section of an enclosed hab district at the same zoom, six interlocking uneven levels, several postage-stamp domestic rooms recessed into dark metal, staggered communal kitchen benches, stacked empty bunks as horizontal angular furniture with no human-like outlines, abandoned dining booths, small maintenance shops, fabric awning remnants, a small mosaic-tiled bathhouse partly drained, muted ochre enamel and oxidized pewter, patched wall metal and exposed service ribs, pipes and utility trunks. Brighter warm kitchen pools versus cold ivory washrooms and near-black passage nooks, a few purposeful moss-green lamps and small colorful patterned household objects not neon floods. A cracked shallow communal channel and bounded Water cistern near laundry and broken flooring, a short orderly rooftop internal terraced walk with a few non-dominant scattered planters, isolated decayed flooded apartments and modular stairs/ramps/ladders with visible coherent horizontal paths and alternate rises, real authorable foreground structural seams. Strong character, texture, varied rooms with wildly different silhouettes, lots of usable continuous architectural space, no vast rooms or empty gaps. Strict straight-on cutaway side elevation with clear geometry and no perspective, one comprehensive district, no collage. Every room and passage is completely unoccupied: absolutely no people, humanoids, human silhouettes, characters, mannequins, faces, figures or person-like statues, no clothing arranged like a person, no standing vertical silhouettes; all furniture angular low objects. No text, lettering, numerals, signs, labels, watermark, logos, HUD or annotations anywhere. No captions. Prioritize metal, weathered domestic texture and actual level-scale readability rather than another generic factory.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "52304bbc67e6fcc404361b44dd9b02c7f5c2d029e45f18a1511366c285d0beb3",
+  "inspection": "Original image inspected; no visible people or lettering, continuous side-on habitation district."
+}

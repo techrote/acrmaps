@@ -1,0 +1,13 @@
+{
+  "title": "Memory Cairn · Cryostack",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0002"
+  ],
+  "prompt": "Generate one exceptional single panoramic 2:1 landscape at the highest truly NATIVE resolution available, a CyberSand side-elevation future playable map concept: Memory Cairn · Cryostack (internal title ONLY, never print a title). Use uploaded Greenglass containment reference for its far zoom, dense interconnected cross-section, blackened metallic architecture, finely painted hardware and varied lighting ONLY, not people, colors or specific layout. Invent a completely different district in the sleeper starship hive: immense cold archival data storage decks, ceramic memory lattice blocks, horizontal sliding cartridge banks, thick engraved-looking but absolutely unlabeled heat-sink fins, enormous fixed polished rings of optical conduits, insulated silver-white coolant columns with pale icy teal liquid, stepped diamond-shaped service galleries, suspended copper fibre trays, dense blackened iron and dark gunmetal framing, lower recovered-data sorting workshop and cable troughs. Drained coolant channels and a few localized warm dusty maintenance chambers contrast with sharply lit cold white vaults and blue-green glimmers confined inside crystal channels; no pink/blue neon floodlights. Strict orthographic SIDE VIEW 2D cutaway, full continuous structure across entire canvas, zoomed-out to show 7+ occupied architectural levels (occupied by fixed equipment only), physically readable floors, stairs, compact doors, branching service routes and alternate ways around individual bounded breakable partitions, no empty space or exterior skyline, no perspective, no collage. Deliberate variation in room shapes, distinctive diagonal struts and stepped banks, visually varied contrast; machinery is physically mounted or built in. The archive is fully uninhabited and abandoned: every passage, deck and window empty; NO people, characters, creatures, humanoids, mannequins, small human-like silhouettes, upright freestanding human-scale objects, no human-like service robots; storage cartridges arranged only in horizontal low racks. NO text, letters, digits, signage, labels, watermark, HUD, or icons anywhere. Art only, richly detailed grungy metallic cinematic map reference, maximum native pixels.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "4a205ae8d7717e4e2ea1a195d519995cd67483fe8b82ac594c3eb3ba62c85285"
+}

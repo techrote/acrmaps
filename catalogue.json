@@ -1,0 +1,464 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "ACR-0001",
+      "title": "Grow Ladder · Terraces",
+      "category": "Habitation",
+      "batch": "Trimap",
+      "date": "2026-12-29",
+      "tags": [
+        "plants",
+        "terraces",
+        "greenhouse",
+        "vertical",
+        "decks"
+      ],
+      "description": "Tiered gardens and cultivated habitat decks.",
+      "stage": "reference",
+      "image": "art/ACR-0001.png",
+      "thumbnail": "thumbs/ACR-0001.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 4591763,
+      "sha256": "ac1229c23395efd464c1dddd17eff9bd12aae8dbb012b249d9a646d0ad15da1f",
+      "prompt": null,
+      "reference_ids": [],
+      "source_filename": "Grow Ladder · Terraces.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0002",
+      "title": "Greenglass Annex · Containment Decks",
+      "category": "Habitation",
+      "batch": "Trimap",
+      "date": "2026-12-29",
+      "tags": [
+        "containment",
+        "plants",
+        "green",
+        "glass",
+        "machinery"
+      ],
+      "description": "Glass-lined containment decks interspersed with industrial habitat.",
+      "stage": "reference",
+      "image": "art/ACR-0002.png",
+      "thumbnail": "thumbs/ACR-0002.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3831603,
+      "sha256": "24c16f066f769d913528263c1c34a18a73795d6048c669b76c175e10bd9d8b20",
+      "prompt": null,
+      "reference_ids": [],
+      "source_filename": "Greenglass Annex · Containment Decks.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0003",
+      "title": "R&D Department · Instrument Wells",
+      "category": "Research",
+      "batch": "Trimap",
+      "date": "2026-12-29",
+      "tags": [
+        "instrument",
+        "research",
+        "layered",
+        "labs",
+        "machinery"
+      ],
+      "description": "Metallic instrument wells and nested research bays.",
+      "stage": "reference",
+      "image": "art/ACR-0003.png",
+      "thumbnail": "thumbs/ACR-0003.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3435384,
+      "sha256": "c38fbe14a0c47ea7267761d19e2c8af9b9f2a94cef98caa7445e758f3849084e",
+      "prompt": null,
+      "reference_ids": [],
+      "source_filename": "R&D Department · Instrument Wells.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0004",
+      "title": "Pale Sluice · Brine Cathedral",
+      "category": "Fluids",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "brine",
+        "water",
+        "reclamation",
+        "mineral",
+        "sluice"
+      ],
+      "description": "Water reclamation and mineral-condensing chambers.",
+      "stage": "concept",
+      "image": "art/ACR-0004.png",
+      "thumbnail": "thumbs/ACR-0004.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3490694,
+      "sha256": "b5ae05a343a992c4bd5d9270684e60cdbd63986cbc88ad7b37700672d7ffef96",
+      "prompt": "prompts/ACR-0004.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Pale Sluice - Brine Cathedral.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0005",
+      "title": "Spindle Archive · Loom Vaults",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "loom",
+        "textile",
+        "vault",
+        "cable",
+        "archive"
+      ],
+      "description": "Deep mechanical loom and fibre-processing levels.",
+      "stage": "concept",
+      "image": "art/ACR-0005.png",
+      "thumbnail": "thumbs/ACR-0005.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3768349,
+      "sha256": "d7bb3d758a5917128174e26a0b41367dbe880b886e0cca990f95799b92d0e663",
+      "prompt": "prompts/ACR-0005.json",
+      "reference_ids": [
+        "ACR-0001"
+      ],
+      "source_filename": "Spindle Archive · Loom Vaults.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0006",
+      "title": "Memory Cairn · Cryostack",
+      "category": "Research",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "cryogenic",
+        "coolant",
+        "archive",
+        "cold",
+        "stack"
+      ],
+      "description": "Stacked low-temperature storage bays and service access.",
+      "stage": "concept",
+      "image": "art/ACR-0006.png",
+      "thumbnail": "thumbs/ACR-0006.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3509923,
+      "sha256": "4a205ae8d7717e4e2ea1a195d519995cd67483fe8b82ac594c3eb3ba62c85285",
+      "prompt": "prompts/ACR-0006.json",
+      "reference_ids": [
+        "ACR-0002"
+      ],
+      "source_filename": "Memory Cairn · Cryostack.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0007",
+      "title": "Vitreous Exchange · Glassworks Tier",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "glass",
+        "furnace",
+        "molten",
+        "forming",
+        "vitrification"
+      ],
+      "description": "Layered glasswork and material-forming galleries.",
+      "stage": "concept",
+      "image": "art/ACR-0007.png",
+      "thumbnail": "thumbs/ACR-0007.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3383022,
+      "sha256": "11b12c16c6f1236939f763a36cfe11fae10f999a897d259443ecb64a40307ce3",
+      "prompt": "prompts/ACR-0007.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Vitreous Exchange - Glassworks Tier.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0008",
+      "title": "Siltlung · Ventilation Galleries",
+      "category": "Air handling",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "air",
+        "ventilation",
+        "filters",
+        "silt",
+        "fans",
+        "ducts"
+      ],
+      "description": "Dense ventilation and filtration pathways.",
+      "stage": "concept",
+      "image": "art/ACR-0008.png",
+      "thumbnail": "thumbs/ACR-0008.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3861997,
+      "sha256": "cb252433d20e724933d6e07eee5c312fe288f8a099af0aafe56f36a1acf1e1ae",
+      "prompt": "prompts/ACR-0008.json",
+      "reference_ids": [
+        "ACR-0001"
+      ],
+      "source_filename": "Siltlung - Ventilation Galleries.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0009",
+      "title": "Threadvault · Composite Looms",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "thread",
+        "composite",
+        "loom",
+        "spool",
+        "weave"
+      ],
+      "description": "Composite-fibre production and winding machinery.",
+      "stage": "concept",
+      "image": "art/ACR-0009.png",
+      "thumbnail": "thumbs/ACR-0009.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3247581,
+      "sha256": "81085d0e3c5a0d5a6ee67e64813d56afc2bff787d10c88ba368061d8a556f1e4",
+      "prompt": "prompts/ACR-0009.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Threadvault · Composite Looms.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0010",
+      "title": "Quilt Haven · Commons",
+      "category": "Habitation",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "habitat",
+        "commons",
+        "residences",
+        "textile",
+        "gardens"
+      ],
+      "description": "An interleaved district of communal and service spaces.",
+      "stage": "concept",
+      "image": "art/ACR-0010.png",
+      "thumbnail": "thumbs/ACR-0010.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3492219,
+      "sha256": "52304bbc67e6fcc404361b44dd9b02c7f5c2d029e45f18a1511366c285d0beb3",
+      "prompt": "prompts/ACR-0010.json",
+      "reference_ids": [
+        "ACR-0001"
+      ],
+      "source_filename": "Quilt Haven · Commons.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0011",
+      "title": "Kiln Choir · Glaze Cascades",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "ceramic",
+        "kiln",
+        "glaze",
+        "heat",
+        "cascade"
+      ],
+      "description": "Layered ceramic works and molten glaze channels.",
+      "stage": "concept",
+      "image": "art/ACR-0011.png",
+      "thumbnail": "thumbs/ACR-0011.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3192511,
+      "sha256": "2693b9cc328dec6d7bc8a3496058e556ec52d818fabb8eb03d77681b7619a6cb",
+      "prompt": "prompts/ACR-0011.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Kiln Choir · Glaze Cascades.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0012",
+      "title": "Sable Lung · Radiator Galleries",
+      "category": "Air handling",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "radiator",
+        "heat",
+        "exchange",
+        "ventilation",
+        "ducts",
+        "industrial"
+      ],
+      "description": "Industrial heat-rejection and exchange galleries.",
+      "stage": "concept",
+      "image": "art/ACR-0012.png",
+      "thumbnail": "thumbs/ACR-0012.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3165124,
+      "sha256": "c751875e31a47748b3addb51119d0b5f00f9a7aa667e0c86e17d4f9209d51ae7",
+      "prompt": "prompts/ACR-0012.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Sable Lung · Radiator Galleries.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0013",
+      "title": "Hush Vault · Resonance Dampers",
+      "category": "Structures",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "resonance",
+        "damper",
+        "suspended",
+        "weights",
+        "structural",
+        "maintenance"
+      ],
+      "description": "Suspended weights, angled damping plates and narrow passages.",
+      "stage": "commissioned",
+      "image": "art/ACR-0013.png",
+      "thumbnail": "thumbs/ACR-0013.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3209846,
+      "sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+      "prompt": "prompts/ACR-0013.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Hush Vault · Resonance Dampers.png",
+      "work": [
+        {
+          "label": "Map work (commissioned)",
+          "path": "maps/ACR-0013/README.md"
+        }
+      ]
+    },
+    {
+      "id": "ACR-0014",
+      "title": "Baffle Crown · Granular Exchange",
+      "category": "Granular handling",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "granular",
+        "transfer",
+        "hoppers",
+        "baffles",
+        "sieve",
+        "stock"
+      ],
+      "description": "A densely layered granular transfer and separation district.",
+      "stage": "concept",
+      "image": "art/ACR-0014.png",
+      "thumbnail": "thumbs/ACR-0014.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3315071,
+      "sha256": "630ee655f612dfd0ba0475fdca6f54f385dacf4c5612645272ae4c7a03d43bbb",
+      "prompt": "prompts/ACR-0014.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Baffle Crown · Granular Exchange.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0015",
+      "title": "Gimbal Choir · Inertial Transfer Decks",
+      "category": "Structures",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "gimbal",
+        "inertia",
+        "transfer",
+        "support",
+        "articulated",
+        "mechanics"
+      ],
+      "description": "Inertial-transfer decks framed around articulated mechanical systems.",
+      "stage": "concept",
+      "image": "art/ACR-0015.png",
+      "thumbnail": "thumbs/ACR-0015.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3259235,
+      "sha256": "3819133c84a8566ccb9df562fd99b73eb0b38db988af41c66f4629fec1bb73e2",
+      "prompt": "prompts/ACR-0015.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Gimbal Choir · Inertial Transfer Decks.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0016",
+      "title": "Silt Crown · Settling Galleries",
+      "category": "Fluids",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "sediment",
+        "water",
+        "terraced",
+        "raceway",
+        "ceramic",
+        "sluice",
+        "reservoirs"
+      ],
+      "description": "Terraced settling raceways and ceramic-lined sluices feed a clean-liquid reservoir.",
+      "stage": "commissioned",
+      "image": "art/ACR-0016.png",
+      "thumbnail": "thumbs/ACR-0016.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3393208,
+      "sha256": "1bce86ae649f7c9fabd5492b44eb59506b895653a020049bc01ec7d2da229a1c",
+      "prompt": "prompts/ACR-0016.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Silt Crown · Settling Galleries.png",
+      "work": [
+        {
+          "label": "Map work (commissioned)",
+          "path": "maps/ACR-0016/README.md"
+        }
+      ]
+    }
+  ]
+}
