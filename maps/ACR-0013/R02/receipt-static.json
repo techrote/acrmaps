@@ -1,0 +1,107 @@
+{
+  "format": "source-static-geometry-only",
+  "native_qualified": false,
+  "reference_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "extent": [
+    2048,
+    1024
+  ],
+  "r01_plane_sha256": "240432aeb543a734841bde5675629afef705c6d8452cfdd9bc9dc92d033086b3",
+  "r02_plane_sha256": "0803e36aee336b28e3f93727d9f7c14a80e48155c5274318529a3679b89309c1",
+  "annex_half_open": [
+    240,
+    640,
+    940,
+    938
+  ],
+  "preserved_cells": 1888552,
+  "added": [
+    {
+      "tag": "screen-drop",
+      "center": [
+        545,
+        684
+      ],
+      "crown": [
+        468,
+        647,
+        154,
+        12
+      ],
+      "weight": [
+        503,
+        684,
+        84,
+        54
+      ],
+      "body_cells": 2756,
+      "join": "screen-drop-join",
+      "cut": [
+        545,
+        663
+      ],
+      "catch": [
+        480,
+        810,
+        130,
+        8
+      ],
+      "initial_catch": 1040,
+      "threshold": 55.0
+    },
+    {
+      "tag": "held-reference",
+      "center": [
+        773,
+        706
+      ],
+      "crown": [
+        696,
+        669,
+        154,
+        12
+      ],
+      "weight": [
+        731,
+        706,
+        84,
+        54
+      ],
+      "body_cells": 2756,
+      "join": "held-reference-join",
+      "cut": [
+        773,
+        685
+      ],
+      "catch": [
+        708,
+        832,
+        130,
+        8
+      ],
+      "initial_catch": 1040,
+      "threshold": 260.0
+    }
+  ],
+  "rectangles": {
+    "scripted": 6179,
+    "effects": 87,
+    "background": 3880
+  },
+  "lights": 12,
+  "checks": [
+    "outside annex byte-identical",
+    "both real steel masses separately 4-connected with empty perimeter",
+    "join expected steel endpoints and empty cut point",
+    "clear vertical drop corridors",
+    "complete actual Oak Timber catch spans",
+    "lower passage through buttress and continuous service floor",
+    "native region/join/foreground IDs unique; bounded rectangles and 12 lights"
+  ],
+  "pending": [
+    "native load, sealed turns, single cut, actual foreground vane retirement and local steel body drop",
+    "weak impact floor loss with untouched reference and upper R01 stable",
+    "ordinary save/reopen and Again exact restoration",
+    "Vulkan render"
+  ]
+}

@@ -385,6 +385,18 @@ window.ACR_CATALOGUE = {
         {
           "label": "Editable exemplar manifest",
           "path": "maps/ACR-0013/sheet-hush-vault-r01.json"
+        },
+        {
+          "label": "R02 · Counterweight Annex (source only; native pending)",
+          "path": "maps/ACR-0013/R02/README.md"
+        },
+        {
+          "label": "R02 · Editable exemplar manifest (unqualified)",
+          "path": "maps/ACR-0013/R02/sheet-hush-vault-r02.json"
+        },
+        {
+          "label": "R02 · Static geometry receipt",
+          "path": "maps/ACR-0013/R02/receipt-static.json"
         }
       ]
     },
