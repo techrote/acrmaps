@@ -442,7 +442,7 @@ window.ACR_CATALOGUE = {
         "reservoirs"
       ],
       "description": "Terraced settling raceways and ceramic-lined sluices feed a clean-liquid reservoir.",
-      "stage": "commissioned",
+      "stage": "wip",
       "image": "art/ACR-0016.png",
       "thumbnail": "thumbs/ACR-0016.webp",
       "width": 1774,
@@ -456,8 +456,28 @@ window.ACR_CATALOGUE = {
       "source_filename": "Silt Crown · Settling Galleries.png",
       "work": [
         {
-          "label": "Map work (commissioned)",
+          "label": "Map v0.1 · notes and native evidence",
           "path": "maps/ACR-0016/README.md"
+        },
+        {
+          "label": "Editable Workbench save ZIP",
+          "path": "maps/ACR-0016/setup-Silt-Crown-v01.zip"
+        },
+        {
+          "label": "Native Vulkan overview",
+          "path": "maps/ACR-0016/overview-vulkan.png"
+        },
+        {
+          "label": "Native upper metering bay",
+          "path": "maps/ACR-0016/metering-vulkan.png"
+        },
+        {
+          "label": "Native lower receiver",
+          "path": "maps/ACR-0016/receiver-vulkan.png"
+        },
+        {
+          "label": "Editable exemplar manifest",
+          "path": "maps/ACR-0016/sheet-siltcrown.json"
         }
       ]
     }

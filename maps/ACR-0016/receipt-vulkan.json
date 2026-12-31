@@ -1,0 +1,54 @@
+{
+  "extent": [
+    1536,
+    768
+  ],
+  "initial": {
+    "middle": 0,
+    "other": 0,
+    "plate_a": 432,
+    "plate_b": 432,
+    "receiver": 0,
+    "tick": 0,
+    "upper": 3792
+  },
+  "middle": {
+    "middle": 1530,
+    "other": 102,
+    "plate_a": 0,
+    "plate_b": 432,
+    "receiver": 0,
+    "tick": 190,
+    "upper": 2311
+  },
+  "passed": true,
+  "receiver": {
+    "middle": 1666,
+    "other": 311,
+    "plate_a": 0,
+    "plate_b": 0,
+    "receiver": 111,
+    "tick": 360,
+    "upper": 1877
+  },
+  "renderer": "Windows",
+  "reset": {
+    "middle": 0,
+    "other": 0,
+    "plate_a": 432,
+    "plate_b": 432,
+    "receiver": 0,
+    "tick": 0,
+    "upper": 3792
+  },
+  "sealed": {
+    "middle": 0,
+    "other": 0,
+    "plate_a": 432,
+    "plate_b": 432,
+    "receiver": 0,
+    "tick": 50,
+    "upper": 3873
+  },
+  "source_plane_sha256": "0b1a44bb19bcbec4d8a04170703704b23e9a0f8304b50f2ea0f491637696fe9d"
+}
