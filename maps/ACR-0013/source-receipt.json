@@ -1,0 +1,34 @@
+{
+  "map_sha256": "240432aeb543a734841bde5675629afef705c6d8452cfdd9bc9dc92d033086b3",
+  "donor_raw_sha256": "9c4558068f16075c4e449b90eb1b524f22eef49f1aafbc9ca1c16d0888fb059d",
+  "donor_extent": [
+    768,
+    512
+  ],
+  "offset": [
+    944,
+    96
+  ],
+  "donor_crop": [
+    0,
+    0,
+    768,
+    396
+  ],
+  "rectangles": {
+    "scripted": 6569,
+    "effects": 81,
+    "background": 3780
+  },
+  "lights": 12,
+  "play_counts": {
+    "1": 186879,
+    "0": 1843137,
+    "62": 60245,
+    "76": 1638,
+    "119": 225,
+    "46": 4416,
+    "77": 612
+  },
+  "reference_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720"
+}

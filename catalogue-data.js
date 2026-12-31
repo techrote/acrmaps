@@ -349,7 +349,7 @@ window.ACR_CATALOGUE = {
         "maintenance"
       ],
       "description": "Suspended weights, angled damping plates and narrow passages.",
-      "stage": "commissioned",
+      "stage": "wip",
       "image": "art/ACR-0013.png",
       "thumbnail": "thumbs/ACR-0013.webp",
       "width": 1774,
@@ -363,8 +363,28 @@ window.ACR_CATALOGUE = {
       "source_filename": "Hush Vault · Resonance Dampers.png",
       "work": [
         {
-          "label": "Map work (commissioned)",
+          "label": "Map R01 · notes and native evidence",
           "path": "maps/ACR-0013/README.md"
+        },
+        {
+          "label": "Editable Workbench save ZIP",
+          "path": "maps/ACR-0013/setup-HushVault-R01.zip"
+        },
+        {
+          "label": "Native Vulkan overview",
+          "path": "maps/ACR-0013/overview-viewport.png"
+        },
+        {
+          "label": "Intact two-bay mechanism",
+          "path": "maps/ACR-0013/two-bay-intact-viewport.png"
+        },
+        {
+          "label": "Actual slab release",
+          "path": "maps/ACR-0013/two-bay-release-viewport.png"
+        },
+        {
+          "label": "Editable exemplar manifest",
+          "path": "maps/ACR-0013/sheet-hush-vault-r01.json"
         }
       ]
     },
