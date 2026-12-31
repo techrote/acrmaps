@@ -1,0 +1,20 @@
+{
+  "parent": "d1e3f4c88aa9789e3e259f1a84079f6aa1092f98183e3ed448b72b6ea404a40d",
+  "candidate": "33f1d7c88f9e7cb5b4313131991e62028a1dfe6cb7657564ae5e8a937358b485",
+  "changed_play_cells": 2966,
+  "outside_zone_byte_equal": true,
+  "zone": [
+    520,
+    80,
+    460,
+    77
+  ],
+  "materials_changed": {
+    "58": 1486,
+    "3": 600,
+    "76": 160,
+    "1": 620,
+    "107": 100
+  },
+  "native_qualified": false
+}

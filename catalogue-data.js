@@ -493,6 +493,30 @@ window.ACR_CATALOGUE = {
         {
           "label": "R04 · Native seated gate",
           "path": "maps/ACR-0013/R04/r04-closed-portal.png"
+        },
+        {
+          "label": "R05 · Shear cassette (native headless-qualified; Vulkan pending)",
+          "path": "maps/ACR-0013/R05/README.md"
+        },
+        {
+          "label": "R05 · Editable exemplar manifest",
+          "path": "maps/ACR-0013/R05/sheet-hush-vault-r05.json"
+        },
+        {
+          "label": "R05 · Editable Play plane",
+          "path": "maps/ACR-0013/R05/sheet-hush-vault-r05.play"
+        },
+        {
+          "label": "R05 · Source recipe",
+          "path": "maps/ACR-0013/R05/make-r05.py"
+        },
+        {
+          "label": "R05 · Native qualification",
+          "path": "maps/ACR-0013/R05/native-qualification.md"
+        },
+        {
+          "label": "R05 · Native headless receipt",
+          "path": "maps/ACR-0013/R05/native-receipt-r05.json"
         }
       ]
     },
@@ -718,6 +742,46 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R05/repair-gallery-received-vulkan.png",
           "label": "R05 · Repair gallery received in Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R06/README.md",
+          "label": "R06 - Split Wash Gallery (native Vulkan-qualified)"
+        },
+        {
+          "path": "maps/ACR-0016/R06/setup-Silt-Crown-v06.zip",
+          "label": "R06 - Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R06/sheet-siltcrown-r06.json",
+          "label": "R06 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R06/sheet-siltcrown-r06.play",
+          "label": "R06 - Editable play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R06/make-r06.py",
+          "label": "R06 - Source recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R06/receipt-native-r06.json",
+          "label": "R06 - Native matched reaction receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R06/receipt-vulkan.json",
+          "label": "R06 - Vulkan receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R06/overview-vulkan.png",
+          "label": "R06 - Native actual overview"
+        },
+        {
+          "path": "maps/ACR-0016/R06/split-gallery-ready-vulkan.png",
+          "label": "R06 - Common header and twin shelves"
+        },
+        {
+          "path": "maps/ACR-0016/R06/split-gallery-received-vulkan.png",
+          "label": "R06 - Selective split receiver"
         }
       ]
     },

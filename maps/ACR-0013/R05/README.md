@@ -1,0 +1,9 @@
+# Hush Vault R05 — Shear cassette
+
+Native editable continuation of ACR-0013 R04. All prior map revisions remain immutable. Reference observed directly: the source concept has staggered catwalks, oversized dark chevron banks, suspended dampers, brassy machinery and recessed amber/green inspection bays; R05 replaces the last part of the upper-left repetitive chevron gallery with one distinct asymmetric mechanical recess, a deliberately offset two-height catch deck, staggered rails, functional material geometry and layered machinery. Its physical weight is **not** a decorative preplaced actor or foreground body.
+
+Enable Breakable and use Click cuts on the **actual steel neck** across x730..737 and y166..171. This is a physical sever of a continuous authored material span, not a cut of a virtual support join. The cassette's left shoulder hits the higher ledge and rotates towards the lower catcher. Again returns the intact visible neck. Both ledges are fixed by authored local hardpoints and prior mechanisms remain live. No automatic startup release or painted duplicate. Player traversal and real-world engineering are not claimed.
+
+Rebuild using python make-r05.py ../R04. The generator checks exact R04 git blob identities and raw Play hash, and adds only 7,290 previously empty Play cells within x640..907/y147..309; all 9 earlier joins, all 6 foreground entries, 32 earlier region entries and existing 12 lights are retained. Run witness-r05.gd with ordinary Godot 4.7 console on a matching, isolated project: --headless --path <godot> --script <witness>, setting HUSH_VAULT_DIR to the folder containing R05 JSON and Play files. See native-qualification.md for exact result.
+
+The native mechanical witness passed; lit Vulkan visual review remains pending owner access to the evaluator. No new native screenshot is claimed or substituted with an illustration.

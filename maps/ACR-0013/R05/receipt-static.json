@@ -1,0 +1,42 @@
+{
+  "format": "source-static-only",
+  "native_qualified": false,
+  "parent_json_git": "809d29864d037a7439896c34abf76dac4442ba08",
+  "parent_play_git": "430233889933ed8acb556f81612539eab45f0509",
+  "parent_raw": "bedbf1ae353ac7212736b1072bfe705fa29a2a6c9b4931c6f9bd168a0802ccc8",
+  "candidate_raw": "2fe84c9d3a43d5a5568baf26bf8244a15a60a39bccff79f87bade4b5c0d0ebcc",
+  "changed_play_cells": 7290,
+  "annex_half_open": [
+    640,
+    147,
+    908,
+    310
+  ],
+  "outside_region_byte_identical": true,
+  "prior_joins_and_foreground_identical": true,
+  "old_structures": {
+    "regions": 32,
+    "joins": 9,
+    "foreground": 6
+  },
+  "cut_half_open": [
+    730,
+    166,
+    738,
+    172
+  ],
+  "expected_sever_cells": 48,
+  "body_design_cells": 3498,
+  "upper_catch": [
+    661,
+    252,
+    80,
+    10
+  ],
+  "lower_catch": [
+    742,
+    286,
+    140,
+    10
+  ]
+}
