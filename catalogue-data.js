@@ -536,16 +536,32 @@ window.ACR_CATALOGUE = {
           "path": "maps/ACR-0016/sheet-siltcrown.json"
         },
         {
-          "label": "R02 · Selective Screen Annex (source only; native pending)",
+          "label": "R02 · Selective Screen Annex (superseded; native loader refused)",
           "path": "maps/ACR-0016/R02/README.md"
         },
         {
-          "label": "R02 · Editable exemplar manifest (unqualified)",
+          "label": "R02 · Original source manifest (superseded)",
           "path": "maps/ACR-0016/R02/sheet-siltcrown-r02.json"
         },
         {
           "label": "R02 · Static geometry receipt",
           "path": "maps/ACR-0016/R02/receipt-static.json"
+        },
+        {
+          "label": "R03 · Selective Screen Annex (native headless qualified)",
+          "path": "maps/ACR-0016/R03/README.md"
+        },
+        {
+          "label": "R03 · Editable exemplar manifest",
+          "path": "maps/ACR-0016/R03/sheet-siltcrown-r03.json"
+        },
+        {
+          "label": "R03 · Native matched reaction receipt",
+          "path": "maps/ACR-0016/R03/receipt-native-r03.json"
+        },
+        {
+          "label": "R03 · Static geometry receipt",
+          "path": "maps/ACR-0016/R03/receipt-static.json"
         }
       ]
     },

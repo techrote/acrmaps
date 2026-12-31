@@ -1,0 +1,35 @@
+{
+  "format": "source-static-geometry-only",
+  "native_qualified": false,
+  "r01_plane_sha256": "0b1a44bb19bcbec4d8a04170703704b23e9a0f8304b50f2ea0f491637696fe9d",
+  "r03_plane_sha256": "20338aaf570c14343920377603eb0faa0d99897649e255b2df7e5a38b89d7553",
+  "extent": [
+    1536,
+    768
+  ],
+  "west_cells_exact": 819456,
+  "lower_rows_exact": 48,
+  "planes": {
+    "scripted": 6230,
+    "effects": 57,
+    "background": 775
+  },
+  "lights": 12,
+  "cabinet_screen_width": 62,
+  "checks": [
+    "west and floor unchanged",
+    "two 62-cell screens and gates exact; open outlet below each",
+    "cabinet side walls",
+    "salt and rust stock identities",
+    "Water and CopperLaminate receiver seed",
+    "slope solid overlap",
+    "negative pan dry",
+    "all layer rectangles bounded"
+  ],
+  "pending": [
+    "ordinary native workbench load and save/reopen",
+    "sealed t50",
+    "open equal gates; Rust no downstream transfer; salt lateral receiver Brine and Verdigris counts",
+    "actual Vulkan overview"
+  ]
+}
