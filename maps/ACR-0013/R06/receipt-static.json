@@ -1,0 +1,40 @@
+{
+  "format": "source-static-only",
+  "native_qualified": false,
+  "parent_json_git": "63e5ff892d5f5ff7acf364661d83eb93f42a17a0",
+  "parent_play_git": "5a1dc8e7b94d97610310e1f9f7d088c95205a81e",
+  "parent_raw": "2fe84c9d3a43d5a5568baf26bf8244a15a60a39bccff79f87bade4b5c0d0ebcc",
+  "candidate_raw": "fd0f88ba61929e1cd4da6b396631d82892519417f1accae04380b48a002716be",
+  "changed_play_cells": 8930,
+  "by_material": {
+    "1": 3980,
+    "3": 1188,
+    "24": 1188,
+    "76": 792,
+    "32": 1782
+  },
+  "annex_half_open": [
+    246,
+    330,
+    628,
+    456
+  ],
+  "outside_region_byte_identical": true,
+  "structures_actors_lights_identical": true,
+  "gates": [
+    [
+      285,
+      364,
+      99,
+      4
+    ],
+    [
+      475,
+      364,
+      99,
+      4
+    ]
+  ],
+  "liquid_initial_each": 1188,
+  "sludge_initial_each": 891
+}

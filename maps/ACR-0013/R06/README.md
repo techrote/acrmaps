@@ -1,0 +1,7 @@
+# Hush Vault — Twin Fluid Dampers R06
+
+A strictly local authored annex inspired by the reference's paired teal vessels, dark framing and amber maintenance details. This fictional material comparison is independent of R05's structural release, rather than another cassette or severed tie. R05 remains separately available, unchanged.
+
+Two matched 99-cell-wide vessels keep their finite material charge separated by removable game-material metering rows. In the ordinary Workbench, use the explicit freemass_v1 liquid mode, open both four-cell-high gate strips (x285..383 and x475..573, y364..367), and progress the simulation. Fresh Water consumes the left ToxicSludge stock; Brine in the right matched vessel does not. The two vessels retain an actual visible transformed/unchanged contrast. Reset by ordinary reopen. No automatic trigger, scripts-in-map, extra actors or structural joins are introduced.
+
+R06 source JSON and deflated Play block are ordinary editable inputs. Run make-r06.py against the exact R05 parent to reproduce them. All 8,930 changed physical cells are additive inside [246,330,628,456); outside Play is byte-identical. Original structures, actors and lights are identical. Local decorative plane edits are confined to that annex. No user foreground, fresh Vulkan capture or interactive claim; the underlying R05 visual qualification does not automatically qualify R06 appearance.

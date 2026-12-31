@@ -517,6 +517,30 @@ window.ACR_CATALOGUE = {
         {
           "label": "R05 · Native headless receipt",
           "path": "maps/ACR-0013/R05/native-receipt-r05.json"
+        },
+        {
+          "label": "R06 · Twin Fluid Dampers (native headless)",
+          "path": "maps/ACR-0013/R06/README.md"
+        },
+        {
+          "label": "R06 · Editable manifest",
+          "path": "maps/ACR-0013/R06/sheet-hush-vault-r06.json"
+        },
+        {
+          "label": "R06 · Editable Play plane",
+          "path": "maps/ACR-0013/R06/sheet-hush-vault-r06.play"
+        },
+        {
+          "label": "R06 · Native qualification",
+          "path": "maps/ACR-0013/R06/native-qualification.md"
+        },
+        {
+          "label": "R06 · Native headless receipt",
+          "path": "maps/ACR-0013/R06/native-receipt-r06.json"
+        },
+        {
+          "label": "R06 · Source recipe",
+          "path": "maps/ACR-0013/R06/make-r06.py"
         }
       ]
     },
@@ -782,6 +806,38 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R06/split-gallery-received-vulkan.png",
           "label": "R06 - Selective split receiver"
+        },
+        {
+          "path": "maps/ACR-0016/R07/README.md",
+          "label": "R07 - Vapor Return Gallery (headless native witness)"
+        },
+        {
+          "path": "maps/ACR-0016/R07/setup-Silt-Crown-v07.zip",
+          "label": "R07 - Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R07/sheet-siltcrown-r07.json",
+          "label": "R07 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R07/sheet-siltcrown-r07.play",
+          "label": "R07 - Editable play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R07/make-r07.py",
+          "label": "R07 - Source recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R07/receipt-native-r07.json",
+          "label": "R07 - Native chained vapor return receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R07/receipt-no-cold-control.json",
+          "label": "R07 - Matched no-cold control"
+        },
+        {
+          "path": "maps/ACR-0016/R07/make-control.py",
+          "label": "R07 - Matched control recipe"
         }
       ]
     },

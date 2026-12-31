@@ -1,0 +1,22 @@
+{
+  "parent": "33f1d7c88f9e7cb5b4313131991e62028a1dfe6cb7657564ae5e8a937358b485",
+  "candidate": "4efc5d7979b944475ac4935dcc109adecac8595bac6c4d88ed584b49ce916a74",
+  "changed_play_cells": 8082,
+  "outside_zone_byte_equal": true,
+  "zone": [
+    1195,
+    164,
+    221,
+    163
+  ],
+  "materials_changed": {
+    "58": 4156,
+    "1": 978,
+    "9": 1152,
+    "3": 850,
+    "76": 176,
+    "8": 770
+  },
+  "native_qualified": true,
+  "vulkan_qualified": false
+}

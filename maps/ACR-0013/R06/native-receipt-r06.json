@@ -1,0 +1,77 @@
+{
+  "cast": {
+    "brine_right_lower": 1188,
+    "brine_right_total": 1188,
+    "gate_left": 0,
+    "gate_right": 0,
+    "sludge_left_total": 0,
+    "sludge_right_total": 891,
+    "tick": 150,
+    "water_left_lower": 2101,
+    "water_left_total": 2101
+  },
+  "extent": [
+    2048,
+    1024
+  ],
+  "godot": {
+    "build": "official",
+    "hash": "5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88",
+    "hex": 263936,
+    "major": 4,
+    "minor": 7,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.7-stable (official)",
+    "timestamp": 0
+  },
+  "initial": {
+    "brine_right_lower": 0,
+    "brine_right_total": 1188,
+    "gate_left": 396,
+    "gate_right": 396,
+    "sludge_left_total": 891,
+    "sludge_right_total": 891,
+    "tick": 0,
+    "water_left_lower": 0,
+    "water_left_total": 1188
+  },
+  "passed": true,
+  "received": {
+    "brine_right_lower": 1188,
+    "brine_right_total": 1188,
+    "gate_left": 0,
+    "gate_right": 0,
+    "sludge_left_total": 0,
+    "sludge_right_total": 891,
+    "tick": 350,
+    "water_left_lower": 2116,
+    "water_left_total": 2116
+  },
+  "renderer": "headless",
+  "reset": {
+    "brine_right_lower": 0,
+    "brine_right_total": 1188,
+    "gate_left": 396,
+    "gate_right": 396,
+    "sludge_left_total": 891,
+    "sludge_right_total": 891,
+    "tick": 0,
+    "water_left_lower": 0,
+    "water_left_total": 1188
+  },
+  "sealed": {
+    "brine_right_lower": 0,
+    "brine_right_total": 1188,
+    "gate_left": 396,
+    "gate_right": 396,
+    "sludge_left_total": 891,
+    "sludge_right_total": 891,
+    "tick": 50,
+    "water_left_lower": 0,
+    "water_left_total": 1188
+  },
+  "source": "de8cf55b6b2c",
+  "source_plane_sha256": "fd0f88ba61929e1cd4da6b396631d82892519417f1accae04380b48a002716be",
+  "water_policy": "freemass_v1"
+}
