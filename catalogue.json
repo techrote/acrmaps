@@ -633,6 +633,35 @@
       "bytes": 3246093,
       "sha256": "309ca307699c60954b92fb8246e116ac4546a02af374909eab9d582d91e9112d",
       "prompt": "prompts/ACR-0018.json"
+    },
+    {
+      "id": "ACR-0019",
+      "title": "Spore Sluice · Rooted Freight Arteries",
+      "category": "Habitation",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "root passages",
+        "fungi",
+        "freight",
+        "flooded galleries",
+        "rails",
+        "overgrowth"
+      ],
+      "description": "A sleeper-ship freight network overrun by giant roots, tiered rail pathways and flooded lower galleries.",
+      "stage": "concept",
+      "image": "art/ACR-0019.png",
+      "thumbnail": "thumbs/ACR-0019.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3963793,
+      "sha256": "b1ad0075162231347375fd449841f8eb10464a69361705cdda8d49ea0fbf7ba8",
+      "prompt": "prompts/ACR-0019.json",
+      "reference_ids": [
+        "ACR-0001"
+      ],
+      "source_filename": "Spore Sluice · Rooted Freight Arteries.png",
+      "work": []
     }
   ]
 }
