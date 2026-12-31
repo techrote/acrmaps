@@ -499,6 +499,35 @@
           "path": "maps/ACR-0016/sheet-siltcrown.json"
         }
       ]
+    },
+    {
+      "id": "ACR-0017",
+      "title": "Mnemonic Reef · Archive Galleries",
+      "category": "Research",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "archive",
+        "crystal",
+        "memory",
+        "optics",
+        "carousel",
+        "cooling"
+      ],
+      "description": "An illuminated mineral archive with ceramic carousels, crystal racks and water-cooled vaults.",
+      "stage": "concept",
+      "image": "art/ACR-0017.png",
+      "thumbnail": "thumbs/ACR-0017.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3819631,
+      "sha256": "d5add4932219928c843eb496f2662ff4bf1e8f047d4709d1e4b77a74de90ebbf",
+      "prompt": "prompts/ACR-0017.json",
+      "reference_ids": [
+        "ACR-0001"
+      ],
+      "source_filename": "Mnemonic Reef · Archive Galleries.png",
+      "work": []
     }
   ]
 }
