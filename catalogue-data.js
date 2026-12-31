@@ -553,6 +553,35 @@ window.ACR_CATALOGUE = {
       ],
       "source_filename": "Mnemonic Reef · Archive Galleries.png",
       "work": []
+    },
+    {
+      "title": "Crown of Casks · Freight Nest",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "freight",
+        "drums",
+        "cradles",
+        "hoists",
+        "transfer tracks",
+        "cargo"
+      ],
+      "description": "Stacked tipping drum cradles, vertical freight lifts and sloping transfer tracks through compact cargo vaults.",
+      "stage": "concept",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Crown of Casks · Freight Nest.png",
+      "work": [],
+      "id": "ACR-0018",
+      "image": "art/ACR-0018.png",
+      "thumbnail": "thumbs/ACR-0018.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3246093,
+      "sha256": "309ca307699c60954b92fb8246e116ac4546a02af374909eab9d582d91e9112d",
+      "prompt": "prompts/ACR-0018.json"
     }
   ]
 };

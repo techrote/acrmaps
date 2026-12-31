@@ -1,0 +1,13 @@
+{
+  "title": "Crown of Casks · Freight Nest",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003"
+  ],
+  "prompt": "Create ONE maximum-native-resolution 2:1 widescreen CyberSand gameplay map concept artwork, titled internally Crown of Casks · Freight Nest (do not draw title). Entirely new sleeper ship district: an intricate cargo exchange built around a tall asymmetric vertical freight nest, densely layered side-on cutaway rooms. Use attached Instrument Wells reference ONLY for the extraordinary map scale, side elevation, architectural density, grunge detail and lighting; not its actual layout. Distinctive stacked half-round docking cradles for cylindrical freight drums, staggered loading docks with visible pivoting brackets, angled diverter chutes, freight hoists, sealed ceramic vaults, removable plates and compact packing rooms, narrow high catwalks, link corridors with clear openings cut through structural legs and zigzag vertical circulation. Visualize a playful range of fictional physical-machine possibilities through these structures alone: paired independent tipping cradles, rolling stock waiting on tilted tracks, cascade of small storage trays, breakaway beams over a broad but not empty lower workshop. In-frame many small varied connected rooms, industrial shadowed rear structure and restrained dark teal, oxidized iron, warm brass, chalky off-white containers, slate blue and localized amber industrial lighting. Visually compelling layered almost painterly metal textures and deeply contrasted directional lighting; selective glints, no neon pink-blue floodlights. Strict orthographic side elevation for 2D gameplay, not perspective or isometric or architectural diagram. Readable walls/floors/stairs/shafts, tightly integrated pathways and continuous multilevel platforms. No giant undifferentiated voids or external skyline, ample playable space within dense detail. Make entire composition zoomed out like the reference and packed with fine hand-painted detail, with coherent large forms. Absolutely no people, humanoids, silhouettes, mannequins, faces, creatures, lettering, numerals, labels, graphic signs, text, watermark, captions or HUD. No weapons. Preserve actual maximum native pixels, no artificial upscale.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "309ca307699c60954b92fb8246e116ac4546a02af374909eab9d582d91e9112d"
+}
