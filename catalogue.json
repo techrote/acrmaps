@@ -870,6 +870,36 @@
       ],
       "source_filename": "Spore Sluice · Rooted Freight Arteries.png",
       "work": []
+    },
+    {
+      "id": "ACR-0020",
+      "title": "Foldgate · Pressure Locks",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2026-12-31",
+      "tags": [
+        "bulkheads",
+        "hatches",
+        "service decks",
+        "locks",
+        "counterweights",
+        "sumps"
+      ],
+      "description": "A dense sleeper-ship pressure-lock district with colossal nested circular hatches, interconnected service decks and green-lit drainage galleries.",
+      "stage": "concept",
+      "image": "art/ACR-0020.png",
+      "thumbnail": "thumbs/ACR-0020.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3540404,
+      "sha256": "7601a08688050a31bffc0e848f7dfe37fb3fa352cd6e9ed0150fa4b5e446e44d",
+      "prompt": "prompts/ACR-0020.json",
+      "reference_ids": [
+        "ACR-0001",
+        "ACR-0003"
+      ],
+      "source_filename": "Foldgate · Pressure Locks.png",
+      "work": []
     }
   ]
 }
