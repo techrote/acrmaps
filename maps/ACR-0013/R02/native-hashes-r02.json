@@ -1,0 +1,116 @@
+{
+  "map_raw_sha256": "0803e36aee336b28e3f93727d9f7c14a80e48155c5274318529a3679b89309c1",
+  "engine_source_identity": "de8cf55b6b2c (source-equivalent Deckwalker #1097 candidate)",
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "godot": {
+    "build": "official",
+    "hash": "5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88",
+    "hex": 263936,
+    "major": 4,
+    "minor": 7,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.7-stable (official)",
+    "timestamp": 0
+  },
+  "files": {
+    "native-headless-receipt-r02.json": {
+      "bytes": 17187,
+      "sha256": "2a99464b33bdb8aa0a841de6960f9696d9f098c1de29f15ee44daff1d0356b67"
+    },
+    "native-qualification.md": {
+      "bytes": 3155,
+      "sha256": "48da30d40deb5d3bd97033d531e6319e9125887ed2ae3492b0235b8fc88dd26c"
+    },
+    "native-vulkan-receipt-r02.json": {
+      "bytes": 17187,
+      "sha256": "09c048a762ff475160848f306d1739d4529a4ecbd3dea162c282e72ee3ebf79a"
+    },
+    "r02-intact-annex.png": {
+      "bytes": 576696,
+      "sha256": "665baafab0d334f7719e8c93aca99d1a17d02588930980e5f2c36a2fc6719e4b"
+    },
+    "r02-overview.png": {
+      "bytes": 1219804,
+      "sha256": "5f6ac1b6acbb585633a83f5ce8421efb54e546864a67d1256b6a6a6c7d94409a"
+    },
+    "r02-strong-impact.png": {
+      "bytes": 650666,
+      "sha256": "2938302d123361221a5cf657072f716095acbd15b9b05f60df7358219fd118ea"
+    },
+    "r02-weak-impact.png": {
+      "bytes": 588908,
+      "sha256": "6bba3161ed40a1175078160b24e53f25c88bf9d9c9cba599b9abe0732cfc1212"
+    }
+  },
+  "source_files": {
+    "make-r02.py": {
+      "bytes": 11209,
+      "sha256": "5d1cc768774f9dca39977426150bc7d7a79ac9179f0a6ef9b026dfcb27f409e2"
+    },
+    "witness-r02.gd": {
+      "bytes": 9570,
+      "sha256": "876d8edce45f5ee5e123fed42e39476f10c83511dde641a508b3854e5f6b6d98"
+    },
+    "sheet-hush-vault-r02.json": {
+      "bytes": 233974,
+      "sha256": "e0e3f1b4fa130c5c16fa62311f9a545a8924e9f91d3d5cf5531f87f39e3217b1"
+    },
+    "sheet-hush-vault-r02.play": {
+      "bytes": 13191,
+      "sha256": "81c4a9ebfa40d193a2cc4346935d59d994ac87fe8bc4836ae33ffa7faa8b1899"
+    },
+    "receipt-static.json": {
+      "bytes": 2369,
+      "sha256": "7a6fcc420a62d07dfc80ae504205487bf8d25e33b67aeef11bea6f13fb0999d1"
+    }
+  },
+  "raw_capture_hashes": {
+    "r02-strong-impact.png": {
+      "bytes": 588608,
+      "sha256": "f57a30a9e651b945d421f1109bfb9764cc5430e29b63fe500772af50387732c3"
+    },
+    "r02-overview.png": {
+      "bytes": 1131170,
+      "sha256": "281729abcfed88740d85fc7c7d797d55f23eb88d291a9c14fce0307cd3eec9cb"
+    },
+    "r02-weak-impact.png": {
+      "bytes": 576396,
+      "sha256": "b2cf708c12325789b5a7f6ffb9c4629a7cdc303484520196265b5e2da7bfc468"
+    },
+    "r02-intact-annex.png": {
+      "bytes": 572692,
+      "sha256": "a97b9bc67a4cb9b4307a551e92b6b4099b8c069220cabb07e402fedf37bbd337"
+    }
+  },
+  "canvas_crop_pixels": {
+    "r02-strong-impact.png": [
+      163,
+      216,
+      1438,
+      885
+    ],
+    "r02-overview.png": [
+      164,
+      248,
+      1436,
+      885
+    ],
+    "r02-weak-impact.png": [
+      235,
+      298,
+      1365,
+      885
+    ],
+    "r02-intact-annex.png": [
+      235,
+      298,
+      1365,
+      885
+    ]
+  },
+  "native_saved_document": {
+    "bytes": 6526598,
+    "sha256": "a390c8be8a255bb2db6a4a2cdfd7030dd2eced5b526c89de6756d6e2692db1fa"
+  }
+}

@@ -386,16 +386,40 @@
           "path": "maps/ACR-0013/sheet-hush-vault-r01.json"
         },
         {
-          "label": "R02 · Counterweight Annex (source only; native pending)",
+          "label": "R02 · Counterweight Annex (native-qualified)",
           "path": "maps/ACR-0013/R02/README.md"
         },
         {
-          "label": "R02 · Editable exemplar manifest (unqualified)",
+          "label": "R02 · Editable exemplar manifest",
           "path": "maps/ACR-0013/R02/sheet-hush-vault-r02.json"
         },
         {
           "label": "R02 · Static geometry receipt",
           "path": "maps/ACR-0013/R02/receipt-static.json"
+        },
+        {
+          "label": "R02 · Native qualification",
+          "path": "maps/ACR-0013/R02/native-qualification.md"
+        },
+        {
+          "label": "R02 · Actual Vulkan overview",
+          "path": "maps/ACR-0013/R02/r02-overview.png"
+        },
+        {
+          "label": "R02 · Intact counterweight bays",
+          "path": "maps/ACR-0013/R02/r02-intact-annex.png"
+        },
+        {
+          "label": "R02 · Weak catch impact",
+          "path": "maps/ACR-0013/R02/r02-weak-impact.png"
+        },
+        {
+          "label": "R02 · Strong catch control",
+          "path": "maps/ACR-0013/R02/r02-strong-impact.png"
+        },
+        {
+          "label": "R02 · Native Vulkan receipt",
+          "path": "maps/ACR-0013/R02/native-vulkan-receipt-r02.json"
         }
       ]
     },
