@@ -2975,7 +2975,7 @@ window.ACR_CATALOGUE = {
         "filtered amber light"
       ],
       "description": "Charcoal and mulberry trunks, translucent pendant seedpods and layered ferns in a dark organic forest with filtered amber illumination. No identifiable built platforms or characters.",
-      "stage": "reference",
+      "stage": "wip",
       "image": "art/ACR-0036.png",
       "thumbnail": "thumbs/ACR-0036.webp",
       "width": 1774,
@@ -3025,6 +3025,42 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0036/R01/palette-diagnostic.png",
           "label": "R01 - Unlit authored-palette diagnostic (NOT native render)"
+        },
+        {
+          "path": "maps/ACR-0036/R02/README.md",
+          "label": "R02 - Drifting pod husk native edit and measured controls"
+        },
+        {
+          "path": "maps/ACR-0036/R02/make-r02.py",
+          "label": "R02 - Reproducible native play-plane edit"
+        },
+        {
+          "path": "maps/ACR-0036/R02/sheet-sable-orchard-r02.json",
+          "label": "R02 - Editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0036/R02/sheet-sable-orchard-r02.play",
+          "label": "R02 - Native compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0036/R02/husk-coordinates.json",
+          "label": "R02 - Exact positive/negative litter coordinates"
+        },
+        {
+          "path": "maps/ACR-0036/R02/witness-r02.gd",
+          "label": "R02 - Actual native falling litter/negative/save witness"
+        },
+        {
+          "path": "maps/ACR-0036/R02/receipt-native-r02.json",
+          "label": "R02 - Native movement, rear-only and reopen receipt"
+        },
+        {
+          "path": "maps/ACR-0036/R02/native-headless.log",
+          "label": "R02 - Actual headless pass log"
+        },
+        {
+          "path": "maps/ACR-0036/R02/setup-Sable_Orchard_R02.zip",
+          "label": "R02 - Ordinary editable native Workbench save"
         }
       ]
     },

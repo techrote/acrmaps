@@ -1,0 +1,157 @@
+{
+  "actors": 0,
+  "full_native_bytes": 6291456,
+  "initial_rear_exact": true,
+  "lights": 6,
+  "material": {
+    "id": 14,
+    "name": "dust",
+    "state": "Powder"
+  },
+  "native_extent": [
+    2048,
+    1024
+  ],
+  "native_workers": 2,
+  "negative_rear_exact": true,
+  "negative_steps": 96,
+  "no_route_claim": true,
+  "observations": [
+    {
+      "groups": [
+        {
+          "count": 43,
+          "max_y": 860,
+          "mean_y": 847.232558139535,
+          "min_y": 835
+        },
+        {
+          "count": 45,
+          "max_y": 792,
+          "mean_y": 778.755555555556,
+          "min_y": 766
+        },
+        {
+          "count": 41,
+          "max_y": 804,
+          "mean_y": 793.463414634146,
+          "min_y": 780
+        }
+      ],
+      "label": "positive exact reopened",
+      "sha256": "d6208e096ffb6547d9608dfdb5919dbd285a80d399a98a68ffd90bdb85434a9d",
+      "terrain_and_outside_exact": true,
+      "tick": 0
+    },
+    {
+      "groups": [
+        {
+          "count": 43,
+          "max_y": 892,
+          "mean_y": 879.232558139535,
+          "min_y": 867
+        },
+        {
+          "count": 45,
+          "max_y": 824,
+          "mean_y": 810.755555555556,
+          "min_y": 798
+        },
+        {
+          "count": 41,
+          "max_y": 836,
+          "mean_y": 825.463414634146,
+          "min_y": 812
+        }
+      ],
+      "label": "positive step32",
+      "sha256": "a6e67b7dc5b8016f5ad8da829023f19aba80af18356c141f0b32bb02b194e250",
+      "terrain_and_outside_exact": true,
+      "tick": 32
+    },
+    {
+      "groups": [
+        {
+          "count": 43,
+          "max_y": 925,
+          "mean_y": 917.790697674419,
+          "min_y": 909
+        },
+        {
+          "count": 45,
+          "max_y": 855,
+          "mean_y": 845.177777777778,
+          "min_y": 838
+        },
+        {
+          "count": 41,
+          "max_y": 857,
+          "mean_y": 853.512195121951,
+          "min_y": 851
+        }
+      ],
+      "label": "positive step96",
+      "sha256": "5b5b103eb6f784445c15b3bc52087c867bdc5c1f45841678cf086c38baa7ba48",
+      "terrain_and_outside_exact": true,
+      "tick": 96
+    },
+    {
+      "groups": [
+        {
+          "count": 0,
+          "max_y": -1,
+          "mean_y": 0.0,
+          "min_y": 1024
+        },
+        {
+          "count": 0,
+          "max_y": -1,
+          "mean_y": 0.0,
+          "min_y": 1024
+        },
+        {
+          "count": 0,
+          "max_y": -1,
+          "mean_y": 0.0,
+          "min_y": 1024
+        }
+      ],
+      "label": "negative rear same coords",
+      "sha256": "98951dbe9d8c4b9f4a783ddd4788ffdbd924f6e3acf9195a29648eaa3edb9138",
+      "terrain_and_outside_exact": true,
+      "tick": 0
+    },
+    {
+      "groups": [
+        {
+          "count": 0,
+          "max_y": -1,
+          "mean_y": 0.0,
+          "min_y": 1024
+        },
+        {
+          "count": 0,
+          "max_y": -1,
+          "mean_y": 0.0,
+          "min_y": 1024
+        },
+        {
+          "count": 0,
+          "max_y": -1,
+          "mean_y": 0.0,
+          "min_y": 1024
+        }
+      ],
+      "label": "negative step96",
+      "sha256": "98951dbe9d8c4b9f4a783ddd4788ffdbd924f6e3acf9195a29648eaa3edb9138",
+      "terrain_and_outside_exact": true,
+      "tick": 96
+    }
+  ],
+  "ordinary_reopen_exact": true,
+  "passed": true,
+  "positive_steps": 96,
+  "rear_unchanged_in_positive": true,
+  "renderer": "headless",
+  "source_raw_sha256": "d6208e096ffb6547d9608dfdb5919dbd285a80d399a98a68ffd90bdb85434a9d"
+}
