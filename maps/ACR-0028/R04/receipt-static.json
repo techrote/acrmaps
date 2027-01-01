@@ -1,0 +1,33 @@
+{
+  "parent": "a8afffa7f50759bc3ccbfceac611853fec2117a2",
+  "raw_play_sha256": "03d804408e81b002bb2a5852abf786c0f4dfe6b362c6ec42a8d9877514d78109",
+  "parent_compressed_sha256": "c8be308f3416cf29de0728348ad505d715d4e8ee301a745c57064de45b3b14e7",
+  "candidate_compressed_sha256": "c8be308f3416cf29de0728348ad505d715d4e8ee301a745c57064de45b3b14e7",
+  "zones": [
+    [
+      750,
+      852,
+      1012,
+      963
+    ],
+    [
+      1036,
+      852,
+      1298,
+      963
+    ]
+  ],
+  "material_id_changes": 44578,
+  "by_zone": [
+    22118,
+    22460
+  ],
+  "added_scripted_rectangles": 388,
+  "before_count": 29655,
+  "after_count": 30043,
+  "source_parent_sha256": "8033934fec8289fb459bced16757e980ff22b9f14de2cef27dd31c07588ed24d",
+  "candidate_source_sha256": "510fa523db7fd236dac155b80c65cc3846dabd96fe668335ba08ea71d72cc0fd",
+  "other_planes_equal": true,
+  "all_original_records_retained": true,
+  "concept_sha256": "f3422d8d2c5233299137de66211886cacf8c588c9572455dcac0da645ccb5df7"
+}

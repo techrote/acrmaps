@@ -2449,6 +2449,62 @@
         {
           "path": "maps/ACR-0028/R03/mid-detail-vulkan.png",
           "label": "R03 native left saddle detail"
+        },
+        {
+          "path": "maps/ACR-0028/R04/README.md",
+          "label": "R04 recessed lamella galleries and native scope"
+        },
+        {
+          "path": "maps/ACR-0028/R04/make-r04.py",
+          "label": "R04 exact-parent rear lamella recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R04/sheet-catenary-basilica-r04.json",
+          "label": "R04 editable layered source"
+        },
+        {
+          "path": "maps/ACR-0028/R04/sheet-catenary-basilica-r04.play",
+          "label": "R04 exact preserved parent Play plane"
+        },
+        {
+          "path": "maps/ACR-0028/R04/receipt-static.json",
+          "label": "R04 exact authored scope and identity"
+        },
+        {
+          "path": "maps/ACR-0028/R04/witness-r04.gd",
+          "label": "R04 matching native authoring identity witness"
+        },
+        {
+          "path": "maps/ACR-0028/R04/receipt-headless.json",
+          "label": "R04 actual native headless layer comparison and ordinary reopen"
+        },
+        {
+          "path": "maps/ACR-0028/R04/setup-Catenary_Basilica_R04.zip",
+          "label": "R04 actual native Workbench editable save"
+        },
+        {
+          "path": "maps/ACR-0028/R04/receipt-vulkan.json",
+          "label": "R04 actual native Vulkan matching rear and Play preservation"
+        },
+        {
+          "path": "maps/ACR-0028/R04/receipt-visual.json",
+          "label": "R04 framebuffer provenance and exact native save identity"
+        },
+        {
+          "path": "maps/ACR-0028/R04/overview-vulkan.png",
+          "label": "R04 full native Vulkan overview"
+        },
+        {
+          "path": "maps/ACR-0028/R04/parent-detail-vulkan.png",
+          "label": "R03 same-world camera before lamella galleries"
+        },
+        {
+          "path": "maps/ACR-0028/R04/detail-vulkan.png",
+          "label": "R04 same-world camera after assemblies"
+        },
+        {
+          "path": "maps/ACR-0028/R04/mid-detail-vulkan.png",
+          "label": "R04 native left lamella detail"
         }
       ]
     },
