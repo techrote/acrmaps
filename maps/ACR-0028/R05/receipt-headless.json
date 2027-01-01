@@ -1,0 +1,103 @@
+{
+  "actors": 0,
+  "actual_steps": 192,
+  "all_rear_reset_exact": true,
+  "bounded_receiver_test": true,
+  "full_native_bytes": 6291456,
+  "full_play_reset_exact": true,
+  "native_workers": 2,
+  "no_new_route_claim": true,
+  "parent_raw_sha256": "03d804408e81b002bb2a5852abf786c0f4dfe6b362c6ec42a8d9877514d78109",
+  "passed": true,
+  "preserved_lights": 12,
+  "preserved_structure_join_count": 2,
+  "rear_sha256": {
+    "background": "632483ec6d391337f056272a08e948f7bafa0365d9c406efeb64f7de307d44a8",
+    "effects": "61b0b74e676aa9c43e56e8610515abd4f0cfcfdd0c19d60e6c821f131b6f84ed",
+    "scripted": "c4967bf1fa48071d0d64bfede498ac96d206ee50874b3ecdc66424e58d0d9854"
+  },
+  "renderer": "headless",
+  "rows": [
+    {
+      "full_play_sha256": "1c3a182414b3730eba13a0341048614c96c597381af9e96fae0db30a4feb7e88",
+      "gate_cells": [
+        216,
+        216
+      ],
+      "label": "authored",
+      "outside_zone_exact": true,
+      "received": [
+        0,
+        0
+      ],
+      "stock": [
+        360,
+        300
+      ],
+      "tick": 0,
+      "unexpected": 0,
+      "walls_exact": true
+    },
+    {
+      "full_play_sha256": "10ff9b15c7a1a67d8a6d9514f58dadc1aa503752132fbfb728e0a52aa0c90fc3",
+      "gate_cells": [
+        216,
+        216
+      ],
+      "label": "both sealed",
+      "outside_zone_exact": true,
+      "received": [
+        0,
+        0
+      ],
+      "stock": [
+        360,
+        300
+      ],
+      "tick": 32,
+      "unexpected": 0,
+      "walls_exact": true
+    },
+    {
+      "full_play_sha256": "efd992031c7e44c398c7b087d84ba643a6a736f4ffe07830f91a03520d0f82a0",
+      "gate_cells": [
+        0,
+        216
+      ],
+      "label": "left open right sealed",
+      "outside_zone_exact": true,
+      "received": [
+        360,
+        0
+      ],
+      "stock": [
+        360,
+        300
+      ],
+      "tick": 112,
+      "unexpected": 0,
+      "walls_exact": true
+    },
+    {
+      "full_play_sha256": "9b3239aa53f6f404efaa3a94c65382342659622ce2b9d7a0473d90207bdc6efe",
+      "gate_cells": [
+        0,
+        0
+      ],
+      "label": "both released",
+      "outside_zone_exact": true,
+      "received": [
+        360,
+        300
+      ],
+      "stock": [
+        360,
+        300
+      ],
+      "tick": 192,
+      "unexpected": 0,
+      "walls_exact": true
+    }
+  ],
+  "source_raw_sha256": "1c3a182414b3730eba13a0341048614c96c597381af9e96fae0db30a4feb7e88"
+}

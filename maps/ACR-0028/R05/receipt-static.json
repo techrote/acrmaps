@@ -1,0 +1,45 @@
+{
+  "parent_archive": "043de87712ee0c2f40069e7bd23cf46f9fa9e913",
+  "parent_recipe_blob": "0b5c1b81675629ec64565351e630cdc6e60e220e",
+  "parent_play_blob": "c464a90dcef9337d6db0fbd2255831c8b29ef9e2",
+  "parent_recipe_sha256": "510fa523db7fd236dac155b80c65cc3846dabd96fe668335ba08ea71d72cc0fd",
+  "parent_raw_sha256": "03d804408e81b002bb2a5852abf786c0f4dfe6b362c6ec42a8d9877514d78109",
+  "candidate_raw_sha256": "1c3a182414b3730eba13a0341048614c96c597381af9e96fae0db30a4feb7e88",
+  "candidate_recipe_sha256": "4c1c851ba2f52eb126ed7b95026eb5dcd236e96fab979a74d697bd0410f23e39",
+  "zone": [
+    530,
+    190,
+    680,
+    310
+  ],
+  "changed_play_cells": 3716,
+  "material_counts": {
+    "1": 2624,
+    "29": 660,
+    "76": 432
+  },
+  "outside_zone_exact": true,
+  "all_original_play_cells_preserved": true,
+  "added_scripted_rectangles": 42,
+  "background_effects_exact": true,
+  "all_old_records_preserved": true,
+  "gates": [
+    [
+      542,
+      238,
+      54,
+      4
+    ],
+    [
+      614,
+      238,
+      54,
+      4
+    ]
+  ],
+  "charges": [
+    360,
+    300
+  ],
+  "concept_sha256": "f3422d8d2c5233299137de66211886cacf8c588c9572455dcac0da645ccb5df7"
+}

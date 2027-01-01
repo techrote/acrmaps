@@ -2574,6 +2574,38 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0028/R04/mid-detail-vulkan.png",
           "label": "R04 native left lamella detail"
+        },
+        {
+          "path": "maps/ACR-0028/R05/README.md",
+          "label": "R05 - Twin Ballast Magazines, native finite release"
+        },
+        {
+          "path": "maps/ACR-0028/R05/make-r05.py",
+          "label": "R05 - Exact-parent magazine map generator"
+        },
+        {
+          "path": "maps/ACR-0028/R05/sheet-catenary-basilica-r05.json",
+          "label": "R05 - Editable native layered recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R05/sheet-catenary-basilica-r05.play",
+          "label": "R05 - Compressed native Play plane"
+        },
+        {
+          "path": "maps/ACR-0028/R05/receipt-static.json",
+          "label": "R05 - Exact parent and bounded placement receipt"
+        },
+        {
+          "path": "maps/ACR-0028/R05/witness-r05.gd",
+          "label": "R05 - Native independent discharge/reset witness"
+        },
+        {
+          "path": "maps/ACR-0028/R05/receipt-headless.json",
+          "label": "R05 - Native sealed and released controls"
+        },
+        {
+          "path": "maps/ACR-0028/R05/setup-Catenary_Basilica_R05.zip",
+          "label": "R05 - Editable ordinary native Workbench save"
         }
       ]
     },
