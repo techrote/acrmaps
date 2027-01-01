@@ -1813,6 +1813,35 @@
       ],
       "source_filename": "Mica Arcade - Circuit Reclamation.png",
       "work": []
+    },
+    {
+      "id": "ACR-0028",
+      "title": "Catenary Basilica · Tensionworks",
+      "category": "Industrial infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "tensionworks",
+        "catenary cables",
+        "winch drums",
+        "suspended catwalks",
+        "ceramic insulators",
+        "triangular service stacks"
+      ],
+      "description": "Dense orthographic industrial tensioning district with asymmetric stacked stairwork, cable galleries, suspended bridges and winding drums.",
+      "stage": "concept",
+      "image": "art/ACR-0028.png",
+      "thumbnail": "thumbs/ACR-0028.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3051149,
+      "sha256": "f3422d8d2c5233299137de66211886cacf8c588c9572455dcac0da645ccb5df7",
+      "prompt": "prompts/ACR-0028.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Catenary Basilica - Tensionworks.png",
+      "work": []
     }
   ]
 }
