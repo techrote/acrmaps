@@ -1,0 +1,16 @@
+{
+  "title": "Mica Arcade · Circuit Reclamation",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003",
+    "ACR-0001"
+  ],
+  "prompt": "Create one original full-map side-elevation concept artwork for a densely inhabited but completely empty-of-people rusted sleeper ship: 'Mica Arcade · Circuit Reclamation'. Match the attached approved Trimap reference images in detailed orthographic industrial cutaway scale, sharp physically legible layered architecture, dark grunge and dramatic local illumination; invent an entirely different scene. The central motif is a giant obsolete electronics reclamation district: huge stepped printed-circuit-format sorting racks, vertical banks of ceramic insulators, asymmetrical densely packed capacitor and relay shelves, enormous folded copper ribbon conductors and busbar rails routed behind cramped inspection decks, angular shield panels and tiny service chambers, a dramatic slanted transfer chute with sorted fragments, small overhead suspended bins and two distinctly different material paths. No real engineering diagrams or labels; all purely fictional architecture. Use weathered muted slate/olive panels, pale mica/ceramic, aged copper, oxide colors, local warm-white spotlights and sparse jade indicator glows, rich depths and distinct foreground steel supports, not an excessive amber flood. Make multiple traversable lateral routes and realistic ladders/stairs/doorways, densely occupied varied small compartments and one interesting larger asymmetric recycling aperture, no giant blank void, coherent full width and height. Strictly SIDE elevation 2D architectural cutaway, no perspective/isometric, one full complete playable conceptual district, no collage, wide 2:1 framing at maximum native detail and resolution. Absolutely NO people anywhere, no human figures, humanoid robots or mannequins, no faces/silhouettes, no lettering, writing, signs, numbers, watermark, logos, HUD or annotations. Not a blueprint. A visually rich, unique high-energy material-interaction map concept.",
+  "actual": {
+    "width": 1774,
+    "height": 887,
+    "bytes": 3484199,
+    "sha256": "c501e1b6d394a41cd92174b90d267a10f6189a2945c454fc1ebbc7e54946d9a5"
+  },
+  "validation": "Native image visually inspected; no people or readable text observed; map concept only."
+}

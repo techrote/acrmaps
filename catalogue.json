@@ -1671,6 +1671,36 @@
       ],
       "source_filename": "Gnomon Exchange - Counterweight Transit.png",
       "work": []
+    },
+    {
+      "id": "ACR-0027",
+      "title": "Mica Arcade · Circuit Reclamation",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "circuit reclamation",
+        "copper busbars",
+        "ceramics",
+        "electronics racks",
+        "sorting chute",
+        "service galleries"
+      ],
+      "description": "A dense obsolete circuit reclamation district, curved copper ribbons, ceramic insulators, sloped debris conveyance and tiered component storage.",
+      "stage": "concept",
+      "image": "art/ACR-0027.png",
+      "thumbnail": "thumbs/ACR-0027.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3484199,
+      "sha256": "c501e1b6d394a41cd92174b90d267a10f6189a2945c454fc1ebbc7e54946d9a5",
+      "prompt": "prompts/ACR-0027.json",
+      "reference_ids": [
+        "ACR-0003",
+        "ACR-0001"
+      ],
+      "source_filename": "Mica Arcade - Circuit Reclamation.png",
+      "work": []
     }
   ]
 }
