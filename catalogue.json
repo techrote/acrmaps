@@ -2990,6 +2990,35 @@
           "label": "R01 - Static water continuity receipt"
         }
       ]
+    },
+    {
+      "id": "ACR-0038",
+      "title": "The Amber Labyrinth · Pumice Lacewood",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "alien forest",
+        "porous lava lacewood",
+        "amber lichen",
+        "natural arches",
+        "jade foliage",
+        "basalt"
+      ],
+      "description": "Intricate porous dark lacewood arches and organic hollows interlock beneath layers of vivid amber, red and jade growth, with warm backlit distant spires and a charcoal basalt substrate. No built platforms or people.",
+      "stage": "reference",
+      "image": "art/ACR-0038.png",
+      "thumbnail": "thumbs/ACR-0038.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 4305174,
+      "sha256": "21869c8d1df91bbd6b8461571a2f64038c22c1ec167d8cb5759343012619a0a7",
+      "prompt": "prompts/ACR-0038.json",
+      "reference_ids": [
+        "ACR-0001"
+      ],
+      "source_filename": "ACR-0038 The Amber Labyrinth - Pumice Lacewood.png",
+      "work": []
     }
   ]
 }
