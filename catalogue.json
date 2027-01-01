@@ -1577,6 +1577,36 @@
       ],
       "source_filename": "Vermilion Galley - Fermentation Decks.png",
       "work": []
+    },
+    {
+      "id": "ACR-0026",
+      "title": "Gnomon Exchange · Counterweight Transit",
+      "category": "Infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "counterweights",
+        "transit lifts",
+        "pulley banks",
+        "cableways",
+        "multi-level decks",
+        "suspended platform"
+      ],
+      "description": "Ancient paired ballast shafts, mechanical counterweight transit and a damaged suspended bridge inside dense maintenance galleries.",
+      "stage": "concept",
+      "image": "art/ACR-0026.png",
+      "thumbnail": "thumbs/ACR-0026.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3264967,
+      "sha256": "baadcbc8206427e50e159709cc03ff3d98b41a4b6a13e369c0900fe7f5de99f5",
+      "prompt": "prompts/ACR-0026.json",
+      "reference_ids": [
+        "ACR-0003",
+        "ACR-0001"
+      ],
+      "source_filename": "Gnomon Exchange - Counterweight Transit.png",
+      "work": []
     }
   ]
 }

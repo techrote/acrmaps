@@ -1,0 +1,16 @@
+{
+  "title": "Gnomon Exchange · Counterweight Transit",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003",
+    "ACR-0001"
+  ],
+  "prompt": "Create one original, extremely detailed side-on orthographic cutaway of the enormous sleeper-ship district 'Gnomon Exchange · Counterweight Transit'. Use attached two reference pictures ONLY for the richly textured realistic industrial illustration style, scale, dense little human-scale architectural bays, dramatic warm directional lighting, and layered grime. Invent a new motif: an old gravitational ballast exchange where heavy rectangular counterweights travel in paired tall open lift shafts, nested pulley machines, stepped transfer decks, and extremely dense service apartments/maintenance rooms around them, connections at many heights, offset diagonal cable runs, a broken suspended platform in a deep vertical well, dark glass viewing corridors, heavy olive-painted steel and weathered warm brass, several restrained luminous cyan transit lamps and natural warm sodium lights. Contrasting cramped room patterns and larger central machine spaces, varied constructive large and small modules, connected traversal floors, doors and routes on all levels. Strict side elevation videogame map framing, front wall removed, no perspective, no exterior skyline, no collage, full image filled to borders with usable connected architecture. Similar exact scale and full-map extent to approved references, strongest native detail, 2:1 wide landscape at maximum native resolution. No people anywhere including silhouetted or tiny white technicians from the reference: empty rooms, no figures/mannequins/characters, no text, lettering, numbers, signs, watermarks, labels, overlays or HUD. Strong foreground/background separation with textured dark structural depths; not a uniform wall of repeated tiny rooms. Material interaction opportunities purely imaginary visual art. One contiguous ambitious composition.",
+  "actual": {
+    "width": 1774,
+    "height": 887,
+    "bytes": 3264967,
+    "sha256": "baadcbc8206427e50e159709cc03ff3d98b41a4b6a13e369c0900fe7f5de99f5"
+  },
+  "validation": "Actual native 1774×887 image visually inspected; no figures, readable labels or annotations observed; map concept only."
+}
