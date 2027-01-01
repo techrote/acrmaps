@@ -684,6 +684,54 @@
         {
           "path": "maps/ACR-0013/R09-lit/received-vulkan.png",
           "label": "R09 opened-left / sealed-right tick452"
+        },
+        {
+          "path": "maps/ACR-0013/R10/README.md",
+          "label": "R10 hanging gallery design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R10/make-r10.py",
+          "label": "R10 reproducible additive composition generator"
+        },
+        {
+          "path": "maps/ACR-0013/R10/witness-r10.gd",
+          "label": "R10 native setup and framebuffer witness"
+        },
+        {
+          "path": "maps/ACR-0013/R10/sheet-hush-vault-r10.json",
+          "label": "R10 native map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R10/sheet-hush-vault-r10.play",
+          "label": "R10 exact preserved Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R10/setup-HushVault-v10.zip",
+          "label": "R10 ordinary Workbench setup"
+        },
+        {
+          "path": "maps/ACR-0013/R10/receipt-static.json",
+          "label": "R10 scope and exact parent identity"
+        },
+        {
+          "path": "maps/ACR-0013/R10/receipt-headless-r10.json",
+          "label": "R10 headless native reset witness"
+        },
+        {
+          "path": "maps/ACR-0013/R10/receipt-vulkan-r10.json",
+          "label": "R10 Vulkan native reset witness"
+        },
+        {
+          "path": "maps/ACR-0013/R10/receipt-capture.json",
+          "label": "R10 native capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R10/overview-vulkan.png",
+          "label": "R10 native overview"
+        },
+        {
+          "path": "maps/ACR-0013/R10/detail-vulkan.png",
+          "label": "R10 native hanging-gallery detail"
         }
       ]
     },

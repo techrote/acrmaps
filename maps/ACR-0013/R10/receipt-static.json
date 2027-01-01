@@ -1,0 +1,21 @@
+{
+  "parent_json_git": "d32ecf8e8404a48bfb0411e1777594df9d9fe038",
+  "parent_play_git": "e0c09d2c02cd3f72ac6349f6a43dc41deda03ec3",
+  "parent_raw_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "candidate_raw_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "play_byte_identical": true,
+  "changed_play_cells": 0,
+  "zone": [
+    925,
+    33,
+    1705,
+    120
+  ],
+  "added_rows": {
+    "scripted": 357,
+    "effects": 0,
+    "background": 151
+  },
+  "structures_actors_lights_routes_rides_identical": true,
+  "native_qualified": false
+}

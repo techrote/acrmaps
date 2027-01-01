@@ -1,0 +1,11 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "full_reopen_equal": true,
+  "method": "forward_plus",
+  "native_bytes": 6291456,
+  "passed": true,
+  "renderer": "Windows",
+  "reopen_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "source_plane_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "tick": 0
+}
