@@ -1,0 +1,24 @@
+{
+  "reference_sha256": "db56ae89280307de98d4b3353c6201ce92437efba020c5aadcf6901d35e972b1",
+  "native_raw_sha256": "98951dbe9d8c4b9f4a783ddd4788ffdbd924f6e3acf9195a29648eaa3edb9138",
+  "extent": [
+    2048,
+    1024
+  ],
+  "rectangles": {
+    "background": 17640,
+    "scripted": 22802,
+    "effects": 1011
+  },
+  "play_cells": {
+    "0": 438370,
+    "1048616": 2697,
+    "1114152": 4227,
+    "1441889": 8268,
+    "100": 70726
+  },
+  "lights": 6,
+  "concept_pixels_sampled": 0,
+  "authoring_method": "deterministic authored polygons and tapered Bezier ribbons, exact 2-cell grid rectangle compaction",
+  "no_route_claim": true
+}

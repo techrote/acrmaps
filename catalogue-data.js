@@ -2873,7 +2873,48 @@ window.ACR_CATALOGUE = {
       "prompt": "prompts/ACR-0036.json",
       "reference_ids": [],
       "source_filename": "ACR-0036 The Sable Orchard - Lanternless Seedfall.png",
-      "work": []
+      "work": [
+        {
+          "path": "maps/ACR-0036/R01/README.md",
+          "label": "R01 - Native editable organic grove and evidence"
+        },
+        {
+          "path": "maps/ACR-0036/R01/make-r01.py",
+          "label": "R01 - Reproducible polygon and tapered-ribbon authoring"
+        },
+        {
+          "path": "maps/ACR-0036/R01/sheet-sable-orchard-r01.json",
+          "label": "R01 - Editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0036/R01/sheet-sable-orchard-r01.play",
+          "label": "R01 - Native compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0036/R01/receipt-static.json",
+          "label": "R01 - Authoring receipt"
+        },
+        {
+          "path": "maps/ACR-0036/R01/witness-r01.gd",
+          "label": "R01 - Native exact save and reopen witness"
+        },
+        {
+          "path": "maps/ACR-0036/R01/receipt-headless.json",
+          "label": "R01 - Native exact rear/Play reopen receipt"
+        },
+        {
+          "path": "maps/ACR-0036/R01/native-headless.log",
+          "label": "R01 - Actual headless native pass log"
+        },
+        {
+          "path": "maps/ACR-0036/R01/setup-Sable_Orchard_R01.zip",
+          "label": "R01 - Ordinary editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0036/R01/palette-diagnostic.png",
+          "label": "R01 - Unlit authored-palette diagnostic (NOT native render)"
+        }
+      ]
     }
   ]
 };
