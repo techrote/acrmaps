@@ -349,7 +349,7 @@ window.ACR_CATALOGUE = {
         "maintenance"
       ],
       "description": "Suspended weights, angled damping plates and narrow passages.",
-      "stage": "WIP",
+      "stage": "wip",
       "image": "art/ACR-0013.png",
       "thumbnail": "thumbs/ACR-0013.webp",
       "width": 1774,
