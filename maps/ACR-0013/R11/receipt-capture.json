@@ -1,0 +1,62 @@
+{
+  "native_headless_pass": true,
+  "native_vulkan_pass": true,
+  "native_rows_identical": true,
+  "full_native_play_reopen_equal": true,
+  "ordinary_save_sha256": "1463475ad2cc464769f92ddfc3dc78c9234a2a39d1ef7f2ca6695fe25515c055",
+  "headless_vulkan_save_identical": true,
+  "native_bytes": 6291456,
+  "source_plane_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "changed_play_cells": 9288,
+  "source_json_git": "ecb302a4fd4088eb102443ad9197ed1cd956a0e0",
+  "source_play_git": "f7942905079b759f128ada2dae6dfb457820e144",
+  "source_witness_git": "76f52734c84850399f9a8d7cac0ec6d0e42a90ef",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "rapier_dll_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "runtime": "Godot 4.7 stable / Rapier2D 0.35.2 / Vulkan 1.4.351 Forward+",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "gpu_lease_start_utc": "2027-01-01T06:31:30.2578251Z",
+  "gpu_lease_end_utc": "2027-01-01T06:31:57.9160978Z",
+  "detail_camera": [
+    1235,
+    491,
+    610,
+    120
+  ],
+  "overview_camera": [
+    0,
+    0,
+    2048,
+    1024
+  ],
+  "images": [
+    {
+      "name": "overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "4429266891924ed1181009a437072b417038cbbca267fa9e60a74e5724a34c3f",
+      "size": 1129879
+    },
+    {
+      "name": "ready-vulkan.png",
+      "dimensions": [
+        1400,
+        275
+      ],
+      "sha256": "3edff302255ff309dcf50d71b71789eca7eb55ea941bf563b6ae64858a4edecb",
+      "size": 200738
+    },
+    {
+      "name": "received-vulkan.png",
+      "dimensions": [
+        1400,
+        275
+      ],
+      "sha256": "b551b30d53c9f234efd13b0f2e957a5bc35c71551592b358b9a2cd6e8e1e4342",
+      "size": 204761
+    }
+  ]
+}

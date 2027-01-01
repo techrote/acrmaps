@@ -1,0 +1,26 @@
+{
+  "parent_raw_sha256": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+  "candidate_raw_sha256": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+  "zone": [
+    1080,
+    20,
+    400,
+    68
+  ],
+  "changed_play_cells": 4950,
+  "prior_nonempty_play_preserved": true,
+  "prior_layer_rectangles_preserved": true,
+  "control_rect": [
+    1232,
+    70,
+    4,
+    11
+  ],
+  "initial_water_cells": 840,
+  "initial_oil_cells": 700,
+  "reference_image_sha256": "1bce86ae649f7c9fabd5492b44eb59506b895653a020049bc01ec7d2da229a1c",
+  "native_qualified": true,
+  "vulkan_qualified": true,
+  "ordinary_save_sha256": "9581116452d6fe1b35038a5270d56337a224891078fb1a531fc7a0702ac7f6fd",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496"
+}

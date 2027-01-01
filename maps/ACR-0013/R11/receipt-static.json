@@ -1,0 +1,36 @@
+{
+  "parent_json_git": "09fd81554eff850cce50cd871ad759b7af6aea35",
+  "parent_play_git": "e0c09d2c02cd3f72ac6349f6a43dc41deda03ec3",
+  "parent_raw_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "candidate_raw_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "changed_play_cells": 9288,
+  "material_counts": {
+    "1": 3696,
+    "256": 936,
+    "76": 1184,
+    "22": 3472
+  },
+  "zone": [
+    1210,
+    500,
+    1900,
+    603
+  ],
+  "structures_actors_lights_routes_rides_identical": true,
+  "steam_stock_each": 1736,
+  "scale_cells_each": 468,
+  "gates": [
+    [
+      1284,
+      551,
+      148,
+      4
+    ],
+    [
+      1644,
+      551,
+      148,
+      4
+    ]
+  ]
+}

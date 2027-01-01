@@ -732,6 +732,58 @@
         {
           "path": "maps/ACR-0013/R10/detail-vulkan.png",
           "label": "R10 native hanging-gallery detail"
+        },
+        {
+          "path": "maps/ACR-0013/R11/README.md",
+          "label": "R11 vapour witness design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R11/make-r11.py",
+          "label": "R11 native recipe generator"
+        },
+        {
+          "path": "maps/ACR-0013/R11/witness-r11.gd",
+          "label": "R11 native causal and capture witness"
+        },
+        {
+          "path": "maps/ACR-0013/R11/sheet-hush-vault-r11.json",
+          "label": "R11 native map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R11/sheet-hush-vault-r11.play",
+          "label": "R11 exact Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R11/setup-HushVault-v11.zip",
+          "label": "R11 ordinary Workbench setup"
+        },
+        {
+          "path": "maps/ACR-0013/R11/receipt-static.json",
+          "label": "R11 scope and exact parent identity"
+        },
+        {
+          "path": "maps/ACR-0013/R11/receipt-headless-r11.json",
+          "label": "R11 headless matched reaction and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R11/receipt-vulkan-r11.json",
+          "label": "R11 Vulkan matched reaction and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R11/receipt-capture.json",
+          "label": "R11 native capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R11/overview-vulkan.png",
+          "label": "R11 native overview"
+        },
+        {
+          "path": "maps/ACR-0013/R11/ready-vulkan.png",
+          "label": "R11 both chambers sealed"
+        },
+        {
+          "path": "maps/ACR-0013/R11/received-vulkan.png",
+          "label": "R11 opened chamber vs sealed twin at tick 96"
         }
       ]
     },
@@ -1373,6 +1425,66 @@
         {
           "path": "maps/ACR-0016/R13/R13-receivers-vulkan.png",
           "label": "R13 comparison - R13 receivers actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R14/README.md",
+          "label": "R14 - Communicating Inspection Vessels"
+        },
+        {
+          "path": "maps/ACR-0016/R14/setup-Silt-Crown-v14.zip",
+          "label": "R14 - Native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R14/sheet-siltcrown-r14.json",
+          "label": "R14 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R14/sheet-siltcrown-r14.play",
+          "label": "R14 - Finite connected Water and Oil Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R14/make-r14.py",
+          "label": "R14 - Editable architectural recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R14/receipt-static.json",
+          "label": "R14 - Authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R14/receipt-native-r14.json",
+          "label": "R14 - Paired native finite-liquid proof"
+        },
+        {
+          "path": "maps/ACR-0016/R14/receipt-vulkan-r14.json",
+          "label": "R14 - Matched Vulkan proof"
+        },
+        {
+          "path": "maps/ACR-0016/R14/witness-r14.gd",
+          "label": "R14 - Native paired witness"
+        },
+        {
+          "path": "maps/ACR-0016/R14/receipt-visual.json",
+          "label": "R14 - Native camera and capture lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R14/R14-overview-vulkan.png",
+          "label": "R14 - R14-overview actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R14/open-ready-vulkan.png",
+          "label": "R14 - open-ready actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R14/open-final-vulkan.png",
+          "label": "R14 - open-final actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R14/closed-ready-vulkan.png",
+          "label": "R14 - closed-ready actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R14/closed-final-vulkan.png",
+          "label": "R14 - closed-final actual Vulkan"
         }
       ]
     },

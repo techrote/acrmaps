@@ -1,0 +1,92 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "full_reopen_equal": true,
+  "method": "forward_plus",
+  "native_bytes": 6291456,
+  "passed": true,
+  "renderer": "Windows",
+  "reopen_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "rows": [
+    {
+      "left": {
+        "gate": 592,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 1736,
+        "steam_upper": 0,
+        "water": 0
+      },
+      "name": "initial",
+      "right": {
+        "gate": 592,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 1736,
+        "steam_upper": 0,
+        "water": 0
+      },
+      "tick": 0
+    },
+    {
+      "left": {
+        "gate": 592,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 1736,
+        "steam_upper": 0,
+        "water": 0
+      },
+      "name": "sealed",
+      "right": {
+        "gate": 592,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 1736,
+        "steam_upper": 0,
+        "water": 0
+      },
+      "tick": 8
+    },
+    {
+      "left": {
+        "gate": 0,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 842,
+        "steam_upper": 894,
+        "water": 0
+      },
+      "name": "transfer",
+      "right": {
+        "gate": 592,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 1736,
+        "steam_upper": 0,
+        "water": 0
+      },
+      "tick": 32
+    },
+    {
+      "left": {
+        "gate": 0,
+        "limestone": 132,
+        "scale": 336,
+        "steam_lower": 0,
+        "steam_upper": 1736,
+        "water": 0
+      },
+      "name": "settled",
+      "right": {
+        "gate": 592,
+        "limestone": 0,
+        "scale": 468,
+        "steam_lower": 1736,
+        "steam_upper": 0,
+        "water": 0
+      },
+      "tick": 96
+    }
+  ],
+  "source_plane_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6"
+}

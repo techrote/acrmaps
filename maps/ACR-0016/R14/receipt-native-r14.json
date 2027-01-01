@@ -1,0 +1,180 @@
+{
+  "adapter": "",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "headless",
+  "rows": [
+    {
+      "arm": "open",
+      "reopen": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+      "samples": [
+        {
+          "counts": {
+            "oil_channel": 0,
+            "oil_left": 700,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 50750,
+            "water_channel": 0,
+            "water_left": 840,
+            "water_right": 0,
+            "water_total": 840,
+            "water_y_sum": 51660
+          },
+          "sha": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+          "tick": 0
+        },
+        {
+          "counts": {
+            "oil_channel": 20,
+            "oil_left": 680,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 45467,
+            "water_channel": 1,
+            "water_left": 841,
+            "water_right": 0,
+            "water_total": 842,
+            "water_y_sum": 62853
+          },
+          "sha": "c8d63db11536e190fbb46e7a7df84cf304f5b3bcf8baffd088df7b53b0b777a7",
+          "tick": 20
+        },
+        {
+          "counts": {
+            "oil_channel": 395,
+            "oil_left": 34,
+            "oil_right": 271,
+            "oil_total": 700,
+            "oil_y_sum": 53600,
+            "water_channel": 6,
+            "water_left": 852,
+            "water_right": 0,
+            "water_total": 858,
+            "water_y_sum": 64060
+          },
+          "sha": "7fd34aca4be86a3cd0cbd2d6c99b3a2cf9bfac22a47faa7f4e7b0d3403d98c2e",
+          "tick": 80
+        },
+        {
+          "counts": {
+            "oil_channel": 185,
+            "oil_left": 4,
+            "oil_right": 511,
+            "oil_total": 700,
+            "oil_y_sum": 54822,
+            "water_channel": 32,
+            "water_left": 843,
+            "water_right": 0,
+            "water_total": 875,
+            "water_y_sum": 65519
+          },
+          "sha": "02237b84ed0c9ab2d437eb9a35c44170bb86ad0e952ed6af2bbe111a76861130",
+          "tick": 160
+        },
+        {
+          "counts": {
+            "oil_channel": 175,
+            "oil_left": 0,
+            "oil_right": 525,
+            "oil_total": 700,
+            "oil_y_sum": 54809,
+            "water_channel": 73,
+            "water_left": 804,
+            "water_right": 0,
+            "water_total": 877,
+            "water_y_sum": 65996
+          },
+          "sha": "9d22a6809e40d1e464b07105c0a2b951f31a4e52570fe6d1c8831547f5767383",
+          "tick": 320
+        }
+      ]
+    },
+    {
+      "arm": "closed",
+      "reopen": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+      "samples": [
+        {
+          "counts": {
+            "oil_channel": 0,
+            "oil_left": 700,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 50750,
+            "water_channel": 0,
+            "water_left": 840,
+            "water_right": 0,
+            "water_total": 840,
+            "water_y_sum": 51660
+          },
+          "sha": "2edc10295112e54718c650be53d9214ffa771ff45edd5161b0405669bbd94e2a",
+          "tick": 0
+        },
+        {
+          "counts": {
+            "oil_channel": 20,
+            "oil_left": 680,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 45467,
+            "water_channel": 1,
+            "water_left": 841,
+            "water_right": 0,
+            "water_total": 842,
+            "water_y_sum": 62853
+          },
+          "sha": "14316f948a8f44b7f7e43b92b149f356a03ef3cf00b490abba4801e4bc6e4b64",
+          "tick": 20
+        },
+        {
+          "counts": {
+            "oil_channel": 181,
+            "oil_left": 519,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 47804,
+            "water_channel": 6,
+            "water_left": 837,
+            "water_right": 0,
+            "water_total": 843,
+            "water_y_sum": 62978
+          },
+          "sha": "bbe7899757690efc243d6f95028a47aa71bdf131af9ae5a8bb1c578b64685664",
+          "tick": 80
+        },
+        {
+          "counts": {
+            "oil_channel": 181,
+            "oil_left": 519,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 47804,
+            "water_channel": 6,
+            "water_left": 837,
+            "water_right": 0,
+            "water_total": 843,
+            "water_y_sum": 62978
+          },
+          "sha": "d63518aa6ba77d2f451f2cc94e6be5ce3986e0ec13d6088e42e809ec736948ea",
+          "tick": 160
+        },
+        {
+          "counts": {
+            "oil_channel": 181,
+            "oil_left": 519,
+            "oil_right": 0,
+            "oil_total": 700,
+            "oil_y_sum": 47804,
+            "water_channel": 6,
+            "water_left": 837,
+            "water_right": 0,
+            "water_total": 843,
+            "water_y_sum": 62978
+          },
+          "sha": "6652c5eb3643af5ce938cb97ca43a9fadd446661a0f784a9dfcbfa4e9aa572da",
+          "tick": 320
+        }
+      ]
+    }
+  ]
+}
