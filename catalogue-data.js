@@ -1974,6 +1974,38 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R18/receipt-visual.json",
           "label": "R18 - Actual framebuffer provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R19/README.md",
+          "label": "R19 - Cast Sediment Bay Recesses"
+        },
+        {
+          "path": "maps/ACR-0016/R19/setup-Silt-Crown-v19.zip",
+          "label": "R19 - Editable ordinary native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R19/sheet-siltcrown-r19.json",
+          "label": "R19 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R19/sheet-siltcrown-r19.play",
+          "label": "R19 - Exact retained R18 Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R19/make-r19.py",
+          "label": "R19 - Rear scenery recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R19/receipt-static.json",
+          "label": "R19 - Static source provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R19/receipt-native-r19.json",
+          "label": "R19 - Matched headless native qualification"
+        },
+        {
+          "path": "maps/ACR-0016/R19/witness-r19.gd",
+          "label": "R19 - Native witness"
         }
       ]
     },
