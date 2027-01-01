@@ -1197,6 +1197,70 @@
         {
           "path": "maps/ACR-0016/R11/receipt-visual.json",
           "label": "R11 - Native camera and GPU lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R12/README.md",
+          "label": "R12 - Terrace Stock Run"
+        },
+        {
+          "path": "maps/ACR-0016/R12/setup-Silt-Crown-v12.zip",
+          "label": "R12 - Native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R12/sheet-siltcrown-r12.json",
+          "label": "R12 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R12/sheet-siltcrown-r12.play",
+          "label": "R12 - Authoritative Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R12/make-r12.py",
+          "label": "R12 - Terrace stock-run recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R12/receipt-static.json",
+          "label": "R12 - Authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R12/receipt-native-r12.json",
+          "label": "R12 - Native open/closed transfer proof"
+        },
+        {
+          "path": "maps/ACR-0016/R12/witness-r12.gd",
+          "label": "R12 - Native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R12/receipt-rejected-partial-control.json",
+          "label": "R12 - Rejected partial closure experiment"
+        },
+        {
+          "path": "maps/ACR-0016/R12/R12-overview-vulkan.png",
+          "label": "R12 - R12-overview actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R12/open-ready-vulkan.png",
+          "label": "R12 - open-ready actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R12/open-final-vulkan.png",
+          "label": "R12 - open-final actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R12/closed-ready-vulkan.png",
+          "label": "R12 - closed-ready actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R12/closed-final-vulkan.png",
+          "label": "R12 - closed-final actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R12/receipt-vulkan-r12.json",
+          "label": "R12 - Matched Vulkan transfer proof"
+        },
+        {
+          "path": "maps/ACR-0016/R12/receipt-visual.json",
+          "label": "R12 - Native camera and GPU lease receipt"
         }
       ]
     },

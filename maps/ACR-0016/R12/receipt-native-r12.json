@@ -1,0 +1,130 @@
+{
+  "adapter": "",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "headless",
+  "rows": [
+    {
+      "arm": "open",
+      "reopen": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+      "samples": [
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 0,
+            "outside": 0,
+            "source": 416,
+            "total": 416
+          },
+          "sha": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+          "tick": 0
+        },
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 82,
+            "outside": 0,
+            "source": 334,
+            "total": 416
+          },
+          "sha": "4568613ebab6cdfff6e412037975288e1a4af776266ddf7a961f738c8fdb7fc6",
+          "tick": 20
+        },
+        {
+          "counts": {
+            "catch": 144,
+            "interstage": 181,
+            "outside": 0,
+            "source": 91,
+            "total": 416
+          },
+          "sha": "a44bd7d96a64921e14a768c6c1588da7b732d9fc28af9f66bc27d8fe2d10c8a8",
+          "tick": 60
+        },
+        {
+          "counts": {
+            "catch": 191,
+            "interstage": 187,
+            "outside": 0,
+            "source": 38,
+            "total": 416
+          },
+          "sha": "cb8cd3daf608e189239a1a89f30d4565076805bf8462116928bd23ac9e6198db",
+          "tick": 120
+        },
+        {
+          "counts": {
+            "catch": 191,
+            "interstage": 187,
+            "outside": 0,
+            "source": 38,
+            "total": 416
+          },
+          "sha": "2b0d2b3fc84bb358c8ffd82e05c5fc5ff68b179761757cda6455b6618e0e0583",
+          "tick": 240
+        }
+      ]
+    },
+    {
+      "arm": "closed",
+      "reopen": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+      "samples": [
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 0,
+            "outside": 0,
+            "source": 416,
+            "total": 416
+          },
+          "sha": "bd75a1c42fa944a1866d3fe5470e1108298596440f5f6de799670c999b0b86a3",
+          "tick": 0
+        },
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 0,
+            "outside": 0,
+            "source": 416,
+            "total": 416
+          },
+          "sha": "f8ce9a02616db1e3a97be3a397dbcefe12e9e8f2604ec67df689371c77cf1fa7",
+          "tick": 20
+        },
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 0,
+            "outside": 0,
+            "source": 416,
+            "total": 416
+          },
+          "sha": "29d95b778597f80a6d282fa620d470c1fca9824d08d7298b37480f78b221952e",
+          "tick": 60
+        },
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 0,
+            "outside": 0,
+            "source": 416,
+            "total": 416
+          },
+          "sha": "df7065884e0784d2a4c76276bf2c3b5cbdcf2b59a61f9b7c6484c1d1c649d9ac",
+          "tick": 120
+        },
+        {
+          "counts": {
+            "catch": 0,
+            "interstage": 0,
+            "outside": 0,
+            "source": 416,
+            "total": 416
+          },
+          "sha": "e41cfa190ba2315def2c62c205e438416bf70a7d13af5637df706a39fa32ee60",
+          "tick": 240
+        }
+      ]
+    }
+  ]
+}
