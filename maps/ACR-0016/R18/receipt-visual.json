@@ -1,0 +1,57 @@
+{
+  "actual_framebuffer": true,
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "renderer": "Windows",
+  "method": "forward_plus",
+  "headless_vulkan_native_rows_exact": true,
+  "execution": {
+    "outcome": "exit=0 pid=22596 desktop=ACAC-Silt-R18-25468",
+    "start": "2027-01-01T11:26:29.8393011Z",
+    "end": "2027-01-01T11:26:59.1101072Z"
+  },
+  "matched_pixel_pairs": [
+    {
+      "scene": "overview",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "changed_pixels": 66891,
+      "changed_bbox": [
+        8,
+        10,
+        1255,
+        624
+      ]
+    },
+    {
+      "scene": "terrace-return",
+      "dimensions": [
+        319,
+        636
+      ],
+      "changed_pixels": 80314,
+      "changed_bbox": [
+        0,
+        2,
+        318,
+        636
+      ]
+    },
+    {
+      "scene": "inspection-bypass",
+      "dimensions": [
+        1400,
+        621
+      ],
+      "changed_pixels": 571456,
+      "changed_bbox": [
+        0,
+        0,
+        1400,
+        620
+      ]
+    }
+  ],
+  "inspection": "Visible inspection apertures, flanged branches and nested lower bypass; unchanged physical Play. Native framebuffer crops, not redrawn."
+}

@@ -1,0 +1,8 @@
+# Hush Vault R15 - Transfer Drum Gallery
+The original ACR-0013 reference includes prominent axial motor housings and bronze/seamed steel pipework. R15 introduces two differently stretched ribbed, recessed axial transfer drums in the central service gallery below the existing small dampers. The stepped bearing blocks, exposed central shaft, copper and brass end rings, rib highlights, and shadowed chassis feet provide round mechanical silhouettes against prior orthogonal decks. These are editable decorative rear structures, not powered mechanisms.
+
+The recipe appends 3,455 Scripted rectangles confined to two zones and exclusively outside occupied Play cells; 20,704 packed Scripted cells change, of which native readback confirms 20,659 material-ID changes (8,720 west / 11,939 east). The existing R01-R14 recipe history is unmodified. Background, Effects, structures, actors, lighting, routes, rides and all 6,291,456 native Play/finish bytes remain exact. The matched R14/R15 witness compares actual native rear material ID arrays and canonical document rectangles, then performs ordinary named Workbench Save/reopen. No physics step, performance claim, actor route or actual machine behavior.
+
+Reproduce via python make-r15.py ../R14; open the ordinary native Workbench setup ZIP. The unchanged Play file is exact compressed parent bytes. See receipts for verified source and native identity.
+
+Actual native Vulkan framebuffer crops on isolated DevRig include before/after with matched requested world camera, overview and drum detail; viewport sizes may differ, so not a registered pixel-difference comparison. Headless and Vulkan ordinary setups are byte-identical.

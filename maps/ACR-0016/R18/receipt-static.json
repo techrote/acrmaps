@@ -1,0 +1,27 @@
+{
+  "parent_raw_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "candidate_raw_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "parent_recipe_git_blob": "5474d104065d1bdfc31f2f0c0482dd04e8f8592b",
+  "parent_play_git_blob": "307e201663796949fa608426b599c80b5f9ec45e",
+  "changed_play_cells": 0,
+  "added_scripted_cells": 10264,
+  "added_scripted_rectangles": 540,
+  "previous_scripted_cells_preserved": true,
+  "prior_layer_rectangles_preserved": true,
+  "existing_lights_and_routes_preserved": true,
+  "new_bounds": [
+    157,
+    265,
+    334,
+    651
+  ],
+  "materials": {
+    "393278": 2884,
+    "65594": 2819,
+    "327742": 2934,
+    "3211383": 590,
+    "458814": 1037
+  },
+  "native_qualified": false,
+  "vulkan_qualified": false
+}

@@ -953,6 +953,62 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R14/mid-detail-vulkan.png",
           "label": "R14 coil silhouette close-up"
+        },
+        {
+          "path": "maps/ACR-0013/R15/README.md",
+          "label": "R15 transfer drum gallery design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R15/make-r15.py",
+          "label": "R15 exact-parent drive architecture generator"
+        },
+        {
+          "path": "maps/ACR-0013/R15/witness-r15.gd",
+          "label": "R15 native layer and Play identity witness"
+        },
+        {
+          "path": "maps/ACR-0013/R15/sheet-hush-vault-r15.json",
+          "label": "R15 layered map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R15/sheet-hush-vault-r15.play",
+          "label": "R15 exact preserved Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R15/setup-HushVault-v15.zip",
+          "label": "R15 ordinary Workbench editable setup"
+        },
+        {
+          "path": "maps/ACR-0013/R15/receipt-static.json",
+          "label": "R15 source scope and identity"
+        },
+        {
+          "path": "maps/ACR-0013/R15/receipt-headless-r15.json",
+          "label": "R15 matched parent headless native scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R15/receipt-capture.json",
+          "label": "R15 qualification and capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R15/receipt-vulkan-r15.json",
+          "label": "R15 actual native Vulkan scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R15/overview-vulkan.png",
+          "label": "R15 native overview"
+        },
+        {
+          "path": "maps/ACR-0013/R15/parent-detail-vulkan.png",
+          "label": "R14 matched before detail"
+        },
+        {
+          "path": "maps/ACR-0013/R15/detail-vulkan.png",
+          "label": "R15 matched after detail"
+        },
+        {
+          "path": "maps/ACR-0013/R15/mid-detail-vulkan.png",
+          "label": "R15 drum profile close-up"
         }
       ]
     },
@@ -1826,6 +1882,62 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R17/receipt-visual.json",
           "label": "R17 - Actual native framebuffer provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R18/README.md",
+          "label": "R18 - Terrace Return Manifolds"
+        },
+        {
+          "path": "maps/ACR-0016/R18/setup-Silt-Crown-v18.zip",
+          "label": "R18 - Editable ordinary native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R18/sheet-siltcrown-r18.json",
+          "label": "R18 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R18/sheet-siltcrown-r18.play",
+          "label": "R18 - Exact retained R17 Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R18/make-r18.py",
+          "label": "R18 - Rear scenery recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R18/receipt-static.json",
+          "label": "R18 - Static source provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R18/receipt-native-r18.json",
+          "label": "R18 - Matched headless native qualification"
+        },
+        {
+          "path": "maps/ACR-0016/R18/witness-r18.gd",
+          "label": "R18 - Native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R18/receipt-vulkan-r18.json",
+          "label": "R18 - Native Vulkan matched preservation proof"
+        },
+        {
+          "path": "maps/ACR-0016/R18/R17-terrace-return.png",
+          "label": "R17 - Same-camera west terraces before manifold"
+        },
+        {
+          "path": "maps/ACR-0016/R18/R18-terrace-return.png",
+          "label": "R18 - Same-camera return manifolds"
+        },
+        {
+          "path": "maps/ACR-0016/R18/R18-overview.png",
+          "label": "R18 - Native full overview"
+        },
+        {
+          "path": "maps/ACR-0016/R18/R18-inspection-bypass.png",
+          "label": "R18 - Native lower bypass detail"
+        },
+        {
+          "path": "maps/ACR-0016/R18/receipt-visual.json",
+          "label": "R18 - Actual framebuffer provenance"
         }
       ]
     },
@@ -2397,6 +2509,35 @@ window.ACR_CATALOGUE = {
         "ACR-0003"
       ],
       "source_filename": "ACR-0030 Ratchet Choir - Escapement Galleries.png",
+      "work": []
+    },
+    {
+      "id": "ACR-0031",
+      "title": "Capillary Foundry · Wick Towers",
+      "category": "Industrial infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "porous ceramic",
+        "wick towers",
+        "capillary channels",
+        "glass troughs",
+        "nocturnal lighting",
+        "layered infrastructure"
+      ],
+      "description": "Dense orthographic ceramic wick-tower district with glowing amber and teal channels, suspended glass collection troughs, narrow industrial decks and deep shadowed recesses.",
+      "stage": "concept",
+      "image": "art/ACR-0031.png",
+      "thumbnail": "thumbs/ACR-0031.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3399373,
+      "sha256": "7d973d0d95f2b382672d90bc254c056936f45664e8ecbe9278a9288fc4798dc8",
+      "prompt": "prompts/ACR-0031.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "ACR-0031 Capillary Foundry - Wick Towers.png",
       "work": []
     }
   ]
