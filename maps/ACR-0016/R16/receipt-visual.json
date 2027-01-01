@@ -1,0 +1,52 @@
+{
+  "renderer": "Vulkan Forward+",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "native_exit": 0,
+  "gpu_lease_start_utc": "2027-01-01T08:34:26.7781212Z",
+  "gpu_lease_end_utc": "2027-01-01T08:35:04.0463031Z",
+  "images": [
+    {
+      "file": "overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "950d6c2536ea7dc951c4f429c64ef06329cf14a79ecaeb72b13ac0fb0c4c09bb"
+    },
+    {
+      "file": "reed-ready-vulkan.png",
+      "dimensions": [
+        1400,
+        381
+      ],
+      "sha256": "cd8c54616dcc1eaf72cad2f31bec17758c84d4ac956d30ac066cd2203bdde0da"
+    },
+    {
+      "file": "reed-received-vulkan.png",
+      "dimensions": [
+        1400,
+        381
+      ],
+      "sha256": "b1c00c0a598d1bcc54d61d77bb02161e546d8b93cc5e821982fcdd77b74cdcae"
+    }
+  ],
+  "same_camera_views": [
+    [
+      0,
+      0,
+      1536,
+      768
+    ],
+    [
+      80,
+      27,
+      272,
+      74
+    ]
+  ],
+  "matched_native_observations": true,
+  "ordinary_save_sha256": "7adc7e40d902ff1bf6ebf34ab7bc4e9ed09b1ab0fec54b0bc95bd876ed366df6",
+  "actual_framebuffer_crops": true,
+  "visually_inspected": true,
+  "foreground_used": false
+}

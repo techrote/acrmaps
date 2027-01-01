@@ -1,0 +1,9 @@
+# Silt Crown R16 - Roof Desalting Cassettes
+
+The original settling-gallery concept has small elevated glass service reservoirs above the sediment terraces. This revision gives that rooftop inspection level real editable native material interaction: a finite Brine header over a lower chamber whose Desalt Reed beds grow from Limestone feet.
+
+Open just the left hazard-stripe plate (x96..185, y58..61) via the Workbench Paint eraser and Play. Leave the identical right chamber sealed. In the actual local native witness, both chambers began with 1,092 Brine, 77 Desalt Reed and 105 Limestone, and both remained dry below the plate at tick 24. The opened receiver contained 828 Brine and 300 Water after 20 more ticks, and 387 Brine / 765 Water by tick 124. Five Reed cells had set into Limestone by that point. The sealed control retained all 1,092 Brine above its intact plate and no water below through tick 374. Simulated liquid cell counts can change during expansion; no mass-conservation assertion. No real-world treatment claims.
+
+All 5,656 new Play cells were initially empty in exact R15. All pre-existing Play bytes outside the new bounded chambers, all rear layer rectangle arrays, actor, route, rides and lighting settings are identical to R15. Native ordinary save and reopen restored the entire candidate 3,538,944-byte Play plane exactly. Earlier R01-R15 remain intact. This is a new material mechanism, not a player traversal assertion.
+
+Native Godot 4.7 / Rapier2D 0.35.2 headless, two native workers, isolated DevRig profile. The exact source parent is acrmaps main 301c462a, R15 JSON a460180f and Play 0130de48. Rebuild with make-r16.py from the sibling R15 files and run witness-r16.gd in the actual native Workbench against the R16 directory. An ordinary editable setup archive is included.

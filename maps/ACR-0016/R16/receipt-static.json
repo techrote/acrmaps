@@ -1,0 +1,27 @@
+{
+  "parent_recipe_git_blob": "a460180fe5cdca0e83937d7bb55f1e03dcc544d9",
+  "parent_play_git_blob": "0130de4854388bf60c038cad313fa0a856bead6f",
+  "parent_raw_sha256": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+  "candidate_raw_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "zones": [
+    [
+      92,
+      34,
+      98,
+      57
+    ],
+    [
+      242,
+      34,
+      98,
+      57
+    ]
+  ],
+  "changed_play_cells": 5656,
+  "prior_nonempty_play_preserved": true,
+  "all_rear_arrays_preserved": true,
+  "native_qualified": true,
+  "ordinary_save_sha256": "7adc7e40d902ff1bf6ebf34ab7bc4e9ed09b1ab0fec54b0bc95bd876ed366df6",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "reopen_full_play_equal": true
+}

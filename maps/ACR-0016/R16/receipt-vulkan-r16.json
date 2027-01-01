@@ -1,0 +1,180 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "control_unchanged": true,
+  "full_reset_exact": true,
+  "initial": {
+    "sealed": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    },
+    "working": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    }
+  },
+  "max_receiver_brine": 828,
+  "max_receiver_water": 765,
+  "method": "forward_plus",
+  "observations": [
+    {
+      "sealed": {
+        "header_brine": 1092,
+        "limestone": 105,
+        "plate": 360,
+        "receiver_brine": 0,
+        "receiver_water": 0,
+        "reed": 77
+      },
+      "tick": 44,
+      "working": {
+        "header_brine": 0,
+        "limestone": 105,
+        "plate": 0,
+        "receiver_brine": 828,
+        "receiver_water": 300,
+        "reed": 77
+      }
+    },
+    {
+      "sealed": {
+        "header_brine": 1092,
+        "limestone": 105,
+        "plate": 360,
+        "receiver_brine": 0,
+        "receiver_water": 0,
+        "reed": 77
+      },
+      "tick": 74,
+      "working": {
+        "header_brine": 0,
+        "limestone": 105,
+        "plate": 0,
+        "receiver_brine": 519,
+        "receiver_water": 623,
+        "reed": 77
+      }
+    },
+    {
+      "sealed": {
+        "header_brine": 1092,
+        "limestone": 105,
+        "plate": 360,
+        "receiver_brine": 0,
+        "receiver_water": 0,
+        "reed": 77
+      },
+      "tick": 124,
+      "working": {
+        "header_brine": 0,
+        "limestone": 110,
+        "plate": 0,
+        "receiver_brine": 387,
+        "receiver_water": 765,
+        "reed": 72
+      }
+    },
+    {
+      "sealed": {
+        "header_brine": 1092,
+        "limestone": 105,
+        "plate": 360,
+        "receiver_brine": 0,
+        "receiver_water": 0,
+        "reed": 77
+      },
+      "tick": 224,
+      "working": {
+        "header_brine": 0,
+        "limestone": 110,
+        "plate": 0,
+        "receiver_brine": 387,
+        "receiver_water": 763,
+        "reed": 72
+      }
+    },
+    {
+      "sealed": {
+        "header_brine": 1092,
+        "limestone": 105,
+        "plate": 360,
+        "receiver_brine": 0,
+        "receiver_water": 0,
+        "reed": 77
+      },
+      "tick": 374,
+      "working": {
+        "header_brine": 0,
+        "limestone": 110,
+        "plate": 0,
+        "receiver_brine": 387,
+        "receiver_water": 762,
+        "reed": 72
+      }
+    }
+  ],
+  "passed": true,
+  "released": {
+    "sealed": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    },
+    "working": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 0,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    }
+  },
+  "renderer": "Windows",
+  "reset": {
+    "sealed": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    },
+    "working": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    }
+  },
+  "sealed": {
+    "sealed": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    },
+    "working": {
+      "header_brine": 1092,
+      "limestone": 105,
+      "plate": 360,
+      "receiver_brine": 0,
+      "receiver_water": 0,
+      "reed": 77
+    }
+  },
+  "source_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113"
+}

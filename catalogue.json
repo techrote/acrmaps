@@ -1661,6 +1661,58 @@
         {
           "path": "maps/ACR-0016/R15/R15-lower-gallery-vulkan.png",
           "label": "R15 comparison - R15 lower-gallery actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R16/README.md",
+          "label": "R16 - Roof Desalting Cassettes"
+        },
+        {
+          "path": "maps/ACR-0016/R16/setup-Silt-Crown-v16.zip",
+          "label": "R16 - Native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R16/sheet-siltcrown-r16.json",
+          "label": "R16 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R16/sheet-siltcrown-r16.play",
+          "label": "R16 - Native Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R16/make-r16.py",
+          "label": "R16 - Paired filter cassette recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R16/receipt-static.json",
+          "label": "R16 - Authoring provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R16/receipt-native-r16.json",
+          "label": "R16 - Native paired material proof"
+        },
+        {
+          "path": "maps/ACR-0016/R16/witness-r16.gd",
+          "label": "R16 - Native witnessed experiment"
+        },
+        {
+          "path": "maps/ACR-0016/R16/receipt-vulkan-r16.json",
+          "label": "R16 - Matching isolated Vulkan experiment"
+        },
+        {
+          "path": "maps/ACR-0016/R16/receipt-visual.json",
+          "label": "R16 - Native visual provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R16/overview-vulkan.png",
+          "label": "R16 - Actual native overview"
+        },
+        {
+          "path": "maps/ACR-0016/R16/reed-ready-vulkan.png",
+          "label": "R16 - Paired chambers before gate removal"
+        },
+        {
+          "path": "maps/ACR-0016/R16/reed-received-vulkan.png",
+          "label": "R16 - Active clean Water and sealed control"
         }
       ]
     },
