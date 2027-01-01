@@ -1542,6 +1542,70 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R14/closed-final-vulkan.png",
           "label": "R14 - closed-final actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R15/README.md",
+          "label": "R15 - Bowl Service Galleries"
+        },
+        {
+          "path": "maps/ACR-0016/R15/setup-Silt-Crown-v15.zip",
+          "label": "R15 - Native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R15/sheet-siltcrown-r15.json",
+          "label": "R15 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R15/sheet-siltcrown-r15.play",
+          "label": "R15 - Byte-identical authoritative Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R15/make-r15.py",
+          "label": "R15 - Connected maintenance gallery recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R15/receipt-static.json",
+          "label": "R15 - Authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R15/receipt-native-r15.json",
+          "label": "R15 - Matched native Play and rear proof"
+        },
+        {
+          "path": "maps/ACR-0016/R15/receipt-vulkan-r15.json",
+          "label": "R15 - Matched Vulkan proof"
+        },
+        {
+          "path": "maps/ACR-0016/R15/witness-r15.gd",
+          "label": "R15 - Native paired witness"
+        },
+        {
+          "path": "maps/ACR-0016/R15/receipt-visual.json",
+          "label": "R15 - Native camera and capture lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R15/R14-overview-vulkan.png",
+          "label": "R15 comparison - R14 overview actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R15/R14-upper-bridge-vulkan.png",
+          "label": "R15 comparison - R14 upper-bridge actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R15/R14-lower-gallery-vulkan.png",
+          "label": "R15 comparison - R14 lower-gallery actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R15/R15-overview-vulkan.png",
+          "label": "R15 comparison - R15 overview actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R15/R15-upper-bridge-vulkan.png",
+          "label": "R15 comparison - R15 upper-bridge actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R15/R15-lower-gallery-vulkan.png",
+          "label": "R15 comparison - R15 lower-gallery actual Vulkan"
         }
       ]
     },

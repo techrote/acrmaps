@@ -1,0 +1,58 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "Windows",
+  "rows": [
+    {
+      "full_play_matches": true,
+      "native_bytes": 3538944,
+      "play0": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+      "play32": "bdf6d95b4343ffb3d90ce8e91fa198bceb5bb1b2d595272dd3f4f989172ee35c",
+      "rear_hashes": [
+        "3e2f66b50fda56411288d1e091d8042cf8722b4084b003be63b5aed7a2a31e7c",
+        "6cabd7408ec5594212ad95002977e62a4f40e9b1bc905cfba61151f0c38eac04",
+        "68dfdab45976f2bd7dc9bf06d4c79152ff1b375203df5b9d70df02e3d3fbdb30",
+        "015b1392ef73f3b2e73570d248985c1d7d8e7d628201dcf9605714baf4792c28",
+        "d715855b148f18b7199c4611752ac5924249ba6cb0c0499b3dd300085ace1be2",
+        "96239f061f7d9118694795f70fceb2cdbaf75762cf82c226474397e4c399dbf3",
+        "2c7840e2cd4a38173c08c4c503fbb53ce2ac0f8fa75e748ee23b8ef65e811920",
+        "ea3d4f981ca5db40aec02799b22bc94c145b2e75afd2210fa177c40eba32fd9e",
+        "a896aad8ba79f0acef86ce6306fbd0511de9e1c3c6ffd388579ab8624b31c064",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+      ],
+      "rear_reopen_exact": true,
+      "rear_sample_cells": 4096,
+      "reopen": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+      "revision": "14",
+      "tick_delta": 32
+    },
+    {
+      "full_play_matches": true,
+      "native_bytes": 3538944,
+      "play0": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+      "play32": "bdf6d95b4343ffb3d90ce8e91fa198bceb5bb1b2d595272dd3f4f989172ee35c",
+      "rear_hashes": [
+        "554a592288c460db4901adfb254b1cbf68a7ce99b563d52636d617ce4e4f1f8b",
+        "ca7f9e9c9a629b4cbdbe7bf2a7bd6f18d81ccd84ffdf5ce800a9c4589111ab2d",
+        "9e411767e2c7a53978ed05926b13fd4c17dc4ef6df23ba7838983e57c7fe8688",
+        "f2e50a8be87faadfdd706615545bd044a7eda0fac6c3660330ed64fcf0f9d5a5",
+        "d715855b148f18b7199c4611752ac5924249ba6cb0c0499b3dd300085ace1be2",
+        "96239f061f7d9118694795f70fceb2cdbaf75762cf82c226474397e4c399dbf3",
+        "2c7840e2cd4a38173c08c4c503fbb53ce2ac0f8fa75e748ee23b8ef65e811920",
+        "ea3d4f981ca5db40aec02799b22bc94c145b2e75afd2210fa177c40eba32fd9e",
+        "a896aad8ba79f0acef86ce6306fbd0511de9e1c3c6ffd388579ab8624b31c064",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+      ],
+      "rear_reopen_exact": true,
+      "rear_sample_cells": 4096,
+      "reopen": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+      "revision": "15",
+      "tick_delta": 32
+    }
+  ]
+}

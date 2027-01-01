@@ -1,0 +1,32 @@
+{
+  "parent_raw_sha256": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+  "candidate_raw_sha256": "8c41bc2187dc1110f37b1a1fe2748b4e5c99837de5f01aa1e196bb11d7c1ae22",
+  "parent_recipe_git_blob": "228e3e467412a8920be2e25596bc8bc67cf04d45",
+  "parent_play_git_blob": "0130de4854388bf60c038cad313fa0a856bead6f",
+  "changed_play_cells": 0,
+  "added_scripted_cells": 14873,
+  "added_scripted_rectangles": 1102,
+  "previous_scripted_cells_preserved": true,
+  "prior_layer_rectangles_preserved": true,
+  "existing_lights_and_routes_preserved": true,
+  "new_bounds": [
+    594,
+    163,
+    1028,
+    647
+  ],
+  "materials": {
+    "393278": 3959,
+    "327742": 5311,
+    "3211383": 507,
+    "3080245": 2041,
+    "65594": 1124,
+    "458814": 1931
+  },
+  "native_qualified": true,
+  "vulkan_qualified": true,
+  "ordinary_save_sha256": "f06d4fbb93113da209f7c566642be931319d22d54eeca7f5ce06d5dee7549f1b",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "matched_play32": "bdf6d95b4343ffb3d90ce8e91fa198bceb5bb1b2d595272dd3f4f989172ee35c",
+  "rear_scope": "four 64x64 scripted ROIs changed, eight background/effects ROIs equal; all 12 rear samples reopen exact"
+}
