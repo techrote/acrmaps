@@ -2775,6 +2775,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0034 The Violet Monsoon - Crownleaf Chasms.png",
       "work": []
+    },
+    {
+      "id": "ACR-0035",
+      "title": "The Silicate Weald · Frostglass Understory",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "alien forest",
+        "crystal trees",
+        "frostglass",
+        "fern understory",
+        "freshwater",
+        "sunbeams"
+      ],
+      "description": "Translucent jade silica growths and mossed basalt beneath tangled dark trees, layered foliage and warm light shafts over an orthographic freshwater cross-section. Entirely organic, no built platforms.",
+      "stage": "reference",
+      "image": "art/ACR-0035.png",
+      "thumbnail": "thumbs/ACR-0035.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 4067331,
+      "sha256": "c6a8da581e5af61c91e757f45994a51af3e09517c031583b4431a7168b09c4bd",
+      "prompt": "prompts/ACR-0035.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0035 The Silicate Weald - Frostglass Understory.png",
+      "work": []
     }
   ]
 }
