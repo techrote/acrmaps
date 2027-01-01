@@ -3426,6 +3426,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0040 Verdigris Basin - Rosette Cathedral.png",
       "work": []
+    },
+    {
+      "id": "ACR-0041",
+      "title": "The Glassbark Reach · Frosted Canopy",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "glassy bark",
+        "frosted canopy",
+        "fractured rock",
+        "coral epiphytes",
+        "cold alpine mist",
+        "silver-blue branches"
+      ],
+      "description": "Cold alien alpine woodland of pale translucent glassbark, slender silver branches, lavender blade-like canopy leaves and interlocked charcoal crags with exposed roots. A restrained coral-red epiphyte accent interrupts the blue and turquoise atmosphere. Original natural composition without people, artificial platforms or structures.",
+      "stage": "reference",
+      "image": "art/ACR-0041.png",
+      "thumbnail": "thumbs/ACR-0041.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3556534,
+      "sha256": "748243beabe6ac9177d1a18adbaa3be27f1a133174dd5eb2010b68174caf55f9",
+      "prompt": "prompts/ACR-0041.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0041 Glassbark Reach - Frosted Canopy.png",
+      "work": []
     }
   ]
 }
