@@ -2621,6 +2621,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0032 Gloamroot - The Lantern Canopy.png",
       "work": []
+    },
+    {
+      "id": "ACR-0033",
+      "title": "The Jade Lung · Lichen-Breath Hollows",
+      "category": "Alien biome",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "alien forest",
+        "fungal membranes",
+        "root hollows",
+        "lichen",
+        "atmospheric depth",
+        "freshwater pool"
+      ],
+      "description": "Porous translucent fungal membranes lace an immense interlocking root forest, soft sunlight and mist reflected in dark freshwater; layered moss, violet lichens and wholly organic passage spaces.",
+      "stage": "concept",
+      "image": "art/ACR-0033.png",
+      "thumbnail": "thumbs/ACR-0033.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3605903,
+      "sha256": "35a98e260cb9fb0fa5431bf2df46b8fb4f81df135f80111bba4293e15767ce56",
+      "prompt": "prompts/ACR-0033.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0033 The Jade Lung - Lichen-Breath Hollows.png",
+      "work": []
     }
   ]
 }
