@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tile-01-vent",
+    "theme": "Oxidized brass vent grille, repeated staggered slots and richly worn metallic rivet details, dark openings and deliberate negative space.",
+    "system": "CyberSand seamless 32x32 tile, inclusive integer coordinates 0..31. Return exactly one closed JSON array only, 8 to 24 purposeful flat ops. Allowed rectangle {\"op\":\"rectangle\",\"x0\":0,\"y0\":0,\"x1\":31,\"y1\":31,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":3,\"material\":7}. Palette: 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 28 Metal, 29 Rust, 35 Glass, 58 Reinforced Concrete, 66 Steel Grating, 70 Ceramic. All shapes must be within 0..31. Design broad material masses then controlled irregular details. Left and right edge pixels must match exactly at every row; top and bottom must match exactly at every column. Use a full-cell base if helpful, with compatible edge-straddling motifs and no conspicuous square border. At least 20% occupied and at least two nonempty material IDs. No text, characters, support wall, perspective, or unsupported operations.",
+    "prompt": "Create a seamless reusable surface tile: Oxidized brass vent grille, repeated staggered slots and richly worn metallic rivet details, dark openings and deliberate negative space. Preserve exact joins on both axes so it reads naturally as a 2x2 repeat; build a strong visual rhythm without text or a border.",
+    "cap": 4096,
+    "retry_cap": 8192,
+    "seed": 1729,
+    "type": "tile"
+  },
+  {
+    "id": "tile-02-roots",
+    "theme": "Alien forest root weave embedded in fractured dark stone, repeated irregular tendrils and small luminous-looking inclusions without obvious square frames.",
+    "system": "CyberSand seamless 32x32 tile, inclusive integer coordinates 0..31. Return exactly one closed JSON array only, 8 to 24 purposeful flat ops. Allowed rectangle {\"op\":\"rectangle\",\"x0\":0,\"y0\":0,\"x1\":31,\"y1\":31,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":3,\"material\":7}. Palette: 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 28 Metal, 29 Rust, 35 Glass, 58 Reinforced Concrete, 66 Steel Grating, 70 Ceramic. All shapes must be within 0..31. Design broad material masses then controlled irregular details. Left and right edge pixels must match exactly at every row; top and bottom must match exactly at every column. Use a full-cell base if helpful, with compatible edge-straddling motifs and no conspicuous square border. At least 20% occupied and at least two nonempty material IDs. No text, characters, support wall, perspective, or unsupported operations.",
+    "prompt": "Create a seamless reusable surface tile: Alien forest root weave embedded in fractured dark stone, repeated irregular tendrils and small luminous-looking inclusions without obvious square frames. Preserve exact joins on both axes so it reads naturally as a 2x2 repeat; build a strong visual rhythm without text or a border.",
+    "cap": 4096,
+    "retry_cap": 8192,
+    "seed": 1766,
+    "type": "tile"
+  },
+  {
+    "id": "tile-03-nacre",
+    "theme": "Layered ceramic nacre and broken slate lamination, overlapping diagonal seams, narrow contrasting cracks and nonuniform edge detail.",
+    "system": "CyberSand seamless 32x32 tile, inclusive integer coordinates 0..31. Return exactly one closed JSON array only, 8 to 24 purposeful flat ops. Allowed rectangle {\"op\":\"rectangle\",\"x0\":0,\"y0\":0,\"x1\":31,\"y1\":31,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":3,\"material\":7}. Palette: 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 28 Metal, 29 Rust, 35 Glass, 58 Reinforced Concrete, 66 Steel Grating, 70 Ceramic. All shapes must be within 0..31. Design broad material masses then controlled irregular details. Left and right edge pixels must match exactly at every row; top and bottom must match exactly at every column. Use a full-cell base if helpful, with compatible edge-straddling motifs and no conspicuous square border. At least 20% occupied and at least two nonempty material IDs. No text, characters, support wall, perspective, or unsupported operations.",
+    "prompt": "Create a seamless reusable surface tile: Layered ceramic nacre and broken slate lamination, overlapping diagonal seams, narrow contrasting cracks and nonuniform edge detail. Preserve exact joins on both axes so it reads naturally as a 2x2 repeat; build a strong visual rhythm without text or a border.",
+    "cap": 4096,
+    "retry_cap": 8192,
+    "seed": 1803,
+    "type": "tile"
+  },
+  {
+    "id": "tile-04-conduit",
+    "theme": "Compact repeated horizontal industrial conduit braid, alternating metal and rust, overlapping ring seams and purposeful dark cavities.",
+    "system": "CyberSand seamless 32x32 tile, inclusive integer coordinates 0..31. Return exactly one closed JSON array only, 8 to 24 purposeful flat ops. Allowed rectangle {\"op\":\"rectangle\",\"x0\":0,\"y0\":0,\"x1\":31,\"y1\":31,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":3,\"material\":7}. Palette: 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 28 Metal, 29 Rust, 35 Glass, 58 Reinforced Concrete, 66 Steel Grating, 70 Ceramic. All shapes must be within 0..31. Design broad material masses then controlled irregular details. Left and right edge pixels must match exactly at every row; top and bottom must match exactly at every column. Use a full-cell base if helpful, with compatible edge-straddling motifs and no conspicuous square border. At least 20% occupied and at least two nonempty material IDs. No text, characters, support wall, perspective, or unsupported operations.",
+    "prompt": "Create a seamless reusable surface tile: Compact repeated horizontal industrial conduit braid, alternating metal and rust, overlapping ring seams and purposeful dark cavities. Preserve exact joins on both axes so it reads naturally as a 2x2 repeat; build a strong visual rhythm without text or a border.",
+    "cap": 4096,
+    "retry_cap": 8192,
+    "seed": 1840,
+    "type": "tile"
+  }
+]
