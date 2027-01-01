@@ -1055,6 +1055,36 @@
       ],
       "source_filename": "Halation Spine - Lightworks.png",
       "work": []
+    },
+    {
+      "id": "ACR-0022",
+      "title": "Lacuna Yard · Patchworks",
+      "category": "Infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "patchwork hull",
+        "reclaimed panels",
+        "assembly bay",
+        "repair galleries",
+        "layered supports",
+        "ceramic steel"
+      ],
+      "description": "A dense hull reclamation and patchwork repair district with overlapping curved panel assemblies, material wells and staggered inspection passages.",
+      "stage": "concept",
+      "image": "art/ACR-0022.png",
+      "thumbnail": "thumbs/ACR-0022.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3600398,
+      "sha256": "79a45b6f806aa62f505613604be689f3047341e18de3e2b8326c0afd92411b3d",
+      "prompt": "prompts/ACR-0022.json",
+      "reference_ids": [
+        "ACR-0001",
+        "ACR-0003"
+      ],
+      "source_filename": "Lacuna Yard - Patchworks.png",
+      "work": []
     }
   ]
 }
