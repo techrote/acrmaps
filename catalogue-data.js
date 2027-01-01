@@ -3020,6 +3020,33 @@ window.ACR_CATALOGUE = {
       ],
       "source_filename": "ACR-0038 The Amber Labyrinth - Pumice Lacewood.png",
       "work": []
+    },
+    {
+      "id": "ACR-0039",
+      "title": "Tempest Spires · Rustleaf Upland",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "upland forest",
+        "corkscrew trunks",
+        "umbrella canopies",
+        "rust-red understory",
+        "graphite rock",
+        "opalescent sky"
+      ],
+      "description": "Wind-twisted slender trunks and spreading burgundy umbrella crowns among sharply broken graphite rocks and copper-red fern growth, against a cold pearly sky. Side-on painting with atmospheric overlapping far silhouettes; no people, structures or sand.",
+      "stage": "reference",
+      "image": "art/ACR-0039.png",
+      "thumbnail": "thumbs/ACR-0039.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3340906,
+      "sha256": "10557045e09d90afda7517fe71876827642fc30ea53277a6abc00cbf6ff3613c",
+      "prompt": "prompts/ACR-0039.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0039 Tempest Spires - Rustleaf Upland.png",
+      "work": []
     }
   ]
 };
