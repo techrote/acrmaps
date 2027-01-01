@@ -3243,6 +3243,33 @@
           "label": "R01 - Unlit authored-palette diagnostic (NOT native render)"
         }
       ]
+    },
+    {
+      "id": "ACR-0040",
+      "title": "The Verdigris Basin · Rosette Cathedral",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "rosette forest",
+        "copper-green leaves",
+        "mossy basalt",
+        "vermilion epiphytes",
+        "layered mist",
+        "peach shafts"
+      ],
+      "description": "Monumental ground-rooted rosette plants with sweeping verdigris strap leaves, vermilion epiphytes, hanging moss and irregular dark volcanic rock, against cool layered mist and peach-filtered shafts. Original natural side-on composition without people, platforms or sand.",
+      "stage": "reference",
+      "image": "art/ACR-0040.png",
+      "thumbnail": "thumbs/ACR-0040.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3713224,
+      "sha256": "6e836c1472208f94c86b241bc5c4e31f05d5acc65f09c4a6dbd05eef168b8544",
+      "prompt": "prompts/ACR-0040.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0040 Verdigris Basin - Rosette Cathedral.png",
+      "work": []
     }
   ]
 }
