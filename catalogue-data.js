@@ -838,6 +838,38 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R07/make-control.py",
           "label": "R07 - Matched control recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R08/README.md",
+          "label": "R08 - Weighed Stock Transfer (native linked witness)"
+        },
+        {
+          "path": "maps/ACR-0016/R08/setup-Silt-Crown-v08.zip",
+          "label": "R08 - Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R08/sheet-siltcrown-r08.json",
+          "label": "R08 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R08/sheet-siltcrown-r08.play",
+          "label": "R08 - Editable Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R08/make-r08.py",
+          "label": "R08 - Source recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R08/receipt-native-r08.json",
+          "label": "R08 - Native linked-vs-broken receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R08/witness-r08.gd",
+          "label": "R08 - Native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R08/receipt-rejected-paired-edit.json",
+          "label": "R08 - Rejected combined edit receipt"
         }
       ]
     },

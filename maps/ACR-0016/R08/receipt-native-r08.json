@@ -1,0 +1,205 @@
+{
+  "both_sensors_received_powder": true,
+  "control_unchanged": true,
+  "extent": [
+    1536,
+    768
+  ],
+  "initial": {
+    "broken": {
+      "bolt": 1,
+      "filings": 0,
+      "gate": 80,
+      "input_sand": 300,
+      "salt_receiver": 0,
+      "salt_upper": 741,
+      "sand_on_sensor": 0
+    },
+    "linked": {
+      "bolt": 1,
+      "filings": 0,
+      "gate": 80,
+      "input_sand": 300,
+      "salt_receiver": 0,
+      "salt_upper": 741,
+      "sand_on_sensor": 0
+    },
+    "tick": 0
+  },
+  "max_linked_filings": 1,
+  "max_linked_salt_received": 355,
+  "min_linked_bolt": 0,
+  "observations": [
+    {
+      "broken": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 0
+      },
+      "linked": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 0
+      },
+      "tick": 70
+    },
+    {
+      "broken": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "linked": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "tick": 100
+    },
+    {
+      "broken": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "linked": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "tick": 150
+    },
+    {
+      "broken": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "linked": {
+        "bolt": 0,
+        "filings": 1,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 55,
+        "salt_upper": 685,
+        "sand_on_sensor": 30
+      },
+      "tick": 250
+    },
+    {
+      "broken": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "linked": {
+        "bolt": 0,
+        "filings": 1,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 205,
+        "salt_upper": 535,
+        "sand_on_sensor": 30
+      },
+      "tick": 400
+    },
+    {
+      "broken": {
+        "bolt": 1,
+        "filings": 0,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 0,
+        "salt_upper": 741,
+        "sand_on_sensor": 30
+      },
+      "linked": {
+        "bolt": 0,
+        "filings": 1,
+        "gate": 0,
+        "input_sand": 300,
+        "salt_receiver": 355,
+        "salt_upper": 385,
+        "sand_on_sensor": 30
+      },
+      "tick": 550
+    }
+  ],
+  "passed": true,
+  "renderer": "headless",
+  "reset": {
+    "broken": {
+      "bolt": 1,
+      "filings": 0,
+      "gate": 80,
+      "input_sand": 300,
+      "salt_receiver": 0,
+      "salt_upper": 741,
+      "sand_on_sensor": 0
+    },
+    "linked": {
+      "bolt": 1,
+      "filings": 0,
+      "gate": 80,
+      "input_sand": 300,
+      "salt_receiver": 0,
+      "salt_upper": 741,
+      "sand_on_sensor": 0
+    },
+    "tick": 0
+  },
+  "sealed": {
+    "broken": {
+      "bolt": 1,
+      "filings": 0,
+      "gate": 80,
+      "input_sand": 300,
+      "salt_receiver": 0,
+      "salt_upper": 741,
+      "sand_on_sensor": 0
+    },
+    "linked": {
+      "bolt": 1,
+      "filings": 0,
+      "gate": 80,
+      "input_sand": 300,
+      "salt_receiver": 0,
+      "salt_upper": 741,
+      "sand_on_sensor": 0
+    },
+    "tick": 50
+  },
+  "source_plane_sha256": "5a068dcab978e409208fcdd70c1219d008ea673491ea2a869fd355d31d4f0efb"
+}
