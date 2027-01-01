@@ -2914,6 +2914,33 @@
           "label": "R01 - Unlit authored-palette diagnostic (NOT native render)"
         }
       ]
+    },
+    {
+      "id": "ACR-0037",
+      "title": "The Thalassic Crown · Tideward Gills",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "alien tidal forest",
+        "ribbed violet gills",
+        "basalt",
+        "aquatic vines",
+        "bioluminescence",
+        "cobalt pool"
+      ],
+      "description": "Huge pleated violet gill fans over fractured charcoal basalt and dense fern-like growth, with turquoise filaments beneath a continuous dark-water section and coral-orange accents. Natural layered organic scene, no built platforms or people.",
+      "stage": "reference",
+      "image": "art/ACR-0037.png",
+      "thumbnail": "thumbs/ACR-0037.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 4116849,
+      "sha256": "cbfd1e8c747f3934df8370c5be683f6219b71ba4f5261f3f1ac8485a9daf0e02",
+      "prompt": "prompts/ACR-0037.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0037 The Thalassic Crown - Tideward Gills.png",
+      "work": []
     }
   ]
 }
