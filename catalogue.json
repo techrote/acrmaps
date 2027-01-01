@@ -2281,6 +2281,62 @@
         {
           "path": "maps/ACR-0028/R02/inspection-span-vulkan.png",
           "label": "R02 central inspection span Vulkan detail"
+        },
+        {
+          "path": "maps/ACR-0028/R03/README.md",
+          "label": "R03 tension-distribution saddles and native scope"
+        },
+        {
+          "path": "maps/ACR-0028/R03/make-r03.py",
+          "label": "R03 exact-parent rear saddle recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R03/sheet-catenary-basilica-r03.json",
+          "label": "R03 editable layered source"
+        },
+        {
+          "path": "maps/ACR-0028/R03/sheet-catenary-basilica-r03.play",
+          "label": "R03 exact preserved parent Play plane"
+        },
+        {
+          "path": "maps/ACR-0028/R03/receipt-static.json",
+          "label": "R03 exact authored scope and identity"
+        },
+        {
+          "path": "maps/ACR-0028/R03/witness-r03.gd",
+          "label": "R03 matching native authoring identity witness"
+        },
+        {
+          "path": "maps/ACR-0028/R03/receipt-headless.json",
+          "label": "R03 actual native headless layer comparison and ordinary reopen"
+        },
+        {
+          "path": "maps/ACR-0028/R03/setup-Catenary_Basilica_R03.zip",
+          "label": "R03 actual native Workbench editable save"
+        },
+        {
+          "path": "maps/ACR-0028/R03/receipt-vulkan.json",
+          "label": "R03 actual native Vulkan matching rear and Play preservation"
+        },
+        {
+          "path": "maps/ACR-0028/R03/receipt-visual.json",
+          "label": "R03 framebuffer provenance and exact native save identity"
+        },
+        {
+          "path": "maps/ACR-0028/R03/overview-vulkan.png",
+          "label": "R03 full native Vulkan overview"
+        },
+        {
+          "path": "maps/ACR-0028/R03/parent-detail-vulkan.png",
+          "label": "R02 same-world camera before saddle assemblies"
+        },
+        {
+          "path": "maps/ACR-0028/R03/detail-vulkan.png",
+          "label": "R03 same-world camera after assemblies"
+        },
+        {
+          "path": "maps/ACR-0028/R03/mid-detail-vulkan.png",
+          "label": "R03 native left saddle detail"
         }
       ]
     },

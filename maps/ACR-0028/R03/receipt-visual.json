@@ -1,0 +1,73 @@
+{
+  "backend": "Vulkan/Forward+",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "native_save_sha256": "29972787fcb72aaa2a7513de57c1a101eee7a2f57d007e31f3eb4537427b8edd",
+  "headless_save_equal": true,
+  "matched_native_layers": true,
+  "render_exit": 0,
+  "lease_start": "2027-01-01T09:40:17.7325282Z",
+  "lease_end": "2027-01-01T09:40:48.2464889Z",
+  "capture": "Actual isolated viewport crop, no owner desktop or UI screenshot",
+  "camera_world_bounds": {
+    "overview": [
+      0,
+      0,
+      2048,
+      1024
+    ],
+    "parent_detail": [
+      600,
+      180,
+      830,
+      330
+    ],
+    "detail": [
+      600,
+      180,
+      830,
+      330
+    ],
+    "mid_detail": [
+      610,
+      175,
+      190,
+      330
+    ]
+  },
+  "images": [
+    {
+      "file": "overview-vulkan.png",
+      "sha256": "d38c3a325ee9a1d838dc9e8dbe2fc69c211988b0ae41b0b731cf919195b36bc0",
+      "resolution": [
+        1272,
+        636
+      ]
+    },
+    {
+      "file": "parent-detail-vulkan.png",
+      "sha256": "ab1ec59fb39a57d8a39150326cbe86692089f2e98c88113c51dd48d395dc65fe",
+      "resolution": [
+        1400,
+        557
+      ]
+    },
+    {
+      "file": "detail-vulkan.png",
+      "sha256": "2bf635f85e666be2dfadc093cf33b8754c8ef5dc6fcf0614ebfb9c64cfde86a2",
+      "resolution": [
+        1400,
+        557
+      ]
+    },
+    {
+      "file": "mid-detail-vulkan.png",
+      "sha256": "ad621a4ad72e309967470ff87cc552392473d1321e83c5f072b2711420793ef8",
+      "resolution": [
+        366,
+        636
+      ]
+    }
+  ],
+  "observed": "Four dark chamfered housings enclosing winding ribs and bronze octagonal bearings visually anchor the two central cable towers. Parent and candidate detail reviewed; cables and span remain evident.",
+  "first_capture_wrapper_failure": "Stale R14 input directory; wrapper-only correction before successful matched capture, same native witness."
+}
