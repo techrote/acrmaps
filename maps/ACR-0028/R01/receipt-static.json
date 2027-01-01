@@ -1,0 +1,36 @@
+{
+  "map_sha256": "162436463a3d5b1e90ad6e723aae5228d9be49b65cffb38a866a9741c708bc94",
+  "extent": [
+    2048,
+    1024
+  ],
+  "bounds_conform": true,
+  "continuous_floor": {
+    "x": [
+      12,
+      2035
+    ],
+    "y": 991,
+    "clear_adjacent_y": 990
+  },
+  "rectangles": {
+    "background": 1623,
+    "scripted": 27914,
+    "effects": 250
+  },
+  "lights": 12,
+  "play_counts": {
+    "1": 252900,
+    "0": 1834526,
+    "62": 9726
+  },
+  "reference_sha256": "f3422d8d2c5233299137de66211886cacf8c588c9572455dcac0da645ccb5df7",
+  "structures": {
+    "regions": 3,
+    "joins": 2
+  },
+  "native_qualified": true,
+  "vulkan_qualified": true,
+  "native_save_sha256": "4fd00f0198908165e7996ab69c48783ceab4dcd591f1c05728e95d2d0fba38f9",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496"
+}

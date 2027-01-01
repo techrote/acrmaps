@@ -1,0 +1,139 @@
+{
+  "checks": 29,
+  "descended": true,
+  "driver": "vulkan",
+  "extent": [
+    2048,
+    1024
+  ],
+  "failed": [],
+  "godot": {
+    "build": "official",
+    "hash": "5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88",
+    "hex": 263936,
+    "major": 4,
+    "minor": 7,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.7-stable (official)",
+    "timestamp": 0
+  },
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "observations": [
+    {
+      "catch": 1,
+      "label": "held",
+      "load": 62,
+      "loose": 0,
+      "lower_floor": 1,
+      "ties": {
+        "TieEast": {
+          "active": true,
+          "id": "TieEast",
+          "limit": 104000.0,
+          "load": 4710.0,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0647055804729462
+        },
+        "TieWest": {
+          "active": true,
+          "id": "TieWest",
+          "limit": 104000.0,
+          "load": 4611.875,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0642493590712547
+        }
+      },
+      "turn": 16
+    },
+    {
+      "catch": 1,
+      "label": "west-cut",
+      "load": 62,
+      "loose": 0,
+      "lower_floor": 1,
+      "ties": {
+        "TieEast": {
+          "active": true,
+          "id": "TieEast",
+          "limit": 104000.0,
+          "load": 9321.8740234375,
+          "missing": false,
+          "retired": false,
+          "stress": 0.219718560576439
+        },
+        "TieWest": {
+          "active": false,
+          "id": "TieWest",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": true,
+          "stress": 0.0642493590712547
+        }
+      },
+      "turn": 36
+    },
+    {
+      "catch": 1,
+      "label": "both-cut",
+      "load": 0,
+      "loose": 1,
+      "lower_floor": 1,
+      "ties": {
+        "TieEast": {
+          "active": false,
+          "id": "TieEast",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": true,
+          "stress": 0.219718560576439
+        },
+        "TieWest": {
+          "active": false,
+          "id": "TieWest",
+          "limit": 104000.0,
+          "load": 0.0,
+          "missing": false,
+          "retired": true,
+          "stress": 0.0642493590712547
+        }
+      },
+      "turn": 86
+    },
+    {
+      "catch": 1,
+      "label": "reset",
+      "load": 62,
+      "loose": 0,
+      "lower_floor": 1,
+      "ties": {
+        "TieEast": {
+          "active": true,
+          "id": "TieEast",
+          "limit": 104000.0,
+          "load": 4710.0,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0647055804729462
+        },
+        "TieWest": {
+          "active": true,
+          "id": "TieWest",
+          "limit": 104000.0,
+          "load": 4611.875,
+          "missing": false,
+          "retired": false,
+          "stress": 0.0642493590712547
+        }
+      },
+      "turn": 0
+    }
+  ],
+  "peak_y": 271.901153564453,
+  "source": "de8cf55b6b2c",
+  "source_plane_sha256": "162436463a3d5b1e90ad6e723aae5228d9be49b65cffb38a866a9741c708bc94"
+}

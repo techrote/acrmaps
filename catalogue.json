@@ -1841,7 +1841,60 @@
         "ACR-0003"
       ],
       "source_filename": "Catenary Basilica - Tensionworks.png",
-      "work": []
+      "work": [
+        {
+          "path": "maps/ACR-0028/R01/README.md",
+          "label": "R01 - Catenary Basilica Tensionworks"
+        },
+        {
+          "path": "maps/ACR-0028/R01/setup-Catenary_Basilica_R01.zip",
+          "label": "R01 - native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0028/R01/sheet-catenary-basilica-r01.json",
+          "label": "R01 - editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0028/R01/sheet-catenary-basilica-r01.play",
+          "label": "R01 - authored native Play material plane"
+        },
+        {
+          "path": "maps/ACR-0028/R01/make.py",
+          "label": "R01 - deterministic native architecture recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R01/witness.gd",
+          "label": "R01 - native two-tie structural witness"
+        },
+        {
+          "path": "maps/ACR-0028/R01/receipt-static.json",
+          "label": "R01 - authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0028/R01/receipt-headless.json",
+          "label": "R01 - headless actual native proof"
+        },
+        {
+          "path": "maps/ACR-0028/R01/receipt-vulkan.json",
+          "label": "R01 - isolated Vulkan actual native proof"
+        },
+        {
+          "path": "maps/ACR-0028/R01/receipt-visual.json",
+          "label": "R01 - actual framebuffer crop and capture receipt"
+        },
+        {
+          "path": "maps/ACR-0028/R01/overview-vulkan.png",
+          "label": "R01 - actual Vulkan overview vulkan"
+        },
+        {
+          "path": "maps/ACR-0028/R01/tension-held-vulkan.png",
+          "label": "R01 - actual Vulkan tension held vulkan"
+        },
+        {
+          "path": "maps/ACR-0028/R01/tension-released-vulkan.png",
+          "label": "R01 - actual Vulkan tension released vulkan"
+        }
+      ]
     }
   ]
 }
