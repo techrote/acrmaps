@@ -1,0 +1,88 @@
+{
+  "actors": 0,
+  "actual_steps": 96,
+  "flow_rows": [
+    {
+      "actual_plane_sha256": "6dc03a15db607ace7f803d204d452ed46f35376aec1aec4c54d9e98fe74615d7",
+      "global_water_cells": 210304,
+      "label": "initial dry hollows",
+      "matched_parent_plane_sha256": "d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2",
+      "matched_parent_water_cells": 210304,
+      "outer_boundary_water": 0,
+      "outside_non_water_empty_differences": 0,
+      "outside_zone_differences": 0,
+      "sealed_hollow_water": 0,
+      "tick": 0,
+      "wet_hollow_water": 0
+    },
+    {
+      "actual_plane_sha256": "01220a3088c088dcae63ed963216fb72bd905d4af3cf1a299d3178720c058535",
+      "global_water_cells": 210366,
+      "label": "native tide",
+      "matched_parent_plane_sha256": "d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2",
+      "matched_parent_water_cells": 210304,
+      "outer_boundary_water": 0,
+      "outside_non_water_empty_differences": 0,
+      "outside_zone_differences": 362,
+      "sealed_hollow_water": 0,
+      "tick": 16,
+      "wet_hollow_water": 0
+    },
+    {
+      "actual_plane_sha256": "bb0f158ea4e000262838bb5113581e4c04ca1853904a993320ebe28be69a35a0",
+      "global_water_cells": 210363,
+      "label": "native tide",
+      "matched_parent_plane_sha256": "d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2",
+      "matched_parent_water_cells": 210304,
+      "outer_boundary_water": 0,
+      "outside_non_water_empty_differences": 0,
+      "outside_zone_differences": 696,
+      "sealed_hollow_water": 0,
+      "tick": 48,
+      "wet_hollow_water": 179
+    },
+    {
+      "actual_plane_sha256": "2d2d7aaa3e3851dfd432ce245d2e68663eea11ae69acd7284c71b7d82bae1760",
+      "global_water_cells": 210381,
+      "label": "native tide",
+      "matched_parent_plane_sha256": "d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2",
+      "matched_parent_water_cells": 210304,
+      "outer_boundary_water": 0,
+      "outside_non_water_empty_differences": 0,
+      "outside_zone_differences": 1073,
+      "sealed_hollow_water": 0,
+      "tick": 96,
+      "wet_hollow_water": 575
+    }
+  ],
+  "full_native_bytes": 6291456,
+  "full_play_reopen_exact": true,
+  "lights": 8,
+  "matched_parent_ticks": [
+    0,
+    16,
+    48,
+    96
+  ],
+  "native_continuous_surface_width": 1988,
+  "native_flow_only_no_mass_claim": true,
+  "native_rectangles_exact": true,
+  "native_water_cells": 210304,
+  "native_workers": 2,
+  "no_route_claim": true,
+  "passed": true,
+  "rear_base_exact_to_source": true,
+  "rear_reopen_exact": true,
+  "rear_sha256": {
+    "background": "5921fb53571cb36ffa95ce1a692f60f5ee2478881232230f67011d752ead3bca",
+    "effects": "5ad479939fd428b64fc733a7da65c54bcee10f39e848116d427287555fd1ad2c",
+    "scripted": "e7cfafbec5e6f59ed1f67e7ec2d6fe21215008ae00ee0b09b0597fc85139798d"
+  },
+  "rectangles": {
+    "background": 15449,
+    "effects": 258,
+    "scripted": 31377
+  },
+  "renderer": "headless",
+  "source_raw_sha256": "6dc03a15db607ace7f803d204d452ed46f35376aec1aec4c54d9e98fe74615d7"
+}

@@ -1,0 +1,10 @@
+Initialize godot-rust (API v4.7.stable.official, runtime v4.7.stable.official, safeguards balanced)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[92mPHYSICS ENGINE 2D: Rapier2D v0.35.2[39m[0m
+THALASSIC_R02_MATCHED_PARENT [0, 16, 48, 96]
+THALASSIC_R02_FLOW {"actual_plane_sha256":"6dc03a15db607ace7f803d204d452ed46f35376aec1aec4c54d9e98fe74615d7","global_water_cells":210304,"label":"initial dry hollows","matched_parent_plane_sha256":"d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2","matched_parent_water_cells":210304,"outer_boundary_water":0,"outside_non_water_empty_differences":0,"outside_zone_differences":0,"sealed_hollow_water":0,"tick":0,"wet_hollow_water":0}
+THALASSIC_R02_FLOW {"actual_plane_sha256":"01220a3088c088dcae63ed963216fb72bd905d4af3cf1a299d3178720c058535","global_water_cells":210366,"label":"native tide","matched_parent_plane_sha256":"d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2","matched_parent_water_cells":210304,"outer_boundary_water":0,"outside_non_water_empty_differences":0,"outside_zone_differences":362,"sealed_hollow_water":0,"tick":16,"wet_hollow_water":0}
+THALASSIC_R02_FLOW {"actual_plane_sha256":"bb0f158ea4e000262838bb5113581e4c04ca1853904a993320ebe28be69a35a0","global_water_cells":210363,"label":"native tide","matched_parent_plane_sha256":"d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2","matched_parent_water_cells":210304,"outer_boundary_water":0,"outside_non_water_empty_differences":0,"outside_zone_differences":696,"sealed_hollow_water":0,"tick":48,"wet_hollow_water":179}
+THALASSIC_R02_FLOW {"actual_plane_sha256":"2d2d7aaa3e3851dfd432ce245d2e68663eea11ae69acd7284c71b7d82bae1760","global_water_cells":210381,"label":"native tide","matched_parent_plane_sha256":"d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2","matched_parent_water_cells":210304,"outer_boundary_water":0,"outside_non_water_empty_differences":0,"outside_zone_differences":1073,"sealed_hollow_water":0,"tick":96,"wet_hollow_water":575}
+THALASSIC_R02_PASSED true {"background":15449,"effects":258,"scripted":31377}

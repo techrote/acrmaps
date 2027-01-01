@@ -3042,7 +3042,7 @@
         "cobalt pool"
       ],
       "description": "Huge pleated violet gill fans over fractured charcoal basalt and dense fern-like growth, with turquoise filaments beneath a continuous dark-water section and coral-orange accents. Natural layered organic scene, no built platforms or people.",
-      "stage": "reference",
+      "stage": "wip",
       "image": "art/ACR-0037.png",
       "thumbnail": "thumbs/ACR-0037.webp",
       "width": 1774,
@@ -3100,6 +3100,42 @@
         {
           "path": "maps/ACR-0037/R01/water-source-boundary.json",
           "label": "R01 - Static water continuity receipt"
+        },
+        {
+          "path": "maps/ACR-0037/R02/README.md",
+          "label": "R02 actual natural tide hollow design and play instructions"
+        },
+        {
+          "path": "maps/ACR-0037/R02/make-r02.py",
+          "label": "R02 exact-parent organic fault/cavity authoring"
+        },
+        {
+          "path": "maps/ACR-0037/R02/sheet-thalassic-crown-r02.json",
+          "label": "R02 exact editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0037/R02/sheet-thalassic-crown-r02.play",
+          "label": "R02 compressed native Play plane"
+        },
+        {
+          "path": "maps/ACR-0037/R02/receipt-static.json",
+          "label": "R02 exact parent, cavity and bounded source audit"
+        },
+        {
+          "path": "maps/ACR-0037/R02/witness-r02.gd",
+          "label": "R02 native matched parent, tidal arrival and exact reopen witness"
+        },
+        {
+          "path": "maps/ACR-0037/R02/receipt-headless.json",
+          "label": "R02 actual native water flow and sealed control receipt"
+        },
+        {
+          "path": "maps/ACR-0037/R02/native-headless.log",
+          "label": "R02 actual native headless pass log"
+        },
+        {
+          "path": "maps/ACR-0037/R02/setup-Thalassic_Crown_R02.zip",
+          "label": "R02 ordinary editable native Workbench save"
         }
       ]
     },
