@@ -3353,6 +3353,50 @@
         {
           "path": "maps/ACR-0039/R01/palette-diagnostic.png",
           "label": "R01 - Unlit authored-palette diagnostic (NOT native render)"
+        },
+        {
+          "path": "maps/ACR-0039/R02/README.md",
+          "label": "R02 - Natural raincleft edit and actual native controls"
+        },
+        {
+          "path": "maps/ACR-0039/R02/make-r02.py",
+          "label": "R02 - Exact derived source generator"
+        },
+        {
+          "path": "maps/ACR-0039/R02/sheet-tempest-spires-r02.json",
+          "label": "R02 - Editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0039/R02/sheet-tempest-spires-r02.play",
+          "label": "R02 - Native compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0039/R02/raincleft-coordinates.json",
+          "label": "R02 - Exact rain and control-only jam coordinates"
+        },
+        {
+          "path": "maps/ACR-0039/R02/witness-r02.gd",
+          "label": "R02 - Native open/jammed step and save/reopen witness"
+        },
+        {
+          "path": "maps/ACR-0039/R02/receipt-native-r02.json",
+          "label": "R02 - Actual native receiver and exact source receipt"
+        },
+        {
+          "path": "maps/ACR-0039/R02/native-headless.log",
+          "label": "R02 - Actual native corrected qualification log"
+        },
+        {
+          "path": "maps/ACR-0039/R02/initial-occupancy-refusal.log",
+          "label": "R02 - Retained initial mass-assumption refusal log"
+        },
+        {
+          "path": "maps/ACR-0039/R02/initial-occupancy-refusal.json",
+          "label": "R02 - Retained initial occupancy refusal receipt"
+        },
+        {
+          "path": "maps/ACR-0039/R02/setup-Tempest_Spires_R02.zip",
+          "label": "R02 - Ordinary editable native Workbench save"
         }
       ]
     },

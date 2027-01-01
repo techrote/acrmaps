@@ -1,0 +1,11 @@
+Initialize godot-rust (API v4.7.stable.official, runtime v4.7.stable.official, safeguards balanced)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[92mPHYSICS ENGINE 2D: Rapier2D v0.35.2[39m[0m
+TEMPEST_R02_MATERIAL 3 water Liquid
+TEMPEST_R02_OBSERVE {"label":"open cleft initial","max_y":720,"mean_y":712.202597402597,"min_y":705,"receiver_water":0,"sha256":"6c1a70ee7e0a433ef40e3688b0535dd99c4b29e2c824161d858239c14afe4bab","terrain_and_outside_exact":true,"tick":0,"water_cell_count":385}
+TEMPEST_R02_OBSERVE {"label":"open cleft step64","max_y":784,"mean_y":774.613138686131,"min_y":768,"receiver_water":0,"sha256":"f2e353d2f43fdbb6f78212461203ef76c88af9a6a198c55af8d332afa9530096","terrain_and_outside_exact":true,"tick":64,"water_cell_count":411}
+TEMPEST_R02_OBSERVE {"label":"open cleft step192","max_y":845,"mean_y":833.654028436019,"min_y":826,"receiver_water":422,"sha256":"288eeb03f9cf2cd3b52604d095de7b9a44164e8e4addb11f007e448b1a8279ad","terrain_and_outside_exact":true,"tick":192,"water_cell_count":422}
+TEMPEST_R02_OBSERVE {"label":"jammed cleft initial","max_y":720,"mean_y":712.202597402597,"min_y":705,"receiver_water":0,"sha256":"2f524aae1c533f9ad2849269db7c748f18e37c5b592192719c81c25851076758","terrain_and_outside_exact":true,"tick":0,"water_cell_count":385}
+TEMPEST_R02_OBSERVE {"label":"jammed cleft step192","max_y":781,"mean_y":776.006944444444,"min_y":772,"receiver_water":0,"sha256":"e89d4f8f4bec2b6733f59f50d24dd6c22ba404810e052f216615f144c090b69d","terrain_and_outside_exact":true,"tick":192,"water_cell_count":432}
+TEMPEST_R02_PASSED true
