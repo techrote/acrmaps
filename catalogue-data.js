@@ -1202,6 +1202,36 @@ window.ACR_CATALOGUE = {
       ],
       "source_filename": "Lacuna Yard - Patchworks.png",
       "work": []
+    },
+    {
+      "id": "ACR-0023",
+      "title": "Tideglass · Aquatic Nursery",
+      "category": "Habitation",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "water gardens",
+        "aquatic roots",
+        "filtration cascades",
+        "glass vessels",
+        "water columns",
+        "service decks"
+      ],
+      "description": "A dense aquatic nursery with scalloped glass water gardens, floating root mats, vertical water columns and tiered filtration cascades.",
+      "stage": "concept",
+      "image": "art/ACR-0023.png",
+      "thumbnail": "thumbs/ACR-0023.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3647120,
+      "sha256": "865f660a1cd223d9b93886a97924ce84f5f84ca4f6009a29e23a10963c29ff92",
+      "prompt": "prompts/ACR-0023.json",
+      "reference_ids": [
+        "ACR-0001",
+        "ACR-0002"
+      ],
+      "source_filename": "Tideglass - Aquatic Nursery.png",
+      "work": []
     }
   ]
 };
