@@ -1,0 +1,27 @@
+{
+  "reference_sha256": "cbfd1e8c747f3934df8370c5be683f6219b71ba4f5261f3f1ac8485a9daf0e02",
+  "native_raw_sha256": "d3dc52b4e7eba23a7cd98a23f4b7341e07ddd88d6dd8e458787410ec929941c2",
+  "extent": [
+    2048,
+    1024
+  ],
+  "rectangles": {
+    "background": 15449,
+    "scripted": 31377,
+    "effects": 258
+  },
+  "play_cells": {
+    "0": 430128,
+    "100": 29782,
+    "3": 52576,
+    "1048616": 2148,
+    "1114152": 9654
+  },
+  "lights": 8,
+  "concept_pixels_sampled": 0,
+  "authoring_method": "deterministic authored polygons and tapered Bezier ribbons, exact 2-cell grid rectangle compaction",
+  "water_surface_y": 844,
+  "water_cell_count": 210304,
+  "continuous_water_surface": true,
+  "no_route_claim": true
+}

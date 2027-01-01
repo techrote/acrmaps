@@ -1,0 +1,8 @@
+{
+  "connected_water_cells": 210304,
+  "all_authored_water_connected": true,
+  "isolated_water_cells": 0,
+  "no_water_above_surface": true,
+  "closed_side_and_bottom_start": true,
+  "simulation_steps": 0
+}
