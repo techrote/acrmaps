@@ -1,0 +1,62 @@
+{
+  "native_pass": true,
+  "vulkan_pass": true,
+  "matched_prior_headless_rows": true,
+  "full_native_play_reopen_equal": true,
+  "native_bytes": 6291456,
+  "source_plane_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "receiver_concrete": 104,
+  "positive_stock": 1332,
+  "negative_receiver": 0,
+  "ordinary_save_sha256": "66a8bd93dec8e34b1192595239f9b2e9c39b95e12649cd2f36dc51720b64980b",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "source_json_git": "d32ecf8e8404a48bfb0411e1777594df9d9fe038",
+  "source_play_git": "e0c09d2c02cd3f72ac6349f6a43dc41deda03ec3",
+  "source_witness_git": "c3d6d224138d083dc6a8a7b346021d287c3170de",
+  "runtime": "Godot 4.7 stable / Rapier2D 0.35.2 / Vulkan 1.4.351 Forward+",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "gpu_lease_start_utc": "2027-01-01T03:35:35.8091997Z",
+  "gpu_lease_end_utc": "2027-01-01T03:36:23.6952659Z",
+  "matched_camera": [
+    1605,
+    150,
+    330,
+    155
+  ],
+  "overview_camera": [
+    0,
+    0,
+    2048,
+    1024
+  ],
+  "images": [
+    {
+      "name": "overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "82c28899081b5b269f7027bd8ddd8d25a0069cca4da74d35c0b32ecc5cb0b87f",
+      "size": 1111816
+    },
+    {
+      "name": "ready-vulkan.png",
+      "dimensions": [
+        1354,
+        636
+      ],
+      "sha256": "b8f5b87dba541082551d61653d6d6ae5432b10096340d117a1d7c2663ef12574",
+      "size": 126299
+    },
+    {
+      "name": "received-vulkan.png",
+      "dimensions": [
+        1354,
+        636
+      ],
+      "sha256": "5d5261edbe4e3ce13cee96f3db5660c6ee134edb3ba46a110826693fdeb114b3",
+      "size": 127714
+    }
+  ]
+}

@@ -661,6 +661,30 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R09/setup-HushVault-v09.zip",
           "label": "R09 - setup-HushVault-v09.zip"
+        },
+        {
+          "path": "maps/ACR-0013/R09-lit/README.md",
+          "label": "R09 lit visual addendum"
+        },
+        {
+          "path": "maps/ACR-0013/R09-lit/receipt-capture.json",
+          "label": "R09 native capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R09-lit/receipt-vulkan-r09.json",
+          "label": "R09 exact Vulkan material witness"
+        },
+        {
+          "path": "maps/ACR-0013/R09-lit/overview-vulkan.png",
+          "label": "R09 native lit overview"
+        },
+        {
+          "path": "maps/ACR-0013/R09-lit/ready-vulkan.png",
+          "label": "R09 paired wells before opening"
+        },
+        {
+          "path": "maps/ACR-0013/R09-lit/received-vulkan.png",
+          "label": "R09 opened-left / sealed-right tick452"
         }
       ]
     },
