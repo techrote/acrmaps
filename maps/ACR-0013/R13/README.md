@@ -1,0 +1,8 @@
+# Hush Vault R13 - Recessed Transfer Ducts
+The original ACR-0013 concept has broad rounded segmented transfer pipes which turn upward at both lower corners. The lower corners of R12 were flat empty infrastructure under the stairs. R13 integrates the reference's two-sided turned pipe silhouettes, circumferential metallic seams and warm collars into the lower corner niches. The rear-only round structures contrast against the orthogonal collision-bearing foreground stairs; the physical route geometry remains identical. No live machinery or traversal is asserted.
+
+The native material recipe appends 3,152 editable rear Scripted rectangles confined to two corner bounds and exclusively outside actual occupied Play cells. Existing historical maps R01-R12 remain intact. 41,061 packed Scripted cells change, of which native readback confirms 40,449 material-ID changes, 20,808 west and 19,641 east. Effects, background, structures, actors, lights, route, rides and all 6,291,456 native Play/finish bytes remain exact.
+
+The native Workbench witness loads R12 as matched negative control, then R13, performs an ordinary named Save and reopen, and checks all native Play/rear planes and canonical rectangle lists. No physics step, performance claim or fake route. Reproduce the authored map with python make-r13.py ../R12; open the ordinary native Workbench setup ZIP. The unchanged Play file is exact compressed parent bytes. See receipts for runtime/backend qualification and exact source and native plane digests.
+
+Actual native Vulkan framebuffer crops on isolated DevRig show the paired west before/after and east detail, and the native overview. Both native headless and Vulkan ordinary saved setups hash identically.

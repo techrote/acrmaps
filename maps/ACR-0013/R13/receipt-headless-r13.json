@@ -1,0 +1,46 @@
+{
+  "adapter": "",
+  "all_rear_native_materials_reopen_equal": true,
+  "candidate_play_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "full_play_preserved": true,
+  "full_play_reopen_equal": true,
+  "layer_receipts": {
+    "background": {
+      "actual_native_material_id_changes": 0,
+      "by_corner": [
+        0,
+        0
+      ],
+      "candidate_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "parent_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "reopen_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15"
+    },
+    "effects": {
+      "actual_native_material_id_changes": 0,
+      "by_corner": [
+        0,
+        0
+      ],
+      "candidate_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "parent_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "reopen_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b"
+    },
+    "scripted": {
+      "actual_native_material_id_changes": 40449,
+      "by_corner": [
+        20808,
+        19641
+      ],
+      "candidate_sha256": "91312842bb58e9d740658d6321b1badcd612acd49d99680416823be88f57cb9d",
+      "parent_sha256": "c3339aae584969dcef73274aec24b31833eab7b1c8bb814951b4e2b99f900733",
+      "reopen_sha256": "91312842bb58e9d740658d6321b1badcd612acd49d99680416823be88f57cb9d"
+    }
+  },
+  "method": "forward_plus",
+  "native_bytes": 6291456,
+  "no_physics_step": true,
+  "parent_play_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "passed": true,
+  "renderer": "headless",
+  "reopen_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6"
+}

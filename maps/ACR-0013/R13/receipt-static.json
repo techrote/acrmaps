@@ -1,0 +1,55 @@
+{
+  "parent_json_git": "ed32a5e93346444e528755f961044db9e95445df",
+  "parent_play_git": "f7942905079b759f128ada2dae6dfb457820e144",
+  "parent_raw_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "candidate_raw_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "changed_play_cells": 0,
+  "native_play_bytes": 6291456,
+  "all_nonvisual_keys_identical": true,
+  "zones": [
+    [
+      25,
+      828,
+      332,
+      1008
+    ],
+    [
+      1716,
+      828,
+      2023,
+      1008
+    ]
+  ],
+  "visual_source": {
+    "scripted": {
+      "changed_packed_cells": 41061,
+      "per_zone": [
+        21022,
+        20039
+      ],
+      "added_rectangles": 3152
+    },
+    "effects": {
+      "changed_packed_cells": 0,
+      "per_zone": [
+        0,
+        0
+      ],
+      "added_rectangles": 0
+    },
+    "background": {
+      "changed_packed_cells": 0,
+      "per_zone": [
+        0,
+        0
+      ],
+      "added_rectangles": 0
+    }
+  },
+  "material_id_only_changes": {
+    "scripted": 40449,
+    "effects": 0,
+    "background": 0
+  },
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720"
+}

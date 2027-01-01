@@ -841,6 +841,62 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R12/mid-detail-vulkan.png",
           "label": "R12 two improved middle deck portals"
+        },
+        {
+          "path": "maps/ACR-0013/R13/README.md",
+          "label": "R13 recessed transfer duct design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R13/make-r13.py",
+          "label": "R13 exact-parent pipe architecture recipe generator"
+        },
+        {
+          "path": "maps/ACR-0013/R13/witness-r13.gd",
+          "label": "R13 native layer and Play identity witness"
+        },
+        {
+          "path": "maps/ACR-0013/R13/sheet-hush-vault-r13.json",
+          "label": "R13 layered map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R13/sheet-hush-vault-r13.play",
+          "label": "R13 exact preserved Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R13/setup-HushVault-v13.zip",
+          "label": "R13 ordinary Workbench editable setup"
+        },
+        {
+          "path": "maps/ACR-0013/R13/receipt-static.json",
+          "label": "R13 source scope and identity"
+        },
+        {
+          "path": "maps/ACR-0013/R13/receipt-headless-r13.json",
+          "label": "R13 matched parent headless native scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R13/receipt-capture.json",
+          "label": "R13 qualification and capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R13/receipt-vulkan-r13.json",
+          "label": "R13 native Vulkan scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R13/overview-vulkan.png",
+          "label": "R13 native overview"
+        },
+        {
+          "path": "maps/ACR-0013/R13/parent-detail-vulkan.png",
+          "label": "R12 comparison, lower west corner"
+        },
+        {
+          "path": "maps/ACR-0013/R13/detail-vulkan.png",
+          "label": "R13 west turned transfer duct"
+        },
+        {
+          "path": "maps/ACR-0013/R13/mid-detail-vulkan.png",
+          "label": "R13 east turned transfer duct"
         }
       ]
     },

@@ -1,0 +1,109 @@
+{
+  "native_headless_pass": true,
+  "native_vulkan_pass": true,
+  "full_native_play_reopen_equal": true,
+  "ordinary_save_sha256": "8eba1272f7619eda87bdfdc1de05b226fddb07508a06bbde9ea1bcedd9cb72bc",
+  "native_bytes": 6291456,
+  "source_plane_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "changed_play_cells": 0,
+  "layer_receipts": {
+    "background": {
+      "actual_native_material_id_changes": 0,
+      "by_corner": [
+        0,
+        0
+      ],
+      "candidate_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "parent_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "reopen_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15"
+    },
+    "effects": {
+      "actual_native_material_id_changes": 0,
+      "by_corner": [
+        0,
+        0
+      ],
+      "candidate_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "parent_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "reopen_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b"
+    },
+    "scripted": {
+      "actual_native_material_id_changes": 40449,
+      "by_corner": [
+        20808,
+        19641
+      ],
+      "candidate_sha256": "91312842bb58e9d740658d6321b1badcd612acd49d99680416823be88f57cb9d",
+      "parent_sha256": "c3339aae584969dcef73274aec24b31833eab7b1c8bb814951b4e2b99f900733",
+      "reopen_sha256": "91312842bb58e9d740658d6321b1badcd612acd49d99680416823be88f57cb9d"
+    }
+  },
+  "source_json_git": "960bb1956f90eb2bda3ede614acd0669a3efb913",
+  "source_play_git": "f7942905079b759f128ada2dae6dfb457820e144",
+  "source_witness_git": "d71d36de4556ccf2f73ae2a0b9be8e6ca5306449",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "rapier_dll_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "native_layer_receipts_identical": true,
+  "headless_vulkan_save_identical": true,
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "method": "forward_plus",
+  "gpu_lease_start_utc": "2027-01-01T08:33:06.7982779Z",
+  "gpu_lease_end_utc": "2027-01-01T08:33:33.4155312Z",
+  "images": [
+    {
+      "name": "overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "c5a83a050a4fcd935fa7ec15899cfa75dad83806f86e521be212694869ed0a93",
+      "size": 1140100
+    },
+    {
+      "name": "parent-detail-vulkan.png",
+      "dimensions": [
+        1241,
+        718
+      ],
+      "sha256": "6aa0f6929dc4e01cdb63eb45544da9b25a130e047a2d07a7b2d36dd2a8841eab",
+      "size": 191509
+    },
+    {
+      "name": "detail-vulkan.png",
+      "dimensions": [
+        1100,
+        636
+      ],
+      "sha256": "273e31242c27d09ba2265bce6d8baf84372051f7975fd6028edcaafb04c42ba3",
+      "size": 185430
+    },
+    {
+      "name": "mid-detail-vulkan.png",
+      "dimensions": [
+        1064,
+        636
+      ],
+      "sha256": "ad74b7405bcb950dff7d4dcfd26fd70cc1993ab36200e645ca44f84a5fa0c51a",
+      "size": 177586
+    }
+  ],
+  "comparison_camera": [
+    0,
+    810,
+    370,
+    214
+  ],
+  "east_camera": [
+    1690,
+    810,
+    358,
+    214
+  ],
+  "overview_camera": [
+    0,
+    0,
+    2048,
+    1024
+  ]
+}
