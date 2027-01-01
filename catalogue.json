@@ -3183,7 +3183,7 @@
         "opalescent sky"
       ],
       "description": "Wind-twisted slender trunks and spreading burgundy umbrella crowns among sharply broken graphite rocks and copper-red fern growth, against a cold pearly sky. Side-on painting with atmospheric overlapping far silhouettes; no people, structures or sand.",
-      "stage": "reference",
+      "stage": "wip",
       "image": "art/ACR-0039.png",
       "thumbnail": "thumbs/ACR-0039.webp",
       "width": 1774,
@@ -3193,7 +3193,56 @@
       "prompt": "prompts/ACR-0039.json",
       "reference_ids": [],
       "source_filename": "ACR-0039 Tempest Spires - Rustleaf Upland.png",
-      "work": []
+      "work": [
+        {
+          "path": "maps/ACR-0039/R01/README.md",
+          "label": "R01 - Native editable organic upland and evidence"
+        },
+        {
+          "path": "maps/ACR-0039/R01/make-r01.py",
+          "label": "R01 - Reproducible layered polygon authoring"
+        },
+        {
+          "path": "maps/ACR-0039/R01/sheet-tempest-spires-r01.json",
+          "label": "R01 - Editable native layered recipe"
+        },
+        {
+          "path": "maps/ACR-0039/R01/sheet-tempest-spires-r01.play",
+          "label": "R01 - Native compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0039/R01/receipt-static.json",
+          "label": "R01 - Authoring receipt"
+        },
+        {
+          "path": "maps/ACR-0039/R01/geometry-check.py",
+          "label": "R01 - Actual Play connectivity check"
+        },
+        {
+          "path": "maps/ACR-0039/R01/receipt-geometry.json",
+          "label": "R01 - Actual bottom-anchored floor and open alcoves receipt"
+        },
+        {
+          "path": "maps/ACR-0039/R01/witness-r01.gd",
+          "label": "R01 - Native exact named save/reopen witness"
+        },
+        {
+          "path": "maps/ACR-0039/R01/receipt-headless.json",
+          "label": "R01 - Native exact rear and Play receipt"
+        },
+        {
+          "path": "maps/ACR-0039/R01/native-headless.log",
+          "label": "R01 - Actual headless native pass log"
+        },
+        {
+          "path": "maps/ACR-0039/R01/setup-Tempest_Spires_R01.zip",
+          "label": "R01 - Ordinary editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0039/R01/palette-diagnostic.png",
+          "label": "R01 - Unlit authored-palette diagnostic (NOT native render)"
+        }
+      ]
     }
   ]
 }

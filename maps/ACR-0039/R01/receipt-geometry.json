@@ -1,0 +1,13 @@
+{
+  "left_natural_alcove": true,
+  "right_natural_alcove": true,
+  "middle_open_glen": true,
+  "solid_anchored_cells": 534956,
+  "total_solid_cells": 534956,
+  "isolated_solid_cells": 0,
+  "top_connected_air_cells": 1562196,
+  "total_air_cells": 1562196,
+  "raw_sha256": "ac2e2dc57b6e56a82b4ff0b9aaa5a9ba858421b9442a28da2a22bfeb4b64422b",
+  "concept_pixels_sampled": 0,
+  "claim": "Static native Play occupancy and top-connected cavity probes; not route or simulation proof."
+}
