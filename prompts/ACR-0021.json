@@ -1,0 +1,15 @@
+{
+  "title": "Halation Spine · Lightworks",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0001",
+    "ACR-0002",
+    "ACR-0003"
+  ],
+  "prompt": "Create a single exceptional full-map concept artwork titled (metadata only, never draw text) 'Halation Spine · Lightworks'. Highest native resolution available, wide landscape ~2:1. Use these three actual owner-supplied Trimap images only as references for the dense richly painted rustpunk/cyber-industrial side-elevation cutaway treatment, exact zoom and complex room scale; invent an entirely new district. The new map is an interior optical distribution and light-reclamation district in a vast sleeper ship: asymmetric dense multi-storey architecture built around tall narrow bright shaft apertures, angled mirrored baffles, nested prism chambers, stained optical slabs, dark maintenance catwalks, staggered multi-level horizontal corridors with tiny logical doors and stairs and ladders, a dense machinery well under the central open shaft. Left deck: arrays of differently tilted mirror panels in robust adjustable frames, shadowed service routes below. Across the middle: rugged lenses and reflective ceramic ducts, a supported overhead glass bridge above a network of dark cavities, not a symmetrical temple. Right: sloping faceted apertures organizing directional light, dense repair deck and fractured retroreflective glass stores, brassy conduit background, low floor shadow passages. Keep multiple paths across rooms naturally readable and metered, distinct fore/play and near/distant rear silhouettes. Dramatic volumetric shafts from a few real visible sources, layered dark charcoal and warm steel edges, subdued cyan and pale gold highlights, deliberate strong directional shadows and distant hazy architecture rather than glowing round puddles, no excessive neon. Visually suggest destructible glass partitions with robust supporting girders and small reservoirs of gleaming fictional material in containment, purely imaginary art not engineering. Strict orthographic side-on elevation, flat platforming map cutaway, no perspective or isometric, full frame hyperdense playable architecture, no empty periphery. Fine precise texture, detailed machines, tiny doorways and traversable passages, visual clarity without reducing density. The supplied reference people must not carry over: absolutely NO PEOPLE, humanoid silhouettes, mannequins, creatures, characters, written letters, labels, symbols resembling text, numerals, logo, watermark, HUD or annotation in artwork. No text whatsoever. One single coherent native landscape artwork, no collage.",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "sha256": "697a991da380028b07b0b7f5d914351424b345de671ea7a6cd9917dcaf5b5022"
+}

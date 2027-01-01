@@ -957,6 +957,37 @@ window.ACR_CATALOGUE = {
       ],
       "source_filename": "Foldgate · Pressure Locks.png",
       "work": []
+    },
+    {
+      "id": "ACR-0021",
+      "title": "Halation Spine · Lightworks",
+      "category": "Infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "optical galleries",
+        "mirrors",
+        "prisms",
+        "directional light",
+        "glass bridges",
+        "maintenance decks"
+      ],
+      "description": "Optical distribution district with adjustable mirror banks, prism chambers, directional shafts and a suspended glass bridge amid dense service decks.",
+      "stage": "concept",
+      "image": "art/ACR-0021.png",
+      "thumbnail": "thumbs/ACR-0021.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3593324,
+      "sha256": "697a991da380028b07b0b7f5d914351424b345de671ea7a6cd9917dcaf5b5022",
+      "prompt": "prompts/ACR-0021.json",
+      "reference_ids": [
+        "ACR-0001",
+        "ACR-0002",
+        "ACR-0003"
+      ],
+      "source_filename": "Halation Spine - Lightworks.png",
+      "work": []
     }
   ]
 };
