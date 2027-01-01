@@ -1,0 +1,31 @@
+{
+  "parent_raw_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "candidate_raw_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "parent_recipe_git_blob": "4d7a5c6fc26f30275a8fc311bfef598e5b82c81f",
+  "parent_play_git_blob": "307e201663796949fa608426b599c80b5f9ec45e",
+  "changed_play_cells": 0,
+  "added_scripted_cells": 6558,
+  "added_scripted_rectangles": 366,
+  "previous_scripted_cells_preserved": true,
+  "prior_layer_rectangles_preserved": true,
+  "existing_lights_and_routes_preserved": true,
+  "new_bounds": [
+    1110,
+    328,
+    1484,
+    428
+  ],
+  "materials": {
+    "393278": 1837,
+    "65594": 1539,
+    "327742": 2360,
+    "458814": 404,
+    "3211383": 334,
+    "3080245": 84
+  },
+  "native_qualified": true,
+  "vulkan_qualified": false,
+  "ordinary_save_sha256": "47d8eb028a57163c7eb135bdb5bc8fcecae3be295fee6ef40db8d7f3c2b42445",
+  "reopen_full_play_equal": true,
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496"
+}

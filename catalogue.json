@@ -1713,6 +1713,62 @@
         {
           "path": "maps/ACR-0016/R16/reed-received-vulkan.png",
           "label": "R16 - Active clean Water and sealed control"
+        },
+        {
+          "path": "maps/ACR-0016/R17/README.md",
+          "label": "R17 - Suspended Sampling Gantry"
+        },
+        {
+          "path": "maps/ACR-0016/R17/setup-Silt-Crown-v17.zip",
+          "label": "R17 - Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R17/sheet-siltcrown-r17.json",
+          "label": "R17 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R17/sheet-siltcrown-r17.play",
+          "label": "R17 - Exact R16 native Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R17/make-r17.py",
+          "label": "R17 - Rear gantry recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R17/receipt-static.json",
+          "label": "R17 - Authoring provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R17/receipt-native-r17.json",
+          "label": "R17 - Matched native proof"
+        },
+        {
+          "path": "maps/ACR-0016/R17/witness-r17.gd",
+          "label": "R17 - Matched native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R17/receipt-vulkan-r17.json",
+          "label": "R17 - Native Vulkan matched preservation proof"
+        },
+        {
+          "path": "maps/ACR-0016/R17/R16-rail-carriage.png",
+          "label": "R16 - Same-camera service bay before gantry"
+        },
+        {
+          "path": "maps/ACR-0016/R17/R17-rail-carriage.png",
+          "label": "R17 - Same-camera service bay with gantry"
+        },
+        {
+          "path": "maps/ACR-0016/R17/R17-overview.png",
+          "label": "R17 - Full native Vulkan overview"
+        },
+        {
+          "path": "maps/ACR-0016/R17/R17-basket-detail.png",
+          "label": "R17 - Suspended basket detail"
+        },
+        {
+          "path": "maps/ACR-0016/R17/receipt-visual.json",
+          "label": "R17 - Actual native framebuffer provenance"
         }
       ]
     },

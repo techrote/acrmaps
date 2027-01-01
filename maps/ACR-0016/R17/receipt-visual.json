@@ -1,0 +1,41 @@
+{
+  "source_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "matched_native_rows": true,
+  "renderer": "forward_plus",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "capture": {
+    "start": "2027-01-01T09:29:22.0529599Z",
+    "outcome": "exit=0 pid=7420 desktop=ACAC-Silt-R17-22416",
+    "end": "2027-01-01T09:29:55.1502891Z"
+  },
+  "images": {
+    "R16-rail-carriage.png": {
+      "sha256": "582f30150c0e748cef0a1a9cc73fa438fb352295573e2d306aac17ee79c80d96",
+      "dimensions": [
+        1400,
+        404
+      ]
+    },
+    "R17-rail-carriage.png": {
+      "sha256": "3cfa0f248a71186128320f108ff12886cac35a2487127d7b488be6ff9e397d1c",
+      "dimensions": [
+        1400,
+        404
+      ]
+    },
+    "R17-overview.png": {
+      "sha256": "82009d24edf590f92c6692615d08ba06125e2e21c13db4590796ddc96f6bb800",
+      "dimensions": [
+        1272,
+        636
+      ]
+    },
+    "R17-basket-detail.png": {
+      "sha256": "ff2b4f1fd29982c9cba713418818f6adb0cf6ba979cbc885a302df4186896680",
+      "dimensions": [
+        663,
+        636
+      ]
+    }
+  }
+}
