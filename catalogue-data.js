@@ -1320,6 +1320,35 @@ window.ACR_CATALOGUE = {
       ],
       "source_filename": "Tideglass - Aquatic Nursery.png",
       "work": []
+    },
+    {
+      "id": "ACR-0024",
+      "title": "Ferrite Court · Magnetic Recovery Decks",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "magnetic sorting",
+        "scrap reclamation",
+        "copper coils",
+        "cranes",
+        "metal stock",
+        "industrial galleries"
+      ],
+      "description": "Dense magnetic scrap reclamation decks with copper-coil yokes, material cascades, transfer cranes, and branching dark steel catwalks.",
+      "stage": "concept",
+      "image": "art/ACR-0024.png",
+      "thumbnail": "thumbs/ACR-0024.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3228156,
+      "sha256": "f8be72c3043034fd47c81099265e0ff0d84b27c7f4c6fec04f440052e09666ac",
+      "prompt": "prompts/ACR-0024.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Ferrite Court - Magnetic Recovery Decks.png",
+      "work": []
     }
   ]
 };
