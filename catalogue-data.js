@@ -2749,6 +2749,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0033 The Jade Lung - Lichen-Breath Hollows.png",
       "work": []
+    },
+    {
+      "id": "ACR-0034",
+      "title": "The Violet Monsoon · Crownleaf Chasms",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "alien forest",
+        "crownleaf",
+        "monsoon",
+        "volcanic rock",
+        "rain",
+        "bioluminescence"
+      ],
+      "description": "A storm-soaked alien canopy rising from dark fractured volcanic chasms, with luminous Crownleaf veins, purple ferns, vertical rain curtains and distant lightning. Entirely organic, no built platforms.",
+      "stage": "reference",
+      "image": "art/ACR-0034.png",
+      "thumbnail": "thumbs/ACR-0034.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3632211,
+      "sha256": "92adc24e0cc63a295b3a53c6997e409ebec8145647892746abacb3cb34a4476b",
+      "prompt": "prompts/ACR-0034.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0034 The Violet Monsoon - Crownleaf Chasms.png",
+      "work": []
     }
   ]
 };
