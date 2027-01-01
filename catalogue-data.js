@@ -2201,6 +2201,35 @@ window.ACR_CATALOGUE = {
       ],
       "source_filename": "ACR-0029 Nacre Works - Shell Lamination Galleries.png",
       "work": []
+    },
+    {
+      "id": "ACR-0030",
+      "title": "Ratchet Choir · Escapement Galleries",
+      "category": "Industrial infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "mechanical timing",
+        "gear wells",
+        "ratchets",
+        "escapements",
+        "cam banks",
+        "maintenance decks"
+      ],
+      "description": "A dense orthographic mechanical-transmission district with three interlocking giant toothed ring wells, compact cam and clutch galleries, and stepped maintenance corridors picked out in restrained amber and white lighting.",
+      "stage": "concept",
+      "image": "art/ACR-0030.png",
+      "thumbnail": "thumbs/ACR-0030.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3366514,
+      "sha256": "bd170ed7fbd940e5c1bad1e45655329fa7924f08681c00ea9b7a28e081bc3f23",
+      "prompt": "prompts/ACR-0030.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "ACR-0030 Ratchet Choir - Escapement Galleries.png",
+      "work": []
     }
   ]
 };
