@@ -1110,6 +1110,70 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R10/skim-received-vulkan.png",
           "label": "R10 — Sorbent transformed"
+        },
+        {
+          "path": "maps/ACR-0016/R11/README.md",
+          "label": "R11 - Glazed Metering Vessels"
+        },
+        {
+          "path": "maps/ACR-0016/R11/setup-Silt-Crown-v11.zip",
+          "label": "R11 - Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R11/sheet-siltcrown-r11.json",
+          "label": "R11 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R11/sheet-siltcrown-r11.play",
+          "label": "R11 - Unchanged authoritative Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R11/make-r11.py",
+          "label": "R11 - Staggered ceramic jacket recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R11/receipt-static.json",
+          "label": "R11 - Authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R11/receipt-native-r11.json",
+          "label": "R11 - Matched native metering proof"
+        },
+        {
+          "path": "maps/ACR-0016/R11/witness-r11.gd",
+          "label": "R11 - Native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R11/R10-overview-vulkan.png",
+          "label": "R11 A/B - R10-overview actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R11/R10-bowl-ready-vulkan.png",
+          "label": "R11 A/B - R10-bowl-ready actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R11/R10-bowl-metered-vulkan.png",
+          "label": "R11 A/B - R10-bowl-metered actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R11/R11-overview-vulkan.png",
+          "label": "R11 A/B - R11-overview actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R11/R11-bowl-ready-vulkan.png",
+          "label": "R11 A/B - R11-bowl-ready actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R11/R11-bowl-metered-vulkan.png",
+          "label": "R11 A/B - R11-bowl-metered actual native"
+        },
+        {
+          "path": "maps/ACR-0016/R11/receipt-vulkan-r11.json",
+          "label": "R11 - Matched Vulkan metering proof"
+        },
+        {
+          "path": "maps/ACR-0016/R11/receipt-visual.json",
+          "label": "R11 - Native camera and GPU lease receipt"
         }
       ]
     },

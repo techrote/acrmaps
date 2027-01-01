@@ -1,0 +1,23 @@
+{
+  "parent_raw_sha256": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c",
+  "candidate_raw_sha256": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c",
+  "parent_play_file_sha256": "8c06bda4fd117c10bb80a4ccd4fdba2267fa60fbb6e8a840ff9a978c4082f682",
+  "background_rectangles_appended": 524,
+  "background_replaced_unique_cells": 38547,
+  "background_existing_wall2_only": true,
+  "background_material_counts": {
+    "327742": 6055,
+    "393278": 2833,
+    "3866694": 13923,
+    "589881": 3941,
+    "3276843": 3708,
+    "2555962": 2471,
+    "655417": 5616
+  },
+  "prior_rectangles_retained": true,
+  "native_qualified": true,
+  "reference_image_sha256": "1bce86ae649f7c9fabd5492b44eb59506b895653a020049bc01ec7d2da229a1c",
+  "vulkan_qualified": true,
+  "ordinary_save_sha256": "fcadc392ad1f15af094f2f470dd9e08425633a3db7088fd5a57597eaaa857173",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496"
+}

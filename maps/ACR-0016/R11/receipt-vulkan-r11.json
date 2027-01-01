@@ -1,0 +1,58 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "Windows",
+  "rows": [
+    {
+      "full_play_matches": true,
+      "metered": {
+        "middle": 1530,
+        "plate_a": 0,
+        "plate_b": 432,
+        "receiver": 0,
+        "upper": 2311
+      },
+      "play0": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c",
+      "rear_reopen_exact": true,
+      "rear_roi_cells": 4096,
+      "rear_roi_sha256": "d01f79c099a65c99a97746c006f44e4316176eb3a4072a97f7030a12773d1432",
+      "release190": "a4be1196c1386e6cb87d4cc936e4d5b3adb23b5d5d0c5b2f017930b041cfac76",
+      "reopen": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c",
+      "revision": "10",
+      "sealed": {
+        "middle": 0,
+        "plate_a": 432,
+        "plate_b": 432,
+        "receiver": 0,
+        "upper": 3873
+      },
+      "sealed50": "8750792a85625dab85648189ce1642be26258492262ee3b1e728f9ca8af39d9d"
+    },
+    {
+      "full_play_matches": true,
+      "metered": {
+        "middle": 1530,
+        "plate_a": 0,
+        "plate_b": 432,
+        "receiver": 0,
+        "upper": 2311
+      },
+      "play0": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c",
+      "rear_reopen_exact": true,
+      "rear_roi_cells": 4096,
+      "rear_roi_sha256": "a964fada056bd5ed88d9670a267e6b6cbccbd5af3a26583d4da614f3cfa18961",
+      "release190": "a4be1196c1386e6cb87d4cc936e4d5b3adb23b5d5d0c5b2f017930b041cfac76",
+      "reopen": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c",
+      "revision": "11",
+      "sealed": {
+        "middle": 0,
+        "plate_a": 432,
+        "plate_b": 432,
+        "receiver": 0,
+        "upper": 3873
+      },
+      "sealed50": "8750792a85625dab85648189ce1642be26258492262ee3b1e728f9ca8af39d9d"
+    }
+  ]
+}
