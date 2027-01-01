@@ -1,0 +1,32 @@
+{
+  "base": "1005838aadcd18619e928036b93ce5f815e13510",
+  "parent_raw_sha256": "162436463a3d5b1e90ad6e723aae5228d9be49b65cffb38a866a9741c708bc94",
+  "raw_sha256": "03d804408e81b002bb2a5852abf786c0f4dfe6b362c6ec42a8d9877514d78109",
+  "changed_cells": 4791,
+  "source_bounds": [
+    833,
+    553,
+    447,
+    11
+  ],
+  "all_changes_empty_to_wall": true,
+  "bridge_contiguous_at_y553": true,
+  "head_clearance_y535_552": true,
+  "structure_records_unchanged": true,
+  "rectangles_before": {
+    "background": 1623,
+    "scripted": 27914,
+    "effects": 250
+  },
+  "rectangles_after": {
+    "background": 1729,
+    "scripted": 28663,
+    "effects": 268
+  },
+  "directional_light_count": 12,
+  "extent": [
+    2048,
+    1024
+  ],
+  "concept_sha256": "f3422d8d2c5233299137de66211886cacf8c588c9572455dcac0da645ccb5df7"
+}

@@ -2122,6 +2122,54 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0028/R01/tension-released-vulkan.png",
           "label": "R01 - actual Vulkan tension released vulkan"
+        },
+        {
+          "path": "maps/ACR-0028/R02/README.md",
+          "label": "R02 central inspection span and native proof"
+        },
+        {
+          "path": "maps/ACR-0028/R02/make-r02.py",
+          "label": "R02 exact-parent recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R02/sheet-catenary-basilica-r02.json",
+          "label": "R02 layered map manifest"
+        },
+        {
+          "path": "maps/ACR-0028/R02/sheet-catenary-basilica-r02.play",
+          "label": "R02 exact authored Play plane"
+        },
+        {
+          "path": "maps/ACR-0028/R02/receipt-static.json",
+          "label": "R02 static source scope and preserved parent"
+        },
+        {
+          "path": "maps/ACR-0028/R02/witness-r02.gd",
+          "label": "R02 isolated native traversal qualification"
+        },
+        {
+          "path": "maps/ACR-0028/R02/receipt-headless.json",
+          "label": "R02 actual native movement parent contrast"
+        },
+        {
+          "path": "maps/ACR-0028/R02/setup-Catenary_Basilica_R02.zip",
+          "label": "R02 native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0028/R02/receipt-vulkan.json",
+          "label": "R02 actual Vulkan native admission and save/reopen"
+        },
+        {
+          "path": "maps/ACR-0028/R02/receipt-visual.json",
+          "label": "R02 real Vulkan capture provenance and save identity"
+        },
+        {
+          "path": "maps/ACR-0028/R02/overview-vulkan.png",
+          "label": "R02 complete Vulkan overview"
+        },
+        {
+          "path": "maps/ACR-0028/R02/inspection-span-vulkan.png",
+          "label": "R02 central inspection span Vulkan detail"
         }
       ]
     },

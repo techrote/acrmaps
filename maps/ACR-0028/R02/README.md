@@ -1,0 +1,12 @@
+# Catenary Basilica - Tensionworks R02
+This map is a distinct editable 2048 x 1024 native continuation of the immutable R01 source. The approved concept image was inspected directly: its warmer ledges, brass edge relief, deep compartment recesses and asymmetric industrial circulation distinguish it from the R01 uniform rear wall.
+
+## Central inspection span
+The exact R01 Play plane (SHA256 162436463a3d5b1e90ad6e723aae5228d9be49b65cffb38a866a9741c708bc94) gains exactly 4,791 previously empty Wall cells, in x833..1279 / y553..563 only. Continuous native floor across x820..1369 at y553 and clear head height at y535..552 were asserted. Old materials, upper structural ties and catch remain unchanged. The new catwalk is dressed with truss braces and contrasting rim edges; these are editable rear material strokes, not working ropes or active winches.
+Six recessed machinery wells in far Background, 749 extra Scripted relief rectangles, 18 extra Effects light bars. Twelve existing native directional light positions, colors, spreads and strengths refined; ambient contrast raised, parallax depth stronger. No actor or course is added to the authored setup.
+
+## Native proof
+19/19 passed on retained Godot 4.7/Rapier2D 0.35.2 Deckwalker III source de8cf55b6b2c, DLL 4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496. Actual ordinary named save/reopen retains the full exact 6,291,456-byte Play plane, two unchanged structure join records and all 12 lights. An isolated temporary Afterimage/acrobat actor with only rightward action input at exact identical spawn (785,536) tests the local new span and the unmodified R01 control. R01 falls to y595.932 at tick95, x930.264; R02 reaches x1250.379 at y548.303 tick296, maximum y548.962. This actual native contrast qualifies movement along the central span, without claiming a complete user route, successful winch mechanics or every adjacent staircase. The test actor is never part of the saved map, and no user routes are altered.
+
+## Files
+Use setup-Catenary_Basilica_R02.zip as the ordinary named editable Workbench start (extract the single JSON under a compatible Workbench saves directory, do not overwrite another start). The .json + .play pair is the v2 exemplar and exact compressed three-byte Cell/Finish plane. make-r02.py regenerates from adjacent original R01 map files, or copy the two archived R01 sources beside it. witness-r02.gd is the isolated native bounded authoring and contrasting movement witness. It is not a gameplay macro or persistent control mode.
