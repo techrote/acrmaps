@@ -1,0 +1,15 @@
+{
+  "title": "Vermilion Galley · Fermentation Decks",
+  "source": "Contemporaneous concept generation receipt",
+  "reference_ids": [
+    "ACR-0003"
+  ],
+  "prompt": "Create one extraordinary full-map side-elevation concept artwork for CyberSand, titled in metadata only \"Vermilion Galley · Fermentation Decks\" (NO lettering in artwork). The supplied R&D Instrument Wells reference is inspiration for the scale, strict horizontal side-on cutaway viewpoint, dense steel frame architecture, intricate believable room-by-room detail, grungy lighting and multi-level construction; do NOT reproduce its scene composition and do NOT include its tiny human figures. Invent a central food-production, sterile galley and fermentation complex inside a worn giant sleeper ship. A deep tiered kitchen/bioreactor district with winding copper-green liquid circulation and pantry freight, pressure-bound sterilization rooms, amber-lit rows of compact ceramic fermentation vessels, cellular ingredient storage hives, work benches and narrow stainless galley rooms with grated floors; segmented pipe stacks, elevator shafts and service ducts. Main dramatic central atrium is a tightly framed chain of stacked cylindrical fermenters and conveyor loops rather than empty void, with dense mechanical kitchens and appliance racks on both sides and a dim layered subfloor with visibly separate spill/sump paths. Varied dark graphite steel, oxide red, pale ceramic, deep olive enamel, small warm work lights and selective cool whites. Atmospheric but very crisp physically legible wall/floor edges. Draw boundaries and compartments like a playable level, clear continuous routes with small doorways, ladders/stairs/bridges at believable intervals; distinct short corridors and open machinery cavities, destructible-looking supports, visible separate foreground and background; varied modular geometry with densely filled spaces without giant blank expanses. Strict orthographic SIDE elevation in 2D: no perspective, no isometric, no oblique view, one full coherent district, not collage; ultra-detailed fine machinery at small human-relative scale, wide zoomed out framing like actual Trimap refs. NO PEOPLE, humanoids, silhouettes, mannequins, faces, anthropomorphic forms, characters, text, labels, signs, numerals, logos, annotations or watermark anywhere. High contrast with varied harsh directional lights, cinematic industrial grime without neon cliché. Highest available native output resolution, wide approximately 2:1 landscape composition. Deliver only the single image.",
+  "actual": {
+    "width": 1774,
+    "height": 887,
+    "bytes": 3331215,
+    "sha256": "20ed5875345654fb9e28d41ebedb96c8c7477f296ec9776df15799022b8e0f5e"
+  },
+  "validation": "Actual native image visually inspected; no figures, text or annotations observed; map concept only."
+}

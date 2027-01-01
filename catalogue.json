@@ -1436,6 +1436,35 @@
       ],
       "source_filename": "Ferrite Court - Magnetic Recovery Decks.png",
       "work": []
+    },
+    {
+      "id": "ACR-0025",
+      "title": "Vermilion Galley · Fermentation Decks",
+      "category": "Manufacturing",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "galley",
+        "fermentation",
+        "pantry hives",
+        "ceramic vessels",
+        "food production",
+        "sump galleries"
+      ],
+      "description": "Dense sleeper-ship galley and fermentation complex with stacked vessels, pantry hives, branching catwalks and separate material sump galleries.",
+      "stage": "concept",
+      "image": "art/ACR-0025.png",
+      "thumbnail": "thumbs/ACR-0025.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3331215,
+      "sha256": "20ed5875345654fb9e28d41ebedb96c8c7477f296ec9776df15799022b8e0f5e",
+      "prompt": "prompts/ACR-0025.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "Vermilion Galley - Fermentation Decks.png",
+      "work": []
     }
   ]
 }
