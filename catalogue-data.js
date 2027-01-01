@@ -2016,6 +2016,35 @@ window.ACR_CATALOGUE = {
           "label": "R01 - actual Vulkan tension released vulkan"
         }
       ]
+    },
+    {
+      "id": "ACR-0029",
+      "title": "Nacre Works · Shell Lamination Galleries",
+      "category": "Industrial infrastructure",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "shell lamination",
+        "pearlescent ceramics",
+        "ribbed vaults",
+        "fracture sorting",
+        "cascade basin",
+        "layered strata"
+      ],
+      "description": "Dense orthographic shell-lamination district with pearlescent scalloped rib vaults, panel racks, narrow catwalks and a fractured material sorting cascade descending into a jade-grey basin.",
+      "stage": "concept",
+      "image": "art/ACR-0029.png",
+      "thumbnail": "thumbs/ACR-0029.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3325178,
+      "sha256": "79523ebb121e214dab6a00c788f2b37651a806db91b4ef8cb1113532c937d7ce",
+      "prompt": "prompts/ACR-0029.json",
+      "reference_ids": [
+        "ACR-0003"
+      ],
+      "source_filename": "ACR-0029 Nacre Works - Shell Lamination Galleries.png",
+      "work": []
     }
   ]
 };
