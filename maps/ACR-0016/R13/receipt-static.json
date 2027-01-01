@@ -1,0 +1,38 @@
+{
+  "parent_raw_sha256": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+  "candidate_raw_sha256": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+  "compressed_play_exact": true,
+  "play_cells_changed": 0,
+  "zones": [
+    [
+      26,
+      644,
+      450,
+      76
+    ],
+    [
+      628,
+      78,
+      270,
+      86
+    ]
+  ],
+  "prior_layer_rectangles_preserved": true,
+  "added_layer_rectangles": {
+    "scripted": 505,
+    "effects": 24,
+    "background": 1269
+  },
+  "unique_rear_cells_authored": {
+    "scripted": 9375,
+    "effects": 689,
+    "background": 32339
+  },
+  "all_new_rear_cells_over_exact_empty_play": true,
+  "actor_route_lights_unchanged": true,
+  "native_qualified": true,
+  "vulkan_qualified": true,
+  "reference_image_sha256": "1bce86ae649f7c9fabd5492b44eb59506b895653a020049bc01ec7d2da229a1c",
+  "ordinary_save_sha256": "06c3c8730aa3e6a018f6c43595727dccae33e5fb91c3e2f6a9d98c3568664df1",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496"
+}

@@ -1,0 +1,46 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "Windows",
+  "rows": [
+    {
+      "full_play_matches": true,
+      "native_bytes": 3538944,
+      "play0": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+      "play32": "870285de12ae2f68053996f6e02b3e93e7c1bb2f5eab87b7276ac42bbcd60227",
+      "rear_hashes": [
+        "68f7511e439f2071bf8cb175bb524b98121858f8ed5d413b5e24bc1a72dc7cc6",
+        "b0a673bb81dae9e854a2efe0ec842ad2ecd4b22cc23fdd120070a6b94986d778",
+        "6cc35208e0b27f709b89b771c3f449d70208bef45fefb80e91e7d1ef9da18603",
+        "fb36cd1a1bca9a484f35a8663735a2a307d208073d247476aa0b63f0cb8be214",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+      ],
+      "rear_reopen_exact": true,
+      "rear_sample_cells": 4096,
+      "reopen": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+      "revision": "12",
+      "tick_delta": 32
+    },
+    {
+      "full_play_matches": true,
+      "native_bytes": 3538944,
+      "play0": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+      "play32": "870285de12ae2f68053996f6e02b3e93e7c1bb2f5eab87b7276ac42bbcd60227",
+      "rear_hashes": [
+        "07a380418ad5a1ce695b68dbed3d091bc384fee481014dae0d08b7e238784040",
+        "ee296a444e8652d101561f6e647078ed9d33d728b1dcc60b416ea58ae8f23453",
+        "1bd9740fcfa0f9a1408b60267bc279c9c907a41792c4002739040e0646270610",
+        "b60f4d1a0b84d5671e2e19ad0bcdb111a67a9a5a8742ab768b304d3ff69e6ff7",
+        "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "cdb8ceb7be67e83a9d0731f7395c81f81fab6b9b1e7255992257fef4456a4c33"
+      ],
+      "rear_reopen_exact": true,
+      "rear_sample_cells": 4096,
+      "reopen": "3fe50821279a3f5fdd0a15592f382c0ca6c15abdac0bb5176b1e7b662418aecb",
+      "revision": "13",
+      "tick_delta": 32
+    }
+  ]
+}

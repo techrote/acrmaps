@@ -1309,6 +1309,70 @@
         {
           "path": "maps/ACR-0016/R12/receipt-visual.json",
           "label": "R12 - Native camera and GPU lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R13/README.md",
+          "label": "R13 - Spindle and Inspection Galleries"
+        },
+        {
+          "path": "maps/ACR-0016/R13/setup-Silt-Crown-v13.zip",
+          "label": "R13 - Native editable Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R13/sheet-siltcrown-r13.json",
+          "label": "R13 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R13/sheet-siltcrown-r13.play",
+          "label": "R13 - Byte-identical authoritative Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R13/make-r13.py",
+          "label": "R13 - Editable architectural recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R13/receipt-static.json",
+          "label": "R13 - Authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R13/receipt-native-r13.json",
+          "label": "R13 - Paired native Play and rear proof"
+        },
+        {
+          "path": "maps/ACR-0016/R13/receipt-vulkan-r13.json",
+          "label": "R13 - Matched Vulkan proof"
+        },
+        {
+          "path": "maps/ACR-0016/R13/witness-r13.gd",
+          "label": "R13 - Native paired witness"
+        },
+        {
+          "path": "maps/ACR-0016/R13/receipt-visual.json",
+          "label": "R13 - Native camera and capture lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R13/R12-overview-vulkan.png",
+          "label": "R13 comparison - R12 overview actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R13/R12-spindles-vulkan.png",
+          "label": "R13 comparison - R12 spindles actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R13/R12-receivers-vulkan.png",
+          "label": "R13 comparison - R12 receivers actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R13/R13-overview-vulkan.png",
+          "label": "R13 comparison - R13 overview actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R13/R13-spindles-vulkan.png",
+          "label": "R13 comparison - R13 spindles actual Vulkan"
+        },
+        {
+          "path": "maps/ACR-0016/R13/R13-receivers-vulkan.png",
+          "label": "R13 comparison - R13 receivers actual Vulkan"
         }
       ]
     },
