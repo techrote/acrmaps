@@ -3212,6 +3212,42 @@
         {
           "path": "maps/ACR-0037/R02/setup-Thalassic_Crown_R02.zip",
           "label": "R02 ordinary editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0037/R03/README.md",
+          "label": "R03 rooted frond native interaction and reset instructions"
+        },
+        {
+          "path": "maps/ACR-0037/R03/make-r03.py",
+          "label": "Exact-parent organic root growth authoring"
+        },
+        {
+          "path": "maps/ACR-0037/R03/sheet-thalassic-crown-r03.json",
+          "label": "R03 exact editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0037/R03/sheet-thalassic-crown-r03.play",
+          "label": "R03 compressed native Play plane"
+        },
+        {
+          "path": "maps/ACR-0037/R03/receipt-static.json",
+          "label": "Exact parent and additive scope audit"
+        },
+        {
+          "path": "maps/ACR-0037/R03/witness-r03.gd",
+          "label": "Native matched host growth, root-only edit and exact reset witness"
+        },
+        {
+          "path": "maps/ACR-0037/R03/receipt-headless.json",
+          "label": "Native growth/retirement receipt; label-correction provenance"
+        },
+        {
+          "path": "maps/ACR-0037/R03/native-headless.log",
+          "label": "Actual original headless log"
+        },
+        {
+          "path": "maps/ACR-0037/R03/setup-Thalassic_Crown_R03.zip",
+          "label": "Ordinary editable native Workbench setup"
         }
       ]
     },

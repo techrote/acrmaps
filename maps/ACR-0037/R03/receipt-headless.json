@@ -1,0 +1,111 @@
+{
+  "full_rear_reopen_equal": true,
+  "full_reopen_equal": true,
+  "native_bytes": 6291456,
+  "passed": true,
+  "renderer": "headless",
+  "reopen_sha256": "e19e4f004b3955c8e79d73e2940f35ac8282070acdc9155874f393f627fe9fc5",
+  "rows": [
+    {
+      "label": "initial",
+      "left": {
+        "live": 1,
+        "max_live_y": 547,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "raw_sha256": "e19e4f004b3955c8e79d73e2940f35ac8282070acdc9155874f393f627fe9fc5",
+      "right": {
+        "live": 1,
+        "max_live_y": 547,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "tick": 0
+    },
+    {
+      "label": "before cut",
+      "left": {
+        "live": 448,
+        "max_live_y": 606,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "raw_sha256": "08e463dc9eff54fd7ed680d3dfb424b7194c4d07379a2a8a9efb3d09a73d762e",
+      "right": {
+        "live": 412,
+        "max_live_y": 606,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "tick": 128
+    },
+    {
+      "label": "direct host edit",
+      "left": {
+        "live": 448,
+        "max_live_y": 606,
+        "root_stock": 0,
+        "wood": 0,
+        "material_id_11": 0
+      },
+      "raw_sha256": "66d094b7063bc0d00db1e5525a6d601c2d164c8b3126ca1bc7df77076ca10cd7",
+      "right": {
+        "live": 412,
+        "max_live_y": 606,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "tick": 128
+    },
+    {
+      "label": "post cut 128",
+      "left": {
+        "live": 0,
+        "max_live_y": 0,
+        "root_stock": 0,
+        "wood": 154,
+        "material_id_11": 0
+      },
+      "raw_sha256": "e1f27924302221624d36e5d57cf46e40db51d0da81f3de3569828596740a6aff",
+      "right": {
+        "live": 446,
+        "max_live_y": 610,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "tick": 256
+    },
+    {
+      "label": "post cut 256",
+      "left": {
+        "live": 0,
+        "max_live_y": 0,
+        "root_stock": 0,
+        "wood": 154,
+        "material_id_11": 0
+      },
+      "raw_sha256": "2045e03f23cc7616a9874b48f80444d31360e298846c78d6072cc83cce7a32b1",
+      "right": {
+        "live": 446,
+        "max_live_y": 610,
+        "root_stock": 1613,
+        "wood": 1613,
+        "material_id_11": 0
+      },
+      "tick": 384
+    }
+  ],
+  "source_plane_sha256": "e19e4f004b3955c8e79d73e2940f35ac8282070acdc9155874f393f627fe9fc5",
+  "observer_label_correction": "Original native witness/log labeled ID11 dust in error; only label renamed to material_id_11. All measured values, conditions and simulation commands unchanged. No dust measurement or claim.",
+  "executed_witness_sha256": "baa4bc923882b1d22891ae72b7eb08b126d2401dec057469fa77c0de7b71594e",
+  "portable_witness_sha256": "df994d35220ede2601083a3b8535b43d55900afbd27f000f75856e9d478dafb1",
+  "original_native_receipt_sha256": "3d5eb2ba1736fa408ee115ec9390298b2122e64337c71ea74f0eb01b2276ca9d",
+  "native_log_sha256": "31ee80e2332a0cc969fbbd34a7a5d1e472308f4f4a537d914b2208f6ebe1c6fa"
+}

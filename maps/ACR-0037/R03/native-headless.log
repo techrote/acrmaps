@@ -1,0 +1,9 @@
+Initialize godot-rust (API v4.7.stable.official, runtime v4.7.stable.official, safeguards balanced)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[92mPHYSICS ENGINE 2D: Rapier2D v0.35.2[39m[0m
+THALASSIC_R03_ARM {"label":"initial","left":{"dust":0,"live":1,"max_live_y":547,"root_stock":1613,"wood":1613},"raw_sha256":"e19e4f004b3955c8e79d73e2940f35ac8282070acdc9155874f393f627fe9fc5","right":{"dust":0,"live":1,"max_live_y":547,"root_stock":1613,"wood":1613},"tick":0}
+THALASSIC_R03_ARM {"label":"before cut","left":{"dust":0,"live":448,"max_live_y":606,"root_stock":1613,"wood":1613},"raw_sha256":"08e463dc9eff54fd7ed680d3dfb424b7194c4d07379a2a8a9efb3d09a73d762e","right":{"dust":0,"live":412,"max_live_y":606,"root_stock":1613,"wood":1613},"tick":128}
+THALASSIC_R03_ARM {"label":"direct host edit","left":{"dust":0,"live":448,"max_live_y":606,"root_stock":0,"wood":0},"raw_sha256":"66d094b7063bc0d00db1e5525a6d601c2d164c8b3126ca1bc7df77076ca10cd7","right":{"dust":0,"live":412,"max_live_y":606,"root_stock":1613,"wood":1613},"tick":128}
+THALASSIC_R03_ARM {"label":"post cut 128","left":{"dust":0,"live":0,"max_live_y":0,"root_stock":0,"wood":154},"raw_sha256":"e1f27924302221624d36e5d57cf46e40db51d0da81f3de3569828596740a6aff","right":{"dust":0,"live":446,"max_live_y":610,"root_stock":1613,"wood":1613},"tick":256}
+THALASSIC_R03_ARM {"label":"post cut 256","left":{"dust":0,"live":0,"max_live_y":0,"root_stock":0,"wood":154},"raw_sha256":"2045e03f23cc7616a9874b48f80444d31360e298846c78d6072cc83cce7a32b1","right":{"dust":0,"live":446,"max_live_y":610,"root_stock":1613,"wood":1613},"tick":384}
