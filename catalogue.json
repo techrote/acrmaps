@@ -628,6 +628,38 @@
         {
           "path": "maps/ACR-0013/R08/matched-lower-r08.png",
           "label": "R08 - matched-lower-r08.png"
+        },
+        {
+          "path": "maps/ACR-0013/R09/make-r09.py",
+          "label": "R09 - make-r09.py"
+        },
+        {
+          "path": "maps/ACR-0013/R09/witness-r09.gd",
+          "label": "R09 - witness-r09.gd"
+        },
+        {
+          "path": "maps/ACR-0013/R09/sheet-hush-vault-r09.json",
+          "label": "R09 - sheet-hush-vault-r09.json"
+        },
+        {
+          "path": "maps/ACR-0013/R09/sheet-hush-vault-r09.play",
+          "label": "R09 - sheet-hush-vault-r09.play"
+        },
+        {
+          "path": "maps/ACR-0013/R09/receipt-static.json",
+          "label": "R09 - receipt-static.json"
+        },
+        {
+          "path": "maps/ACR-0013/R09/README.md",
+          "label": "R09 - README.md"
+        },
+        {
+          "path": "maps/ACR-0013/R09/receipt-native-r09.json",
+          "label": "R09 - receipt-native-r09.json"
+        },
+        {
+          "path": "maps/ACR-0013/R09/setup-HushVault-v09.zip",
+          "label": "R09 - setup-HushVault-v09.zip"
         }
       ]
     },

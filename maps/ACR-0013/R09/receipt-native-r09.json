@@ -1,0 +1,126 @@
+{
+  "adapter": "",
+  "full_reopen_equal": true,
+  "method": "forward_plus",
+  "native_bytes": 6291456,
+  "passed": true,
+  "renderer": "headless",
+  "reopen_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "rows": [
+    {
+      "left": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1332,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 408
+      },
+      "name": "initial",
+      "right": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1332,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 408
+      },
+      "tick": 0
+    },
+    {
+      "left": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1332,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 408
+      },
+      "name": "sealed",
+      "right": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1332,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 408
+      },
+      "tick": 8
+    },
+    {
+      "left": {
+        "cement_lower": 1332,
+        "cement_receiver": 371,
+        "cement_upper": 0,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 0
+      },
+      "name": "transfer",
+      "right": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1332,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 408
+      },
+      "tick": 72
+    },
+    {
+      "left": {
+        "cement_lower": 1332,
+        "cement_receiver": 815,
+        "cement_upper": 0,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 0
+      },
+      "name": "curing",
+      "right": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1332,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 0,
+        "gate": 408
+      },
+      "tick": 252
+    },
+    {
+      "left": {
+        "cement_lower": 1188,
+        "cement_receiver": 805,
+        "cement_upper": 0,
+        "concrete_lower": 144,
+        "concrete_receiver": 104,
+        "concrete_upper": 0,
+        "gate": 0
+      },
+      "name": "settled",
+      "right": {
+        "cement_lower": 0,
+        "cement_receiver": 0,
+        "cement_upper": 1226,
+        "concrete_lower": 0,
+        "concrete_receiver": 0,
+        "concrete_upper": 106,
+        "gate": 408
+      },
+      "tick": 452
+    }
+  ],
+  "source_plane_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "stock_conserved_final": [
+    1332,
+    1332
+  ]
+}

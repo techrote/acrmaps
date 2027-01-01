@@ -1,0 +1,54 @@
+{
+  "parent_json_git": "ee328457fe60a926b075c3a945211ec298f52233",
+  "parent_play_git": "afbd662cbfe7831b82df52b59afd5551f62330f7",
+  "parent_raw_sha256": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+  "candidate_raw_sha256": "f1031bae452e977ab2d7367aa81496eb52305f97f8b6bbf0ba112836a120369f",
+  "source_plane_exact": true,
+  "changed_play_cells": 7424,
+  "material_counts": {
+    "1": 3944,
+    "30": 2664,
+    "76": 816
+  },
+  "zone": [
+    1610,
+    160,
+    1930,
+    295
+  ],
+  "visual_clip_zones": [
+    [
+      1622,
+      164,
+      1748,
+      290
+    ],
+    [
+      1782,
+      164,
+      1908,
+      290
+    ]
+  ],
+  "structures_actors_lights_routes_rides_identical": true,
+  "stock_initial_each": 1332,
+  "gates": [
+    [
+      1634,
+      202,
+      102,
+      4
+    ],
+    [
+      1794,
+      202,
+      102,
+      4
+    ]
+  ],
+  "native_qualified": true,
+  "vulkan_qualified": false,
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "ordinary_save_sha256": "66a8bd93dec8e34b1192595239f9b2e9c39b95e12649cd2f36dc51720b64980b",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496"
+}
