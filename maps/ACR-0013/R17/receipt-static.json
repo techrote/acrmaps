@@ -1,0 +1,52 @@
+{
+  "parent_json_git": "0e385729e4d254e2b64f3afa96ad30c174c8af49",
+  "parent_play_git": "f7942905079b759f128ada2dae6dfb457820e144",
+  "parent_raw_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "candidate_raw_sha256": "21a8707cebb924136ff46360dc2b39f83260ca01b0835cfa5092bff3b0175e2b",
+  "changed_play_cells": 5908,
+  "material_counts": {
+    "1": 3072,
+    "3": 1240,
+    "76": 976,
+    "8": 620
+  },
+  "zone": [
+    654,
+    514,
+    1008,
+    601
+  ],
+  "structures_actors_lights_routes_rides_identical": true,
+  "water_stock_each": 620,
+  "lava_stock_each": 310,
+  "gates": [
+    [
+      674,
+      552,
+      122,
+      4
+    ],
+    [
+      854,
+      552,
+      122,
+      4
+    ]
+  ],
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "visual_source": {
+    "background": {
+      "source_packed_changes": 22820,
+      "source_material_id_changes": 22820
+    },
+    "scripted": {
+      "source_packed_changes": 14309,
+      "source_material_id_changes": 14036
+    },
+    "effects": {
+      "source_packed_changes": 18,
+      "source_material_id_changes": 18
+    }
+  },
+  "all_other_nonvisual_fields_equal": true
+}

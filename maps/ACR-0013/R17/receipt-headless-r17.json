@@ -1,0 +1,100 @@
+{
+  "adapter": "",
+  "full_reopen_equal": true,
+  "method": "forward_plus",
+  "native_bytes": 6291456,
+  "passed": true,
+  "renderer": "headless",
+  "reopen_sha256": "21a8707cebb924136ff46360dc2b39f83260ca01b0835cfa5092bff3b0175e2b",
+  "rows": [
+    {
+      "left": {
+        "crust": 0,
+        "gate": 488,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 0,
+        "water_upper": 620
+      },
+      "name": "initial",
+      "right": {
+        "crust": 0,
+        "gate": 488,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 0,
+        "water_upper": 620
+      },
+      "tick": 0
+    },
+    {
+      "left": {
+        "crust": 0,
+        "gate": 488,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 0,
+        "water_upper": 640
+      },
+      "name": "sealed",
+      "right": {
+        "crust": 0,
+        "gate": 488,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 0,
+        "water_upper": 636
+      },
+      "tick": 8
+    },
+    {
+      "left": {
+        "crust": 0,
+        "gate": 0,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 640,
+        "water_upper": 0
+      },
+      "name": "transfer",
+      "right": {
+        "crust": 0,
+        "gate": 488,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 0,
+        "water_upper": 667
+      },
+      "tick": 32
+    },
+    {
+      "left": {
+        "crust": 216,
+        "gate": 0,
+        "lava": 94,
+        "steam": 231,
+        "stone": 0,
+        "water_lower": 453,
+        "water_upper": 0
+      },
+      "name": "settled",
+      "right": {
+        "crust": 0,
+        "gate": 488,
+        "lava": 310,
+        "steam": 0,
+        "stone": 0,
+        "water_lower": 0,
+        "water_upper": 684
+      },
+      "tick": 96
+    }
+  ],
+  "source_plane_sha256": "21a8707cebb924136ff46360dc2b39f83260ca01b0835cfa5092bff3b0175e2b"
+}

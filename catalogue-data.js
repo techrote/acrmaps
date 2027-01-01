@@ -349,7 +349,7 @@ window.ACR_CATALOGUE = {
         "maintenance"
       ],
       "description": "Suspended weights, angled damping plates and narrow passages.",
-      "stage": "wip",
+      "stage": "WIP",
       "image": "art/ACR-0013.png",
       "thumbnail": "thumbs/ACR-0013.webp",
       "width": 1774,
@@ -1045,6 +1045,42 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R16/receipt-capture.json",
           "label": "R16 native evidence and graphical capture pending"
+        },
+        {
+          "path": "maps/ACR-0013/R17/README.md",
+          "label": "R17 Twin Thermal Arrestors design and operation"
+        },
+        {
+          "path": "maps/ACR-0013/R17/make-r17.py",
+          "label": "Exact-parent editable map generator"
+        },
+        {
+          "path": "maps/ACR-0013/R17/witness-r17.gd",
+          "label": "Native Workbench release, matched sealed control and reset witness"
+        },
+        {
+          "path": "maps/ACR-0013/R17/sheet-hush-vault-r17.json",
+          "label": "R17 layered editable map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R17/sheet-hush-vault-r17.play",
+          "label": "R17 native deflated Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R17/setup-HushVault-v17.zip",
+          "label": "R17 ordinary Workbench editable setup"
+        },
+        {
+          "path": "maps/ACR-0013/R17/receipt-static.json",
+          "label": "Local source scope and identities"
+        },
+        {
+          "path": "maps/ACR-0013/R17/receipt-headless-r17.json",
+          "label": "Native causal headless evidence and exact reset"
+        },
+        {
+          "path": "maps/ACR-0013/R17/receipt-capture.json",
+          "label": "Native backend and material custody; graphical capture pending"
         }
       ]
     },
