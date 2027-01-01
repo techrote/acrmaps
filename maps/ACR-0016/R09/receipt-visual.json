@@ -1,0 +1,79 @@
+{
+  "renderer": "Vulkan 1.4.351 Forward+",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "native_exit": 0,
+  "gpu_lease_start_utc": "2027-01-01T01:32:27.5812852Z",
+  "gpu_lease_end_utc": "2027-01-01T01:32:56.0263186Z",
+  "images": [
+    {
+      "file": "R08-overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "4160eb1cb6721cfe5a422d2a988cf41ecf027ebd59af28d4a81445b7f349f687"
+    },
+    {
+      "file": "R08-centre-vulkan.png",
+      "dimensions": [
+        867,
+        636
+      ],
+      "sha256": "0a98e04dcbc934d503fced537f2b308ebb5fa4a3b0c20cf4780f1c77d3cfbe2e"
+    },
+    {
+      "file": "R08-lower-vulkan.png",
+      "dimensions": [
+        900,
+        636
+      ],
+      "sha256": "ef5ccc0751e73153f745c7dae88b22582aa09788de2b67557e9bb121d50070e0"
+    },
+    {
+      "file": "R09-overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "5fcbf6e7a089372caadef9cdf839e4f24238135d2ed619b82d5592bd5f4068f8"
+    },
+    {
+      "file": "R09-centre-vulkan.png",
+      "dimensions": [
+        867,
+        636
+      ],
+      "sha256": "e1420036109d41ed011e121a96e13c89efba614bb6f1c767da9e7c1d4ee822f4"
+    },
+    {
+      "file": "R09-lower-vulkan.png",
+      "dimensions": [
+        900,
+        636
+      ],
+      "sha256": "967bbc173244f9e221353ea7752ae7225ed2c9cb5e8b23881882b0e49cf95f93"
+    }
+  ],
+  "views": [
+    [
+      0,
+      0,
+      1536,
+      768
+    ],
+    [
+      480,
+      120,
+      600,
+      440
+    ],
+    [
+      786,
+      480,
+      300,
+      212
+    ]
+  ],
+  "matched_native_play": true,
+  "actual_framebuffer_crops": true
+}

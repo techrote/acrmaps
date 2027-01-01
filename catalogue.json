@@ -905,6 +905,70 @@
         {
           "path": "maps/ACR-0016/R08/receipt-rejected-paired-edit.json",
           "label": "R08 - Rejected combined edit receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R09/README.md",
+          "label": "R09 - Connected Gallery Polish (matched native Vulkan)"
+        },
+        {
+          "path": "maps/ACR-0016/R09/setup-Silt-Crown-v09.zip",
+          "label": "R09 - Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R09/sheet-siltcrown-r09.json",
+          "label": "R09 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R09/sheet-siltcrown-r09.play",
+          "label": "R09 - Exact preserved Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R09/make-r09.py",
+          "label": "R09 - Rear design recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R09/receipt-static.json",
+          "label": "R09 - Authoring provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R09/receipt-native-r09.json",
+          "label": "R09 - Native full Play equivalence"
+        },
+        {
+          "path": "maps/ACR-0016/R09/receipt-vulkan-r09.json",
+          "label": "R09 - Native Vulkan full Play equivalence"
+        },
+        {
+          "path": "maps/ACR-0016/R09/receipt-visual.json",
+          "label": "R09 - Exact camera images and lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R09/witness-r09.gd",
+          "label": "R09 - Matched native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R09/R08-overview-vulkan.png",
+          "label": "R09 comparison - R08 actual overview"
+        },
+        {
+          "path": "maps/ACR-0016/R09/R09-overview-vulkan.png",
+          "label": "R09 - Native actual overview"
+        },
+        {
+          "path": "maps/ACR-0016/R09/R08-centre-vulkan.png",
+          "label": "R09 comparison - R08 centre"
+        },
+        {
+          "path": "maps/ACR-0016/R09/R09-centre-vulkan.png",
+          "label": "R09 - Native centre ceramic vessels"
+        },
+        {
+          "path": "maps/ACR-0016/R09/R08-lower-vulkan.png",
+          "label": "R09 comparison - R08 lower stock"
+        },
+        {
+          "path": "maps/ACR-0016/R09/R09-lower-vulkan.png",
+          "label": "R09 - Native lower stock gallery"
         }
       ]
     },

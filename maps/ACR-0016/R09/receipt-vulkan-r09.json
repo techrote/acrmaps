@@ -1,0 +1,28 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "Windows",
+  "rows": [
+    {
+      "full_play_matches": true,
+      "native_bytes": 3538944,
+      "play0": "5a068dcab978e409208fcdd70c1219d008ea673491ea2a869fd355d31d4f0efb",
+      "play32": "2104f9ceafa2b5147ac8112d418e90b63f5681cc92390cd571bd17f5582f6883",
+      "rear_sample_cells": 4096,
+      "reopen": "5a068dcab978e409208fcdd70c1219d008ea673491ea2a869fd355d31d4f0efb",
+      "revision": "08",
+      "tick_delta": 32
+    },
+    {
+      "full_play_matches": true,
+      "native_bytes": 3538944,
+      "play0": "5a068dcab978e409208fcdd70c1219d008ea673491ea2a869fd355d31d4f0efb",
+      "play32": "2104f9ceafa2b5147ac8112d418e90b63f5681cc92390cd571bd17f5582f6883",
+      "rear_sample_cells": 4096,
+      "reopen": "5a068dcab978e409208fcdd70c1219d008ea673491ea2a869fd355d31d4f0efb",
+      "revision": "09",
+      "tick_delta": 32
+    }
+  ]
+}
