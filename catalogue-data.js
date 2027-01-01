@@ -2847,6 +2847,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0035 The Silicate Weald - Frostglass Understory.png",
       "work": []
+    },
+    {
+      "id": "ACR-0036",
+      "title": "The Sable Orchard · Lanternless Seedfall",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "alien forest",
+        "seedpods",
+        "mulberry canopy",
+        "dark basalt",
+        "fern understory",
+        "filtered amber light"
+      ],
+      "description": "Charcoal and mulberry trunks, translucent pendant seedpods and layered ferns in a dark organic forest with filtered amber illumination. No identifiable built platforms or characters.",
+      "stage": "reference",
+      "image": "art/ACR-0036.png",
+      "thumbnail": "thumbs/ACR-0036.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3455540,
+      "sha256": "db56ae89280307de98d4b3353c6201ce92437efba020c5aadcf6901d35e972b1",
+      "prompt": "prompts/ACR-0036.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0036 The Sable Orchard - Lanternless Seedfall.png",
+      "work": []
     }
   ]
 };
