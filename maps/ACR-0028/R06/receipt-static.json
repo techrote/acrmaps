@@ -1,0 +1,29 @@
+{
+  "parent_archive": "74cad28224f675605132d097d751ff7af30cf99d",
+  "parent_recipe_blob": "39fee966546c5eb1cc2044ba7dd226458a56f3cc",
+  "parent_play_blob": "b51cbe4e3bf1aa40828230c079094cca6e8fba33",
+  "parent_recipe_sha256": "4c1c851ba2f52eb126ed7b95026eb5dcd236e96fab979a74d697bd0410f23e39",
+  "native_play_sha256": "1c3a182414b3730eba13a0341048614c96c597381af9e96fae0db30a4feb7e88",
+  "compressed_play_sha256": "563c66ebe4bf2295078bba3842530c4e03e926f96fb62c71be3f5d1adc2112d8",
+  "candidate_recipe_sha256": "f27f0b4709b33bf8c95d387912ea0db938c3aa071c7486c75e7e2f89d251a427",
+  "zone": [
+    510,
+    806,
+    640,
+    863
+  ],
+  "exact_play": true,
+  "zone_empty_play": true,
+  "zone_prior_scripted_empty": true,
+  "zone_prior_effects_empty": true,
+  "old_records_retained": true,
+  "effects_unchanged": true,
+  "lights": 12,
+  "joins": 2,
+  "added_rectangles": {
+    "background": 59,
+    "scripted": 280,
+    "effects": 0
+  },
+  "concept_sha256": "f3422d8d2c5233299137de66211886cacf8c588c9572455dcac0da645ccb5df7"
+}

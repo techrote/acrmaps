@@ -2605,6 +2605,50 @@
         {
           "path": "maps/ACR-0028/R05/setup-Catenary_Basilica_R05.zip",
           "label": "R05 - Editable ordinary native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0028/R06/README.md",
+          "label": "R06 - Rose Window Backplate, native editable decorative variant"
+        },
+        {
+          "path": "maps/ACR-0028/R06/make-r06.py",
+          "label": "R06 - Exact-parent bounded map generator"
+        },
+        {
+          "path": "maps/ACR-0028/R06/sheet-catenary-basilica-r06.json",
+          "label": "R06 - Editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R06/sheet-catenary-basilica-r06.play",
+          "label": "R06 - Exact preserved compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0028/R06/receipt-static.json",
+          "label": "R06 - Exact-parent bounded decorative placement receipt"
+        },
+        {
+          "path": "maps/ACR-0028/R06/witness-r06.gd",
+          "label": "R06 - Native parent/candidate/save/reopen witness"
+        },
+        {
+          "path": "maps/ACR-0028/R06/receipt-headless.json",
+          "label": "R06 - Native exact rear/Play reopen controls"
+        },
+        {
+          "path": "maps/ACR-0028/R06/native-headless.log",
+          "label": "R06 - Actual headless native pass log"
+        },
+        {
+          "path": "maps/ACR-0028/R06/setup-Catenary_Basilica_R06.zip",
+          "label": "R06 - Ordinary editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0028/R06/preview-palette.py",
+          "label": "R06 - Approximate raw authored palette diagnostic generator"
+        },
+        {
+          "path": "maps/ACR-0028/R06/palette-diagnostic.png",
+          "label": "R06 - Before/after raw authored-palette diagnostic (NOT native render)"
         }
       ]
     },
