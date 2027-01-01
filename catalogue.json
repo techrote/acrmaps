@@ -2041,6 +2041,46 @@
         {
           "path": "maps/ACR-0016/R19/witness-r19.gd",
           "label": "R19 - Native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R20/README.md",
+          "label": "R20 - Reversible Sample Chute"
+        },
+        {
+          "path": "maps/ACR-0016/R20/setup-Silt-Crown-v20.zip",
+          "label": "R20 - Both editable native selector choices"
+        },
+        {
+          "path": "maps/ACR-0016/R20/sheet-siltcrown-r20.json",
+          "label": "R20 - Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R20/sheet-siltcrown-r20.play",
+          "label": "R20 - Exact native initial Play"
+        },
+        {
+          "path": "maps/ACR-0016/R20/make-r20.py",
+          "label": "R20 - Source recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R20/selector.json",
+          "label": "R20 - Mirrored ribbon editing coordinates"
+        },
+        {
+          "path": "maps/ACR-0016/R20/receipt-static.json",
+          "label": "R20 - Static provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R20/receipt-native-r20.json",
+          "label": "R20 - Native matched route and ordinary save receipts"
+        },
+        {
+          "path": "maps/ACR-0016/R20/witness-r20.gd",
+          "label": "R20 - Actual matched branch witness"
+        },
+        {
+          "path": "maps/ACR-0016/R20/witness-right-save.gd",
+          "label": "R20 - Exact alternate setup witness"
         }
       ]
     },

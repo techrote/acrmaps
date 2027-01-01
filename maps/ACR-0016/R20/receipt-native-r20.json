@@ -1,0 +1,85 @@
+{
+  "actual_steps_per_arm": 96,
+  "edit_outside_zone_exact": true,
+  "full_native_bytes": 3538944,
+  "full_setup_reset": true,
+  "native_workers": 2,
+  "outside_zone_arms_exact": true,
+  "passed": true,
+  "renderer": "headless",
+  "rows": [
+    {
+      "bins": [
+        0,
+        0,
+        35
+      ],
+      "label": "authored stock",
+      "sha256": "9391e68a91063ab054cfc419e19b7e60144d9a3f85ff145a308d05279e2612f6",
+      "stock_total": 35,
+      "tick": 0,
+      "unexpected": 0
+    },
+    {
+      "bins": [
+        35,
+        0,
+        0
+      ],
+      "label": "left ramp",
+      "sha256": "5ec99e14b377f63b3b8f4d96b9ea0978eff8c8acb4c00e4043ef71555ab039a6",
+      "stock_total": 35,
+      "tick": 96,
+      "unexpected": 0
+    },
+    {
+      "bins": [
+        0,
+        0,
+        35
+      ],
+      "label": "right ramp edited",
+      "sha256": "c17f926ca0e3483283590c326324848bd4efb51b22637bc6b5a3ab54ee67dca6",
+      "stock_total": 35,
+      "tick": 0,
+      "unexpected": 0
+    },
+    {
+      "bins": [
+        0,
+        35,
+        0
+      ],
+      "label": "right ramp",
+      "sha256": "ce947fd73581e4cf6bb523ed59a5de4e396854a5d8a23b75ce03d0bca0d0c298",
+      "stock_total": 35,
+      "tick": 96,
+      "unexpected": 0
+    }
+  ],
+  "source_raw_sha256": "9391e68a91063ab054cfc419e19b7e60144d9a3f85ff145a308d05279e2612f6",
+  "ordinary_edit": {
+    "status": "completed",
+    "backend": "CyberNativeCellWorld",
+    "checked": 325,
+    "applied": 325,
+    "changed": 320,
+    "recorded": true,
+    "slices": 2,
+    "tick": 0
+  },
+  "invalid_unsorted_attempt": {
+    "status": "refused",
+    "applied": 0,
+    "reason": "Paint cells must be unique and in exact row-major order.",
+    "same_initial_sha256": "9391e68a91063ab054cfc419e19b7e60144d9a3f85ff145a308d05279e2612f6"
+  },
+  "right_named_reopen": {
+    "actual_steps": 0,
+    "native_bytes": 3538944,
+    "passed": true,
+    "renderer": "headless",
+    "right_reopen_hash": "c17f926ca0e3483283590c326324848bd4efb51b22637bc6b5a3ab54ee67dca6",
+    "right_tested_hash": "c17f926ca0e3483283590c326324848bd4efb51b22637bc6b5a3ab54ee67dca6"
+  }
+}

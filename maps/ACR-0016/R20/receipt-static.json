@@ -1,0 +1,24 @@
+{
+  "parent_recipe_blob": "8c498cc621b0db5c7a97bec72fd17527f33e2e55",
+  "parent_play_blob": "307e201663796949fa608426b599c80b5f9ec45e",
+  "parent_raw_sha256": "0785bdeb11fcacfcee1cb7512647d1343ad6a0c638b31276acaca19db1fb2113",
+  "candidate_raw_sha256": "9391e68a91063ab054cfc419e19b7e60144d9a3f85ff145a308d05279e2612f6",
+  "zone": [
+    344,
+    406,
+    498,
+    495
+  ],
+  "stock": 35,
+  "changed_play_cells": 1595,
+  "prior_play_preserved": true,
+  "prior_layers_preserved": true,
+  "selector_cells": 165,
+  "concept_sha256": "1bce86ae649f7c9fabd5492b44eb59506b895653a020049bc01ec7d2da229a1c",
+  "prior_scripted_records_preserved": true,
+  "prior_scripted_cells_local_overlay": 484,
+  "new_scripted_trim_cells": 1608,
+  "new_scripted_rectangles": 6,
+  "native_qualified": true,
+  "vulkan_qualified": false
+}
