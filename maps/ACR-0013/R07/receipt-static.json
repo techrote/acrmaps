@@ -1,0 +1,39 @@
+{
+  "format": "source-static-only",
+  "native_qualified": false,
+  "parent_json_git": "4d693e578bcaf9b99ae051c3663e84456e105c69",
+  "parent_play_git": "ab36faa9340e99a61597704d438e71c7573860ec",
+  "parent_raw": "fd0f88ba61929e1cd4da6b396631d82892519417f1accae04380b48a002716be",
+  "candidate_raw": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+  "changed_play_cells": 6460,
+  "by_material": {
+    "1": 3488,
+    "16": 2040,
+    "76": 612,
+    "137": 320
+  },
+  "annex_half_open": [
+    250,
+    490,
+    650,
+    612
+  ],
+  "outside_region_byte_identical": true,
+  "structures_actors_lights_identical": true,
+  "gates": [
+    [
+      284,
+      526,
+      102,
+      3
+    ],
+    [
+      474,
+      526,
+      102,
+      3
+    ]
+  ],
+  "oil_initial_each": 1020,
+  "aerogel_initial_each": 160
+}

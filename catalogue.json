@@ -540,6 +540,42 @@
         {
           "label": "R06 · Source recipe",
           "path": "maps/ACR-0013/R06/make-r06.py"
+        },
+        {
+          "path": "maps/ACR-0013/R07/make-r07.py",
+          "label": "R07 - make-r07.py"
+        },
+        {
+          "path": "maps/ACR-0013/R07/witness-r07.gd",
+          "label": "R07 - witness-r07.gd"
+        },
+        {
+          "path": "maps/ACR-0013/R07/sheet-hush-vault-r07.json",
+          "label": "R07 - sheet-hush-vault-r07.json"
+        },
+        {
+          "path": "maps/ACR-0013/R07/sheet-hush-vault-r07.play",
+          "label": "R07 - sheet-hush-vault-r07.play"
+        },
+        {
+          "path": "maps/ACR-0013/R07/receipt-static.json",
+          "label": "R07 - receipt-static.json"
+        },
+        {
+          "path": "maps/ACR-0013/R07/README.md",
+          "label": "R07 - README.md"
+        },
+        {
+          "path": "maps/ACR-0013/R07/native-receipt-r07.json",
+          "label": "R07 - native-receipt-r07.json"
+        },
+        {
+          "path": "maps/ACR-0013/R07/native-qualification.md",
+          "label": "R07 - native-qualification.md"
+        },
+        {
+          "path": "maps/ACR-0013/R07/setup-HushVault_R07.zip",
+          "label": "R07 - setup-HushVault_R07.zip"
         }
       ]
     },

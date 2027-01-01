@@ -1,0 +1,7 @@
+# ACR-0013 - Hush Vault, Sorption Wells R07
+
+An additive lower-west twin-well annex inspired by the reference's staggered walkways, dark steel ribs, amber framing and paired jade inspection vessels. It uses the untouched empty Play region [250,490,650,612) and distinct front trim, rear recesses and open maintenance gap. R01–R06 remain separately editable. No actors, new rigid bodies, joins or lights; prior structural arrays are identical. The reference was opened directly, SHA256 3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720.
+
+In ordinary Workbench, with freemass_v1 liquid selected, remove the left metering plate at x284..385, y526..528. Oil drops over the finite Aerogel island while the side gaps drain into the lower receiver. Native contact changes Aerogel into Resin; actual curing creates Cured Resin, while the remaining Oil accumulates visibly in the lower well. The identical right well starts and stays sealed, demonstrating a matched non-arrival control. This is a fictional material game rule and teaching scene, not an industrial design or chemistry demonstration.
+
+Use make-r07.py against the exact R06 parent. Native Save/Load restored the ordinary start, included as setup-HushVault_R07.zip (one Workbench start file). Both sheet files are ordinary v2 editable exemplar inputs; witness-r07.gd uses the actual Workbench load/save, edit and stepping, with an independent profile. The native receipt is headless only; no fresh Vulkan appearance, actors, traversal or human play claimed.

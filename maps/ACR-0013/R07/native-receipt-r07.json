@@ -1,0 +1,117 @@
+{
+  "cast": {
+    "left": {
+      "aerogel": 149,
+      "cured": 0,
+      "gate": 0,
+      "oil": 865,
+      "oil_receiver": 857,
+      "resin": 11
+    },
+    "right": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "tick": 150
+  },
+  "extent": [
+    2048,
+    1024
+  ],
+  "godot": {
+    "build": "official",
+    "hash": "5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88",
+    "hex": 263936,
+    "major": 4,
+    "minor": 7,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.7-stable (official)",
+    "timestamp": 0
+  },
+  "initial": {
+    "left": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "right": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "tick": 0
+  },
+  "passed": true,
+  "received": {
+    "left": {
+      "aerogel": 3,
+      "cured": 157,
+      "gate": 0,
+      "oil": 863,
+      "oil_receiver": 863,
+      "resin": 0
+    },
+    "right": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "tick": 350
+  },
+  "renderer": "headless",
+  "reset": {
+    "left": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "right": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "tick": 0
+  },
+  "sealed": {
+    "left": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "right": {
+      "aerogel": 160,
+      "cured": 0,
+      "gate": 306,
+      "oil": 1020,
+      "oil_receiver": 0,
+      "resin": 0
+    },
+    "tick": 50
+  },
+  "source": "de8cf55b6b2c",
+  "source_plane_sha256": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+  "water_policy": "freemass_v1"
+}
