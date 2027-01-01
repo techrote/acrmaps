@@ -1,0 +1,8 @@
+# Hush Vault R14 - Twin Suspension Coil Gallery
+The original ACR-0013 reference shows imposing repeated golden suspension springs in the lower structural bays. R14 introduces a paired recessed spring gallery with projecting helical cross-sections, stepped end caps, metallic brackets, axial shafts and dark recesses in the lower central service gallery. It contrasts rounded spring silhouettes against orthogonal foreground platforms, without changing traversability. These are editable background decorative dampers, not claimed as dynamic machinery.
+
+The native recipe appends 3,347 editable rear Scripted rectangles confined to two zones and exclusively outside occupied Play cells. Previous R01-R13 recipes remain intact. 33,942 packed Scripted cells change, of which native readback confirms 33,934 material-ID changes: 17,302 west and 16,632 east. Effects, Background, structures, actors, lighting, routes, rides and the entire 6,291,456 native Play/finish bytes remain exact. The witness uses matched native R13 and R14 parents and an ordinary named Workbench Save/reopen, with canonical rear rectangle lists and material plane identity. No physics step, performance claim, simulated spring function, or fake route.
+
+Reproduce via python make-r14.py ../R13; open the ordinary native Workbench setup ZIP. The unchanged Play file is exact compressed parent bytes. See receipts for the source and native identity evidence.
+
+Actual native Vulkan framebuffer crops on isolated DevRig show the before and after frames, coil close-up and whole overview. The native headless and Vulkan ordinary setups hash identically.

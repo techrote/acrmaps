@@ -897,6 +897,62 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R13/mid-detail-vulkan.png",
           "label": "R13 east turned transfer duct"
+        },
+        {
+          "path": "maps/ACR-0013/R14/README.md",
+          "label": "R14 twin suspension coil design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R14/make-r14.py",
+          "label": "R14 exact-parent helix architecture recipe generator"
+        },
+        {
+          "path": "maps/ACR-0013/R14/witness-r14.gd",
+          "label": "R14 native layer and Play identity witness"
+        },
+        {
+          "path": "maps/ACR-0013/R14/sheet-hush-vault-r14.json",
+          "label": "R14 layered map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R14/sheet-hush-vault-r14.play",
+          "label": "R14 exact preserved Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R14/setup-HushVault-v14.zip",
+          "label": "R14 ordinary Workbench editable setup"
+        },
+        {
+          "path": "maps/ACR-0013/R14/receipt-static.json",
+          "label": "R14 source scope and identity"
+        },
+        {
+          "path": "maps/ACR-0013/R14/receipt-headless-r14.json",
+          "label": "R14 matched parent headless native scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R14/receipt-capture.json",
+          "label": "R14 qualification and capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R14/receipt-vulkan-r14.json",
+          "label": "R14 actual native Vulkan scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R14/overview-vulkan.png",
+          "label": "R14 native overview"
+        },
+        {
+          "path": "maps/ACR-0013/R14/parent-detail-vulkan.png",
+          "label": "R13 matched before detail"
+        },
+        {
+          "path": "maps/ACR-0013/R14/detail-vulkan.png",
+          "label": "R14 matched after detail"
+        },
+        {
+          "path": "maps/ACR-0013/R14/mid-detail-vulkan.png",
+          "label": "R14 coil silhouette close-up"
         }
       ]
     },
