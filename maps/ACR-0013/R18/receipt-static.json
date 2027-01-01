@@ -1,0 +1,34 @@
+{
+  "parent_json_git": "34c95e8fb9a4cd456c0bf8bdf5f0614ca588b357",
+  "parent_play_git": "3daa8a7843d5dadb4f8b2572c77e55430772e367",
+  "parent_raw_sha256": "21a8707cebb924136ff46360dc2b39f83260ca01b0835cfa5092bff3b0175e2b",
+  "candidate_raw_sha256": "8b4d9a1ed6eb8be5423fec06fce34dea78926471da52db853282fd40c97d4ae0",
+  "changed_play_cells": 3388,
+  "material_counts": {
+    "62": 1820,
+    "1": 1568
+  },
+  "zone": [
+    1240,
+    364,
+    1560,
+    456
+  ],
+  "prior_structural_entries_retained": true,
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "visual_source": {
+    "background": {
+      "source_packed_changes": 27992,
+      "source_material_id_changes": 25899
+    },
+    "scripted": {
+      "source_packed_changes": 16614,
+      "source_material_id_changes": 16578
+    },
+    "effects": {
+      "source_packed_changes": 0,
+      "source_material_id_changes": 0
+    }
+  },
+  "all_other_fields_equal": true
+}

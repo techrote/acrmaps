@@ -1,0 +1,139 @@
+{
+  "checks": 18,
+  "failed": [],
+  "native_bytes": 6291456,
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "passed": true,
+  "rows": [
+    {
+      "body": {},
+      "bonds": {
+        "crane": true,
+        "damper-shutter-link": true,
+        "east": true,
+        "held-reference-join": true,
+        "repair-east-primary": true,
+        "repair-west-primary": true,
+        "repair-west-spare": true,
+        "screen-drop-join": true,
+        "sling": true,
+        "twin-gate-east": true,
+        "twin-gate-west": true,
+        "west": true
+      },
+      "east": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      },
+      "name": "original",
+      "west": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      }
+    },
+    {
+      "body": {
+        "applied_physics_revision": 1,
+        "com_x": 40.0,
+        "com_y": 9.5,
+        "generation": 1,
+        "geometry_revision": 1,
+        "has_body": true,
+        "id": 1,
+        "inertia": 704216.499999996,
+        "mass": 1326.0,
+        "material_revision": 1327,
+        "native_generation": 3,
+        "native_tick": 98,
+        "pose_serial": 97,
+        "position_x": 1276.00109863281,
+        "position_y": 427.000427246094,
+        "rotation": -0.000000518736612775683,
+        "sleeping": true,
+        "structural": 1326,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      "bonds": {
+        "crane": true,
+        "damper-shutter-link": true,
+        "east": true,
+        "held-reference-join": true,
+        "repair-east-primary": true,
+        "repair-west-primary": false,
+        "repair-west-spare": true,
+        "screen-drop-join": true,
+        "sling": true,
+        "twin-gate-east": true,
+        "twin-gate-west": true,
+        "west": true
+      },
+      "east": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      },
+      "name": "unrepaired",
+      "west": {
+        "body_id": 1,
+        "entry_turn": 12,
+        "generation": 1,
+        "phase": "physical",
+        "reason": "",
+        "release_turn": 12,
+        "traversal": "released"
+      }
+    },
+    {
+      "body": {},
+      "bonds": {
+        "crane": true,
+        "damper-shutter-link": true,
+        "east": true,
+        "held-reference-join": true,
+        "repair-east-primary": true,
+        "repair-west-primary": false,
+        "repair-west-spare": true,
+        "screen-drop-join": true,
+        "sling": true,
+        "twin-gate-east": true,
+        "twin-gate-west": true,
+        "west": true
+      },
+      "east": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      },
+      "name": "repaired",
+      "west": {
+        "body_id": 0,
+        "entry_turn": -1,
+        "generation": 0,
+        "phase": "attached",
+        "reason": "",
+        "release_turn": -1,
+        "traversal": "pass"
+      }
+    }
+  ],
+  "source_plane_sha256": "8b4d9a1ed6eb8be5423fec06fce34dea78926471da52db853282fd40c97d4ae0"
+}

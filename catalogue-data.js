@@ -1081,6 +1081,46 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R17/receipt-capture.json",
           "label": "Native backend and material custody; graphical capture pending"
+        },
+        {
+          "path": "maps/ACR-0013/R18/README.md",
+          "label": "R18 Attachment Repair Gallery instructions"
+        },
+        {
+          "path": "maps/ACR-0013/R18/make-r18.py",
+          "label": "Exact-parent local layered map generator"
+        },
+        {
+          "path": "maps/ACR-0013/R18/witness-r18.gd",
+          "label": "Native attachment authoring, matched cut comparison and exact reset witness"
+        },
+        {
+          "path": "maps/ACR-0013/R18/sheet-hush-vault-r18.json",
+          "label": "R18 layered editable map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R18/sheet-hush-vault-r18.play",
+          "label": "R18 native deflated Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R18/setup-HushVault-v18.zip",
+          "label": "Original ordinary editable start"
+        },
+        {
+          "path": "maps/ACR-0013/R18/setup-HushVault-v18-repaired.zip",
+          "label": "Ordinary repaired start with attached spare"
+        },
+        {
+          "path": "maps/ACR-0013/R18/receipt-static.json",
+          "label": "Local source scope and identities"
+        },
+        {
+          "path": "maps/ACR-0013/R18/receipt-headless-r18.json",
+          "label": "Native causal headless evidence and reset"
+        },
+        {
+          "path": "maps/ACR-0013/R18/receipt-capture.json",
+          "label": "Native backend and material custody; graphical capture pending"
         }
       ]
     },
