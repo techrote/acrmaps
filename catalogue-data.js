@@ -2426,7 +2426,7 @@ window.ACR_CATALOGUE = {
         "triangular service stacks"
       ],
       "description": "Dense orthographic industrial tensioning district with asymmetric stacked stairwork, cable galleries, suspended bridges and winding drums.",
-      "stage": "concept",
+      "stage": "wip",
       "image": "art/ACR-0028.png",
       "thumbnail": "thumbs/ACR-0028.webp",
       "width": 1774,
@@ -2726,6 +2726,42 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0028/R06/palette-diagnostic.png",
           "label": "R06 - Before/after raw authored-palette diagnostic (NOT native render)"
+        },
+        {
+          "path": "maps/ACR-0028/R07/README.md",
+          "label": "R07 exact native self-seating shim bench design and limits"
+        },
+        {
+          "path": "maps/ACR-0028/R07/make-r07.py",
+          "label": "R07 exact-parent local map generator"
+        },
+        {
+          "path": "maps/ACR-0028/R07/sheet-catenary-basilica-r07.json",
+          "label": "R07 editable layered recipe"
+        },
+        {
+          "path": "maps/ACR-0028/R07/sheet-catenary-basilica-r07.play",
+          "label": "R07 exact native compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0028/R07/receipt-static.json",
+          "label": "R07 exact parent and local cell audit"
+        },
+        {
+          "path": "maps/ACR-0028/R07/witness-r07.gd",
+          "label": "R07 matched native parent, causal paint and exact reopen witness"
+        },
+        {
+          "path": "maps/ACR-0028/R07/receipt-headless.json",
+          "label": "R07 actual slot counts and exact outside-parent / reset evidence"
+        },
+        {
+          "path": "maps/ACR-0028/R07/native-headless.log",
+          "label": "R07 actual headless native pass log"
+        },
+        {
+          "path": "maps/ACR-0028/R07/setup-Catenary_Basilica_R07.zip",
+          "label": "R07 ordinary editable native Workbench save"
         }
       ]
     },

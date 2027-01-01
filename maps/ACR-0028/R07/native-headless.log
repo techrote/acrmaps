@@ -1,0 +1,10 @@
+Initialize godot-rust (API v4.7.stable.official, runtime v4.7.stable.official, safeguards balanced)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[92mPHYSICS ENGINE 2D: Rapier2D v0.35.2[39m[0m
+CATENARY_MATCHED_PARENT_TICKS [0, 24, 64, 120]
+CATENARY_R07_ARM {"dry_teeth":[21,21],"full_play_sha256":"8d3b1a66d7967ca2e1ec13195a68132ffc6cb03ee94dd37f1c3279c8e861791b","label":"authored","outside_zone_exact":true,"slots_filled":[0,0],"stock":[21,21],"tick":0,"unexpected":0,"walls_exact":true,"water":[0,0]}
+CATENARY_R07_ARM {"dry_teeth":[21,21],"full_play_sha256":"ecd52390b3d80e845b03fb0abea2dfa115a0264076248264aa7370109b58e353","label":"both dry","outside_zone_exact":true,"slots_filled":[0,0],"stock":[21,21],"tick":24,"unexpected":0,"walls_exact":true,"water":[0,0]}
+CATENARY_R07_ARM {"dry_teeth":[0,21],"full_play_sha256":"d6fd0b30167e8b7f76008dd8261d6027361009e616bb5bae8e9f78f016dc1fff","label":"wet transfer","outside_zone_exact":true,"slots_filled":[21,0],"stock":[0,21],"tick":64,"unexpected":0,"walls_exact":true,"water":[440,0]}
+CATENARY_R07_ARM {"dry_teeth":[0,21],"full_play_sha256":"d6fd0b30167e8b7f76008dd8261d6027361009e616bb5bae8e9f78f016dc1fff","label":"wet left dry right","outside_zone_exact":true,"slots_filled":[21,0],"stock":[0,21],"tick":120,"unexpected":0,"walls_exact":true,"water":[440,0]}
+CATENARY_R07_PASSED true

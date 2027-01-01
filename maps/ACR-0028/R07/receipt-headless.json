@@ -1,0 +1,125 @@
+{
+  "actors": 0,
+  "actual_steps": 120,
+  "all_rear_reset_exact": true,
+  "bounded_shim_test": true,
+  "full_native_bytes": 6291456,
+  "full_play_reset_exact": true,
+  "matched_parent_ticks": [
+    0,
+    24,
+    64,
+    120
+  ],
+  "native_workers": 2,
+  "no_new_route_claim": true,
+  "parent_raw_sha256": "1c3a182414b3730eba13a0341048614c96c597381af9e96fae0db30a4feb7e88",
+  "passed": true,
+  "preserved_lights": 12,
+  "preserved_structure_join_count": 2,
+  "rear_sha256": {
+    "background": "04424f4b489ad901e5c15cac9a3f8be01eddf0c1ae827b11915201b0540c8ac8",
+    "effects": "61b0b74e676aa9c43e56e8610515abd4f0cfcfdd0c19d60e6c821f131b6f84ed",
+    "scripted": "d8458a0881a3e5a681cf21e8c59c800afd7a2c0df5c59e5a475550832ee209f3"
+  },
+  "renderer": "headless",
+  "rows": [
+    {
+      "dry_teeth": [
+        21,
+        21
+      ],
+      "full_play_sha256": "8d3b1a66d7967ca2e1ec13195a68132ffc6cb03ee94dd37f1c3279c8e861791b",
+      "label": "authored",
+      "outside_zone_exact": true,
+      "slots_filled": [
+        0,
+        0
+      ],
+      "stock": [
+        21,
+        21
+      ],
+      "tick": 0,
+      "unexpected": 0,
+      "walls_exact": true,
+      "water": [
+        0,
+        0
+      ]
+    },
+    {
+      "dry_teeth": [
+        21,
+        21
+      ],
+      "full_play_sha256": "ecd52390b3d80e845b03fb0abea2dfa115a0264076248264aa7370109b58e353",
+      "label": "both dry",
+      "outside_zone_exact": true,
+      "slots_filled": [
+        0,
+        0
+      ],
+      "stock": [
+        21,
+        21
+      ],
+      "tick": 24,
+      "unexpected": 0,
+      "walls_exact": true,
+      "water": [
+        0,
+        0
+      ]
+    },
+    {
+      "dry_teeth": [
+        0,
+        21
+      ],
+      "full_play_sha256": "d6fd0b30167e8b7f76008dd8261d6027361009e616bb5bae8e9f78f016dc1fff",
+      "label": "wet transfer",
+      "outside_zone_exact": true,
+      "slots_filled": [
+        21,
+        0
+      ],
+      "stock": [
+        0,
+        21
+      ],
+      "tick": 64,
+      "unexpected": 0,
+      "walls_exact": true,
+      "water": [
+        440,
+        0
+      ]
+    },
+    {
+      "dry_teeth": [
+        0,
+        21
+      ],
+      "full_play_sha256": "d6fd0b30167e8b7f76008dd8261d6027361009e616bb5bae8e9f78f016dc1fff",
+      "label": "wet left dry right",
+      "outside_zone_exact": true,
+      "slots_filled": [
+        21,
+        0
+      ],
+      "stock": [
+        0,
+        21
+      ],
+      "tick": 120,
+      "unexpected": 0,
+      "walls_exact": true,
+      "water": [
+        440,
+        0
+      ]
+    }
+  ],
+  "source_raw_sha256": "8d3b1a66d7967ca2e1ec13195a68132ffc6cb03ee94dd37f1c3279c8e861791b"
+}
