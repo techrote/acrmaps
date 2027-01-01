@@ -1009,6 +1009,42 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R15/mid-detail-vulkan.png",
           "label": "R15 drum profile close-up"
+        },
+        {
+          "path": "maps/ACR-0013/R16/README.md",
+          "label": "R16 flywheel brake gallery design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R16/make-r16.py",
+          "label": "R16 exact-parent brake architecture generator"
+        },
+        {
+          "path": "maps/ACR-0013/R16/witness-r16.gd",
+          "label": "R16 native layer and Play identity witness"
+        },
+        {
+          "path": "maps/ACR-0013/R16/sheet-hush-vault-r16.json",
+          "label": "R16 layered map recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R16/sheet-hush-vault-r16.play",
+          "label": "R16 exact preserved Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R16/setup-HushVault-v16.zip",
+          "label": "R16 ordinary Workbench editable setup"
+        },
+        {
+          "path": "maps/ACR-0013/R16/receipt-static.json",
+          "label": "R16 source scope and identity"
+        },
+        {
+          "path": "maps/ACR-0013/R16/receipt-headless-r16.json",
+          "label": "R16 matched parent headless native scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R16/receipt-capture.json",
+          "label": "R16 native evidence and graphical capture pending"
         }
       ]
     },

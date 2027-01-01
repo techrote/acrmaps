@@ -1,0 +1,66 @@
+{
+  "native_headless_pass": true,
+  "native_vulkan_pass": false,
+  "full_native_play_reopen_equal": true,
+  "ordinary_save_sha256": "a32b72309ada92c434b70e7d7d66bff40284511c37da7d655a59e61ae09a50e3",
+  "native_bytes": 6291456,
+  "source_plane_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "changed_play_cells": 0,
+  "layer_receipts": {
+    "background": {
+      "actual_native_material_id_changes": 0,
+      "by_corner": [
+        0,
+        0
+      ],
+      "candidate_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "parent_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "reopen_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15"
+    },
+    "effects": {
+      "actual_native_material_id_changes": 0,
+      "by_corner": [
+        0,
+        0
+      ],
+      "candidate_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "parent_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "reopen_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b"
+    },
+    "scripted": {
+      "actual_native_material_id_changes": 23740,
+      "by_corner": [
+        11344,
+        12396
+      ],
+      "candidate_sha256": "0124dd4632553a9a3e1e2214357d43fc3f1a3957e49cb653ed701a054de23f7a",
+      "parent_sha256": "e4a29bf5c8313e4a51651bd7b62e7e39a6a5e8b42da48a53dd75745cb952f538",
+      "reopen_sha256": "0124dd4632553a9a3e1e2214357d43fc3f1a3957e49cb653ed701a054de23f7a"
+    }
+  },
+  "source_json_git": "0e385729e4d254e2b64f3afa96ad30c174c8af49",
+  "source_play_git": "f7942905079b759f128ada2dae6dfb457820e144",
+  "source_witness_git": "f0767a697361ca77875d36b150a85520e4550120",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "rapier_dll_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "gpu_capture_disposition": "Deferred: existing owner WaveFlow DevRig foreground; headless native only.",
+  "comparison_camera": [
+    1010,
+    218,
+    620,
+    150
+  ],
+  "detail_camera": [
+    1020,
+    235,
+    210,
+    125
+  ],
+  "overview_camera": [
+    0,
+    0,
+    2048,
+    1024
+  ]
+}

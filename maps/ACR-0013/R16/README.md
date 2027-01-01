@@ -1,0 +1,7 @@
+# Hush Vault R16 - Flywheel Brake Gallery
+
+The ACR-0013 reference's suspended dampers and compound mechanical housings inspire two independent circular, recessed flywheel brake assemblies in previously empty upper service bays, immediately above the R15 transfer drums. One has six radial spokes, the other seven with a different angular phase; both feature a bronze rim, chamfered dark mounting recess, stationary brake jaws, visible axial hubs and structural feet. They are editable noncolliding rear scenery, not actual rotating or powered machinery.
+
+The recipe appends 2,836 vertically coalesced Scripted rectangles, solely into formerly empty Scripted cells and outside all occupied Play cells. Native readback confirms exactly 23,740 new material-ID cells (11,344 west / 12,396 east) and zero changes to Background or Effects. The old R15 recipe's entire rectangle prefix stays exact. The full native 6,291,456 Play/finish bytes and other nonvisual fields stay byte-identical. Actual native Godot 4.7/Rapier 0.35.2 headless readback compares both complete worlds and canonical rectangles, then ordinary Workbench Save/reopen. No physics step, route, performance or live mechanism behavior claim.
+
+Reproduce via python make-r16.py ../R15. The ordinary Workbench setup ZIP is authored from the successful native save. R15's compressed Play bytes are retained exactly. All source and scope receipts are included. The native Vulkan capture remains pending to respect the owner's DevRig foreground use; no fabricated image or graphical qualification claim.
