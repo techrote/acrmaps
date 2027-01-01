@@ -1,0 +1,65 @@
+[
+  {
+    "id": "matched-01-brush",
+    "theme": "hanging maintenance roots with forked tendrils and tapered tips",
+    "system": "CyberSand reusable brush mask, 32x32 inclusive integer coordinates 0..31. Return exactly one closed JSON array of 8-18 purposeful flat operations, no Markdown. Valid op rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":4,\"y1\":4,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":2,\"material\":7}. Allowed IDs 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 29 Rust. All shapes within x,y 2..29; outside is transparent; no supporting wall or labels. Layer broad shape then irregular detail.",
+    "prompt": "Create hanging maintenance roots with forked tendrils and tapered tips. Focus on a reusable, intentional silhouette; use finite varied shapes and leave negative space.",
+    "cap": 670,
+    "seed": 1729,
+    "type": "brush"
+  },
+  {
+    "id": "matched-02-brush",
+    "theme": "shelf moss with asymmetric low ridges and sparse hollows",
+    "system": "CyberSand reusable brush mask, 32x32 inclusive integer coordinates 0..31. Return exactly one closed JSON array of 8-18 purposeful flat operations, no Markdown. Valid op rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":4,\"y1\":4,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":2,\"material\":7}. Allowed IDs 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 29 Rust. All shapes within x,y 2..29; outside is transparent; no supporting wall or labels. Layer broad shape then irregular detail.",
+    "prompt": "Create shelf moss with asymmetric low ridges and sparse hollows. Focus on a reusable, intentional silhouette; use finite varied shapes and leave negative space.",
+    "cap": 670,
+    "seed": 1830,
+    "type": "brush"
+  },
+  {
+    "id": "matched-03-brush",
+    "theme": "crevice fern fronds with converging root base",
+    "system": "CyberSand reusable brush mask, 32x32 inclusive integer coordinates 0..31. Return exactly one closed JSON array of 8-18 purposeful flat operations, no Markdown. Valid op rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":4,\"y1\":4,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":2,\"material\":7}. Allowed IDs 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 29 Rust. All shapes within x,y 2..29; outside is transparent; no supporting wall or labels. Layer broad shape then irregular detail.",
+    "prompt": "Create crevice fern fronds with converging root base. Focus on a reusable, intentional silhouette; use finite varied shapes and leave negative space.",
+    "cap": 670,
+    "seed": 1931,
+    "type": "brush"
+  },
+  {
+    "id": "style-002-scene",
+    "type": "scene",
+    "theme": "compact coolant circulation pump housing with paired horizontal pipe ends and visible gauge",
+    "system": "CyberSand 64x64 side-elevation game canvas, integer coordinates 0..63 inclusive. Return one closed JSON array only (max 24 flat ops). Only rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":8,\"y1\":5,\"material\":28} and disc {\"op\":\"disc\",\"x\":12,\"y\":12,\"radius\":2,\"material\":28}. Palette 0 erase,13 Stone,27 Coal,28 Metal,29 Rust,35 Glass,58 Reinforced Concrete,66 Steel Grating,70 Ceramic. No people, labels, perspective or unsupported ops. Create a readable dense playable structure with clear horizontal walkway y48..55 open across all x, and a continuous floor at y56..57. Keep all equipment above walkway; broad shapes then details.",
+    "prompt": "Create compact coolant circulation pump housing with paired horizontal pipe ends and visible gauge. Distinct structure and believable gameplay passage, no text. Keep walkway and continuous floor exactly as requested.",
+    "cap": 1000,
+    "seed": 1830
+  },
+  {
+    "id": "style-010-brush",
+    "type": "brush",
+    "theme": "overgrown low horizontal conduit braid",
+    "system": "CyberSand reusable brush mask, 32x32 inclusive integer coordinates 0..31. Return exactly one closed JSON array of 8-18 purposeful flat operations, no Markdown. Valid op rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":4,\"y1\":4,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":2,\"material\":7}. Allowed IDs 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 29 Rust. All shapes within x,y 2..29; outside is transparent; no supporting wall or labels. Layer broad shape then irregular detail.",
+    "prompt": "Create overgrown low horizontal conduit braid. Focus on a reusable, intentional silhouette; use finite varied shapes and leave negative space.",
+    "cap": 670,
+    "seed": 2638
+  },
+  {
+    "id": "style-012-scene",
+    "type": "scene",
+    "theme": "greenhouse root irrigation chamber with glass viewports and rusted frame",
+    "system": "CyberSand 64x64 side-elevation game canvas, integer coordinates 0..63 inclusive. Return one closed JSON array only (max 24 flat ops). Only rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":8,\"y1\":5,\"material\":28} and disc {\"op\":\"disc\",\"x\":12,\"y\":12,\"radius\":2,\"material\":28}. Palette 0 erase,13 Stone,27 Coal,28 Metal,29 Rust,35 Glass,58 Reinforced Concrete,66 Steel Grating,70 Ceramic. No people, labels, perspective or unsupported ops. Create a readable dense playable structure with clear horizontal walkway y48..55 open across all x, and a continuous floor at y56..57. Keep all equipment above walkway; broad shapes then details.",
+    "prompt": "Create greenhouse root irrigation chamber with glass viewports and rusted frame. Distinct structure and believable gameplay passage, no text. Keep walkway and continuous floor exactly as requested.",
+    "cap": 1000,
+    "seed": 2840
+  },
+  {
+    "id": "style-016-brush",
+    "type": "brush",
+    "theme": "eroded stone lip with irregular pits and a tapered seam",
+    "system": "CyberSand reusable brush mask, 32x32 inclusive integer coordinates 0..31. Return exactly one closed JSON array of 8-18 purposeful flat operations, no Markdown. Valid op rectangle {\"op\":\"rectangle\",\"x0\":2,\"y0\":2,\"x1\":4,\"y1\":4,\"material\":13} or disc {\"op\":\"disc\",\"x\":16,\"y\":16,\"radius\":2,\"material\":7}. Allowed IDs 0 erase, 7 Wood, 13 Stone, 14 Dust, 27 Coal, 29 Rust. All shapes within x,y 2..29; outside is transparent; no supporting wall or labels. Layer broad shape then irregular detail.",
+    "prompt": "Create eroded stone lip with irregular pits and a tapered seam. Focus on a reusable, intentional silhouette; use finite varied shapes and leave negative space.",
+    "cap": 670,
+    "seed": 3244
+  }
+]
