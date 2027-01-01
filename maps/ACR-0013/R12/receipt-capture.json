@@ -1,0 +1,124 @@
+{
+  "native_headless_pass": true,
+  "native_vulkan_pass": true,
+  "native_layer_receipts_identical": true,
+  "full_native_play_reopen_equal": true,
+  "ordinary_save_sha256": "38d9d7cc57ae2a85e10e6d166b8cab07127c6e3b7cfcd9b1f411fd152574c46f",
+  "headless_vulkan_save_identical": true,
+  "native_bytes": 6291456,
+  "source_plane_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "changed_play_cells": 0,
+  "layer_receipts": {
+    "background": {
+      "actual_native_material_id_changes": 0,
+      "by_hatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "parent_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "reopen_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15"
+    },
+    "effects": {
+      "actual_native_material_id_changes": 126,
+      "by_hatch": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "candidate_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "parent_sha256": "935fc8efb94f23db7da66a030e7baf1c7eb1562414c7efae8cfecbf0f9697349",
+      "reopen_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b"
+    },
+    "scripted": {
+      "actual_native_material_id_changes": 21526,
+      "by_hatch": [
+        2474,
+        2340,
+        3952,
+        3483,
+        2460,
+        3577,
+        3240
+      ],
+      "candidate_sha256": "c3339aae584969dcef73274aec24b31833eab7b1c8bb814951b4e2b99f900733",
+      "parent_sha256": "ae7fe3bd7c7040371e6322f7fb15c9bda3809be0e963f8948c91e1fae21583b0",
+      "reopen_sha256": "c3339aae584969dcef73274aec24b31833eab7b1c8bb814951b4e2b99f900733"
+    }
+  },
+  "source_json_git": "ed32a5e93346444e528755f961044db9e95445df",
+  "source_play_git": "f7942905079b759f128ada2dae6dfb457820e144",
+  "source_witness_git": "4d2a40216b92aac52bddda642ed0040be8ae8635",
+  "native_dll_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "rapier_dll_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "reference_image_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720",
+  "runtime": "Godot 4.7 stable / Rapier2D 0.35.2 / Vulkan 1.4.351 Forward+",
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "gpu_lease_start_utc": "2027-01-01T07:43:01.9906148Z",
+  "gpu_lease_end_utc": "2027-01-01T07:43:27.9258734Z",
+  "comparison_camera": [
+    200,
+    35,
+    600,
+    150
+  ],
+  "mid_detail_camera": [
+    640,
+    360,
+    190,
+    300
+  ],
+  "overview_camera": [
+    0,
+    0,
+    2048,
+    1024
+  ],
+  "images": [
+    {
+      "name": "overview-vulkan.png",
+      "dimensions": [
+        1272,
+        636
+      ],
+      "sha256": "77b589cd3082e9e710fdebd5a92626483b30f90206e65649be0b597ced39c844",
+      "size": 1134303
+    },
+    {
+      "name": "parent-detail-vulkan.png",
+      "dimensions": [
+        1400,
+        350
+      ],
+      "sha256": "4454322295dc822a59d9a635128e1201e5664b815465698001992283ff4ddf10",
+      "size": 179328
+    },
+    {
+      "name": "detail-vulkan.png",
+      "dimensions": [
+        1400,
+        350
+      ],
+      "sha256": "da95b2021fa3552967c6429ae98464fe582ac5bf51c4140c1a1608a7dc0cb07b",
+      "size": 182029
+    },
+    {
+      "name": "mid-detail-vulkan.png",
+      "dimensions": [
+        403,
+        636
+      ],
+      "sha256": "294b4b336566a681be57cfc8eaaf5e8730d825cf2adec3163dafcef7c94caa80",
+      "size": 98761
+    }
+  ]
+}

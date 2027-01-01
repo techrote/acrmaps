@@ -1,0 +1,61 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "all_rear_native_materials_reopen_equal": true,
+  "candidate_play_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "full_play_reopen_equal": true,
+  "layer_receipts": {
+    "background": {
+      "actual_native_material_id_changes": 0,
+      "by_hatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "parent_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15",
+      "reopen_sha256": "8f7c34a153733cf8d78ca162da8495d25e4a3b1bdead31ea1985eae6f4934d15"
+    },
+    "effects": {
+      "actual_native_material_id_changes": 126,
+      "by_hatch": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "candidate_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b",
+      "parent_sha256": "935fc8efb94f23db7da66a030e7baf1c7eb1562414c7efae8cfecbf0f9697349",
+      "reopen_sha256": "28e6f52701c9a22dbc5eb0f7337393284ebf5af36f291ecaa2189446400e3b0b"
+    },
+    "scripted": {
+      "actual_native_material_id_changes": 21526,
+      "by_hatch": [
+        2474,
+        2340,
+        3952,
+        3483,
+        2460,
+        3577,
+        3240
+      ],
+      "candidate_sha256": "c3339aae584969dcef73274aec24b31833eab7b1c8bb814951b4e2b99f900733",
+      "parent_sha256": "ae7fe3bd7c7040371e6322f7fb15c9bda3809be0e963f8948c91e1fae21583b0",
+      "reopen_sha256": "c3339aae584969dcef73274aec24b31833eab7b1c8bb814951b4e2b99f900733"
+    }
+  },
+  "method": "forward_plus",
+  "native_bytes": 6291456,
+  "no_physics_step": true,
+  "parent_play_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "passed": true,
+  "renderer": "Windows",
+  "reopen_sha256": "16b1c0c3f8d70a0b0a2a7262a2396845793ee0e5c37b0dcf9709dded079396d6",
+  "seven_native_play_apertures_preserved": true
+}

@@ -784,6 +784,62 @@
         {
           "path": "maps/ACR-0013/R11/received-vulkan.png",
           "label": "R11 opened chamber vs sealed twin at tick 96"
+        },
+        {
+          "path": "maps/ACR-0013/R12/README.md",
+          "label": "R12 faceted portal design and limits"
+        },
+        {
+          "path": "maps/ACR-0013/R12/make-r12.py",
+          "label": "R12 exact-parent decorative authoring generator"
+        },
+        {
+          "path": "maps/ACR-0013/R12/witness-r12.gd",
+          "label": "R12 native layer and Play identity witness"
+        },
+        {
+          "path": "maps/ACR-0013/R12/sheet-hush-vault-r12.json",
+          "label": "R12 native layered recipe"
+        },
+        {
+          "path": "maps/ACR-0013/R12/sheet-hush-vault-r12.play",
+          "label": "R12 untouched exact Play plane"
+        },
+        {
+          "path": "maps/ACR-0013/R12/setup-HushVault-v12.zip",
+          "label": "R12 ordinary Workbench setup"
+        },
+        {
+          "path": "maps/ACR-0013/R12/receipt-static.json",
+          "label": "R12 source scope and identity"
+        },
+        {
+          "path": "maps/ACR-0013/R12/receipt-headless-r12.json",
+          "label": "R12 headless native scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R12/receipt-vulkan-r12.json",
+          "label": "R12 Vulkan native scope and reopen"
+        },
+        {
+          "path": "maps/ACR-0013/R12/receipt-capture.json",
+          "label": "R12 native capture provenance"
+        },
+        {
+          "path": "maps/ACR-0013/R12/overview-vulkan.png",
+          "label": "R12 native overview"
+        },
+        {
+          "path": "maps/ACR-0013/R12/parent-detail-vulkan.png",
+          "label": "R11 prior portal view at same camera"
+        },
+        {
+          "path": "maps/ACR-0013/R12/detail-vulkan.png",
+          "label": "R12 faceted portal comparison"
+        },
+        {
+          "path": "maps/ACR-0013/R12/mid-detail-vulkan.png",
+          "label": "R12 two improved middle deck portals"
         }
       ]
     },
