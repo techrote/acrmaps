@@ -3454,6 +3454,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0041 Glassbark Reach - Frosted Canopy.png",
       "work": []
+    },
+    {
+      "id": "ACR-0042",
+      "title": "The Cinnabar Fen · Spiralreed Wilds",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-01",
+      "tags": [
+        "spiralling reeds",
+        "copper red",
+        "root networks",
+        "charcoal outcrops",
+        "still freshwater",
+        "celadon mist"
+      ],
+      "description": "Dense alien wetland with enormous twisting copper-red reed trunks, curling blades, golden seed fronds, mossy fractured outcrops and a continuous submerged root network. Diffuse celadon backlighting and wet reflections. Original natural side-on composition, no people, manufactured platforms or structures.",
+      "stage": "reference",
+      "image": "art/ACR-0042.png",
+      "thumbnail": "thumbs/ACR-0042.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3784823,
+      "sha256": "88da3830709124dde27e6c00e6ba4a62d62ba221b42f6df76894e2e467be74c9",
+      "prompt": "prompts/ACR-0042.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0042-The-Cinnabar-Fen.png",
+      "work": []
     }
   ]
 };
