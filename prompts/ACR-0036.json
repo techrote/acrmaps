@@ -2,9 +2,11 @@
   "id": "ACR-0036",
   "title": "The Sable Orchard · Lanternless Seedfall",
   "prompt": "Create one original full-map environmental concept painting, maximum native resolution, landscape 2:1 (1774x887 or highest available native). Title only for internal metadata: The Sable Orchard · Lanternless Seedfall. A truly side-on orthographic elevation/cutaway-like view of an alien forest on a single coherent broad canvas—not a perspective landscape, no horizon vanishing point, no isometric. A dense enormous grove of charcoal and deep mulberry living trunks, organically braided roots, hanging elongated translucent jade and ivory seedpods growing naturally from asymmetric high branches, dusty-looking soft airborne pale pollen motes (not material on the ground), layered distant silhouettes of enormous fern fronds, folded leaves and living bark; a sloped forest floor of black basalt, damp moss and organic litter, dense varied close foliage and natural negative-space pockets. Directional shafts of subdued warm amber late light from upper right illuminate waxy leaf surfaces and thin veins; deep blue-black shadows with soft pink-violet distant foliage; selective specular highlights and dark magical atmospheric depth. Intricate tactile organic detail at implied small human scale, framed from far enough away that multiple layers of natural forest and canopy are visible across the full width, no overt path grid or repeated scene. No people, creatures, faces, humanoids, characters, text, symbols, buildings, railings, bridges, ladders, steps, modular decks, manufactured surfaces or identifiable platforms. No literal sand, beach, dunes, granular ochre ground or sand simulation. No visible straight ledges arranged like game platforms. Nothing recedes in perspective; everything composed as a side-elevation with subtle tonal layers. Single complete organic environment, sophisticated detailed game concept painting, no collage, no border. Natural growth only; do not repeat glowing lantern fungi, crystal river, rainy crownleaf chasms or gilled membrane cave from earlier images.",
-  "native_width": 1774,
-  "native_height": 887,
-  "source_sha256": "db56ae89280307de98d4b3353c6201ce92437efba020c5aadcf6901d35e972b1",
-  "generated_on": "2027-01-01",
-  "reference_ids": []
+  "sha256": "db56ae89280307de98d4b3353c6201ce92437efba020c5aadcf6901d35e972b1",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "reference_ids": [],
+  "generated_on": "2027-01-01"
 }
