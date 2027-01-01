@@ -577,6 +577,58 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0013/R07/setup-HushVault_R07.zip",
           "label": "R07 - setup-HushVault_R07.zip"
+        },
+        {
+          "path": "maps/ACR-0013/R08/make-r08.py",
+          "label": "R08 - make-r08.py"
+        },
+        {
+          "path": "maps/ACR-0013/R08/witness-r08.gd",
+          "label": "R08 - witness-r08.gd"
+        },
+        {
+          "path": "maps/ACR-0013/R08/sheet-hush-vault-r08.json",
+          "label": "R08 - sheet-hush-vault-r08.json"
+        },
+        {
+          "path": "maps/ACR-0013/R08/sheet-hush-vault-r08.play",
+          "label": "R08 - sheet-hush-vault-r08.play"
+        },
+        {
+          "path": "maps/ACR-0013/R08/receipt-static.json",
+          "label": "R08 - receipt-static.json"
+        },
+        {
+          "path": "maps/ACR-0013/R08/README.md",
+          "label": "R08 - README.md"
+        },
+        {
+          "path": "maps/ACR-0013/R08/receipt-headless-r08.json",
+          "label": "R08 - receipt-headless-r08.json"
+        },
+        {
+          "path": "maps/ACR-0013/R08/receipt-vulkan-r08.json",
+          "label": "R08 - receipt-vulkan-r08.json"
+        },
+        {
+          "path": "maps/ACR-0013/R08/receipt-render-hashes.json",
+          "label": "R08 - receipt-render-hashes.json"
+        },
+        {
+          "path": "maps/ACR-0013/R08/setup-HushVault-v08.zip",
+          "label": "R08 - setup-HushVault-v08.zip"
+        },
+        {
+          "path": "maps/ACR-0013/R08/native-overview-r08.jpg",
+          "label": "R08 - native-overview-r08.jpg"
+        },
+        {
+          "path": "maps/ACR-0013/R08/matched-lower-r07.png",
+          "label": "R08 - matched-lower-r07.png"
+        },
+        {
+          "path": "maps/ACR-0013/R08/matched-lower-r08.png",
+          "label": "R08 - matched-lower-r08.png"
         }
       ]
     },

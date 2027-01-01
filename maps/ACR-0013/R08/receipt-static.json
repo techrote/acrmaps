@@ -1,0 +1,44 @@
+{
+  "format": "source-static-only",
+  "parent_json_git": "e50ccd83a4e353d65f2aa8875393491772f7783a",
+  "parent_play_git": "afbd662cbfe7831b82df52b59afd5551f62330f7",
+  "play_sha256": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+  "zero_play_changes": true,
+  "existing_rear_prefix_preserved": true,
+  "physical_arrays_exact": true,
+  "stats": {
+    "background": {
+      "added_rectangles": 2282,
+      "added_cells": 28016
+    },
+    "scripted": {
+      "added_rectangles": 519,
+      "added_cells": 3583
+    }
+  },
+  "old_lighting": {
+    "relief": 0.93,
+    "light": 1.0,
+    "shadow": 0.78,
+    "ambient": 0.54,
+    "mirror": 0.8,
+    "foliage": 0.5,
+    "surface": 1.0,
+    "bloom": 0.28,
+    "haze": 0.2,
+    "shafts": 0.8
+  },
+  "new_lighting": {
+    "relief": 0.93,
+    "light": 1.0,
+    "shadow": 0.82,
+    "ambient": 0.5,
+    "mirror": 0.8,
+    "foliage": 0.5,
+    "surface": 1.0,
+    "bloom": 0.28,
+    "haze": 0.16,
+    "shafts": 0.83
+  },
+  "reference_sha256": "3a241bcd89a22b2b21043be3c2143dedd133c6172013290cd199b9e2bdff9720"
+}

@@ -1,0 +1,60 @@
+{
+  "native_named_setup": "setup-HushVault-v08.json",
+  "native_named_setup_sha256": "6f0f019710bce14556fb72395e9649ef978d9f436cfddf26f862fd9b31c5ccd0",
+  "headless_render_setup_byte_equal": true,
+  "capture_originals": [
+    {
+      "name": "R07-centre.png",
+      "bytes": 505181,
+      "sha256": "48236ba85ef4e3509f0ad1cff4507df41c012a5596be40db8a3e076c1cdca4c6"
+    },
+    {
+      "name": "R07-lower.png",
+      "bytes": 190809,
+      "sha256": "5bfbbb0bcd5d45f110e999910a1eec12ff11e126bee2a5fc580805f7f5ee072f"
+    },
+    {
+      "name": "R07-overview.png",
+      "bytes": 1106888,
+      "sha256": "00776288ce11c25942baf4ca5783d3ba7a34e98fa0bf393365334b0af9780f89"
+    },
+    {
+      "name": "R08-centre.png",
+      "bytes": 518286,
+      "sha256": "1f1a050a0ee79abf594601616fc647020a7763783b441e16a22f75640c21777b"
+    },
+    {
+      "name": "R08-lower.png",
+      "bytes": 204440,
+      "sha256": "99a39f10dc41079fd695a23e6cf39df7456580aa5de7f87c6fa4c75849a54358"
+    },
+    {
+      "name": "R08-overview.png",
+      "bytes": 1104970,
+      "sha256": "db11c37ff4781f5d6fbe32739086cc9f3194642b3f7e575ad89a4ae5f3f9029c"
+    }
+  ],
+  "gpu": "NVIDIA GeForce GTX 1650 SUPER",
+  "rendering": "Vulkan 1.4.351 Forward+",
+  "matching_camera_windows": [
+    [
+      0,
+      0,
+      2048,
+      1024
+    ],
+    [
+      230,
+      142,
+      680,
+      480
+    ],
+    [
+      236,
+      464,
+      424,
+      168
+    ]
+  ],
+  "limits": "Only v07/v08 original untriggered starts and 32 native steps; no new actor, human traversal, release/load test or full sorption replay."
+}

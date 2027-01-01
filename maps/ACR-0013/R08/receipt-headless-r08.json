@@ -1,0 +1,28 @@
+{
+  "adapter": "",
+  "method": "forward_plus",
+  "passed": true,
+  "renderer": "headless",
+  "rows": [
+    {
+      "full_play_matches": true,
+      "native_bytes": 6291456,
+      "play0": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+      "play32": "5476e0ac95ff891c5c19c136e16983ccfd0fdc7f0a6ce6c606034499b79c569b",
+      "rear_sample_cells": 4096,
+      "reopen": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+      "revision": "07",
+      "tick_delta": 32
+    },
+    {
+      "full_play_matches": true,
+      "native_bytes": 6291456,
+      "play0": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+      "play32": "5476e0ac95ff891c5c19c136e16983ccfd0fdc7f0a6ce6c606034499b79c569b",
+      "rear_sample_cells": 4096,
+      "reopen": "07b0c44d5e6c55ec331eb4f7240d6a1a2cfb528b8dc5c8e8eb0c5e5e81b9146f",
+      "revision": "08",
+      "tick_delta": 32
+    }
+  ]
+}
