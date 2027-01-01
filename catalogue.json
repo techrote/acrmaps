@@ -2538,6 +2538,33 @@
       ],
       "source_filename": "ACR-0031 Capillary Foundry - Wick Towers.png",
       "work": []
+    },
+    {
+      "id": "ACR-0032",
+      "title": "Gloamroot · The Lantern Canopy",
+      "category": "Alien biome",
+      "batch": "Hourly concepts",
+      "date": "2027-01-01",
+      "tags": [
+        "alien jungle",
+        "bioluminescence",
+        "rainforest",
+        "roots",
+        "nocturnal forest",
+        "organic layered depth"
+      ],
+      "description": "Dense natural nocturnal alien forest of immense interwoven roots, luminous flowers and fungi, and deep misty shadows reflected in a narrow freshwater stream. No identifiable built platforms.",
+      "stage": "concept",
+      "image": "art/ACR-0032.png",
+      "thumbnail": "thumbs/ACR-0032.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3536516,
+      "sha256": "d2ffda6c747ba3a1be5663b35409fe650134a5964cea4424056bff32f9cbc22d",
+      "prompt": "prompts/ACR-0032.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0032 Gloamroot - The Lantern Canopy.png",
+      "work": []
     }
   ]
 }
