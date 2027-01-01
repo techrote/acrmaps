@@ -1,0 +1,260 @@
+{
+  "adapter": "NVIDIA GeForce GTX 1650 SUPER",
+  "control_unchanged": true,
+  "full_reset_exact": true,
+  "initial": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 918,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 918,
+      "water_sump": 0
+    }
+  },
+  "max_oil_catch": 174,
+  "max_resin_and_cured": 266,
+  "max_water_sump": 926,
+  "method": "forward_plus",
+  "observations": [
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 937,
+        "water_sump": 0
+      },
+      "tick": 70,
+      "working": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 136,
+        "water_sump": 640
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 939,
+        "water_sump": 0
+      },
+      "tick": 100,
+      "working": {
+        "cured": 0,
+        "oil_catch": 31,
+        "oil_sump": 381,
+        "pad": 266,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 6,
+        "water_header": 0,
+        "water_sump": 926
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 942,
+        "water_sump": 0
+      },
+      "tick": 150,
+      "working": {
+        "cured": 0,
+        "oil_catch": 174,
+        "oil_sump": 79,
+        "pad": 266,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 12,
+        "water_header": 0,
+        "water_sump": 923
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 939,
+        "water_sump": 0
+      },
+      "tick": 250,
+      "working": {
+        "cured": 0,
+        "oil_catch": 98,
+        "oil_sump": 77,
+        "pad": 60,
+        "plate": 0,
+        "resin": 206,
+        "water_catch": 9,
+        "water_header": 0,
+        "water_sump": 923
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 935,
+        "water_sump": 0
+      },
+      "tick": 400,
+      "working": {
+        "cured": 266,
+        "oil_catch": 96,
+        "oil_sump": 77,
+        "pad": 0,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 9,
+        "water_header": 0,
+        "water_sump": 923
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 926,
+        "water_sump": 0
+      },
+      "tick": 550,
+      "working": {
+        "cured": 266,
+        "oil_catch": 96,
+        "oil_sump": 77,
+        "pad": 0,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 9,
+        "water_header": 0,
+        "water_sump": 923
+      }
+    }
+  ],
+  "passed": true,
+  "released": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 936,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 0,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 936,
+      "water_sump": 0
+    }
+  },
+  "renderer": "Windows",
+  "reset": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 918,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 918,
+      "water_sump": 0
+    }
+  },
+  "sealed": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 936,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 936,
+      "water_sump": 0
+    }
+  },
+  "source_sha256": "2ad92dc2572171063df9ca5ac5f9c7ee615a9deaf89cad969a7e4aafdd06ec4c"
+}

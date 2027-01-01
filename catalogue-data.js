@@ -1022,6 +1022,62 @@ window.ACR_CATALOGUE = {
         {
           "path": "maps/ACR-0016/R09/R09-lower-vulkan.png",
           "label": "R09 - Native lower stock gallery"
+        },
+        {
+          "path": "maps/ACR-0016/R10/README.md",
+          "label": "R10 — Displacement Skim Gallery"
+        },
+        {
+          "path": "maps/ACR-0016/R10/setup-Silt-Crown-v10.zip",
+          "label": "R10 — Editable native Workbench save"
+        },
+        {
+          "path": "maps/ACR-0016/R10/sheet-siltcrown-r10.json",
+          "label": "R10 — Editable exemplar manifest"
+        },
+        {
+          "path": "maps/ACR-0016/R10/sheet-siltcrown-r10.play",
+          "label": "R10 — Authoritative Play plane"
+        },
+        {
+          "path": "maps/ACR-0016/R10/make-r10.py",
+          "label": "R10 — Displacement bay recipe"
+        },
+        {
+          "path": "maps/ACR-0016/R10/receipt-static.json",
+          "label": "R10 — Authorship provenance"
+        },
+        {
+          "path": "maps/ACR-0016/R10/receipt-native-r10.json",
+          "label": "R10 — Native displacement/sorbent proof"
+        },
+        {
+          "path": "maps/ACR-0016/R10/receipt-vulkan-r10.json",
+          "label": "R10 — Matched Vulkan proof"
+        },
+        {
+          "path": "maps/ACR-0016/R10/receipt-visual.json",
+          "label": "R10 — Native camera and GPU lease receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R10/witness-r10.gd",
+          "label": "R10 — Native witness"
+        },
+        {
+          "path": "maps/ACR-0016/R10/receipt-first-low-delivery.json",
+          "label": "R10 — Earlier weak-displacement geometry receipt"
+        },
+        {
+          "path": "maps/ACR-0016/R10/overview-vulkan.png",
+          "label": "R10 — Native actual overview"
+        },
+        {
+          "path": "maps/ACR-0016/R10/skim-ready-vulkan.png",
+          "label": "R10 — Twin galleries ready"
+        },
+        {
+          "path": "maps/ACR-0016/R10/skim-received-vulkan.png",
+          "label": "R10 — Sorbent transformed"
         }
       ]
     },

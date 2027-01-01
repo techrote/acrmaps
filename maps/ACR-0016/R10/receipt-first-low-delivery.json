@@ -1,0 +1,260 @@
+{
+  "adapter": "",
+  "control_unchanged": true,
+  "full_reset_exact": true,
+  "initial": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 578,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 578,
+      "water_sump": 0
+    }
+  },
+  "max_oil_catch": 8,
+  "max_resin_and_cured": 25,
+  "max_water_sump": 602,
+  "method": "forward_plus",
+  "observations": [
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 591,
+        "water_sump": 0
+      },
+      "tick": 70,
+      "working": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 0,
+        "water_sump": 602
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 592,
+        "water_sump": 0
+      },
+      "tick": 100,
+      "working": {
+        "cured": 0,
+        "oil_catch": 1,
+        "oil_sump": 437,
+        "pad": 266,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 0,
+        "water_sump": 589
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 598,
+        "water_sump": 0
+      },
+      "tick": 150,
+      "working": {
+        "cured": 0,
+        "oil_catch": 8,
+        "oil_sump": 424,
+        "pad": 266,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 1,
+        "water_header": 0,
+        "water_sump": 587
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 600,
+        "water_sump": 0
+      },
+      "tick": 250,
+      "working": {
+        "cured": 0,
+        "oil_catch": 4,
+        "oil_sump": 415,
+        "pad": 256,
+        "plate": 0,
+        "resin": 10,
+        "water_catch": 1,
+        "water_header": 0,
+        "water_sump": 587
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 600,
+        "water_sump": 0
+      },
+      "tick": 400,
+      "working": {
+        "cured": 23,
+        "oil_catch": 1,
+        "oil_sump": 413,
+        "pad": 242,
+        "plate": 0,
+        "resin": 1,
+        "water_catch": 1,
+        "water_header": 0,
+        "water_sump": 587
+      }
+    },
+    {
+      "sealed": {
+        "cured": 0,
+        "oil_catch": 0,
+        "oil_sump": 440,
+        "pad": 266,
+        "plate": 160,
+        "resin": 0,
+        "water_catch": 0,
+        "water_header": 600,
+        "water_sump": 0
+      },
+      "tick": 550,
+      "working": {
+        "cured": 25,
+        "oil_catch": 1,
+        "oil_sump": 413,
+        "pad": 241,
+        "plate": 0,
+        "resin": 0,
+        "water_catch": 1,
+        "water_header": 0,
+        "water_sump": 587
+      }
+    }
+  ],
+  "passed": true,
+  "released": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 601,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 0,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 602,
+      "water_sump": 0
+    }
+  },
+  "renderer": "headless",
+  "reset": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 578,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 578,
+      "water_sump": 0
+    }
+  },
+  "sealed": {
+    "sealed": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 601,
+      "water_sump": 0
+    },
+    "working": {
+      "cured": 0,
+      "oil_catch": 0,
+      "oil_sump": 440,
+      "pad": 266,
+      "plate": 160,
+      "resin": 0,
+      "water_catch": 0,
+      "water_header": 602,
+      "water_sump": 0
+    }
+  },
+  "source_sha256": "5048b06266e6e84c1101c4c0b5b138159f5dcb85ae43f09c70b5e7fde94acfe1"
+}
