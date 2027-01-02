@@ -3534,6 +3534,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0044 The Mycelial Escarpment - Petrified Tidelands.png",
       "work": []
+    },
+    {
+      "id": "ACR-0045",
+      "title": "The Carmine Fold · Windcarved Groves",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "folded slate",
+        "windcarved groves",
+        "alpine alien forest",
+        "carmine rocks",
+        "natural ravine",
+        "map-scale topography"
+      ],
+      "description": "Sweeping folded carmine and violet slate slopes descend into a broad freshwater hollow, rising to pale mineral tors on the right. Hundreds of wind-shaped blue-green crowns, rust-red fern beds, moss and fine cascades suggest an immense continuous landscape. Layered cloud-covered highland forest background and natural cavities; no manufactured platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0045.png",
+      "thumbnail": "thumbs/ACR-0045.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3329802,
+      "sha256": "4ed792bd624a237e5b72930d97112c0297741842f75aae229ff7c3eb0b220e48",
+      "prompt": "prompts/ACR-0045.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0045 The Carmine Fold - Windcarved Groves.png",
+      "work": []
     }
   ]
 }
