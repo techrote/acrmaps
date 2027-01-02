@@ -3481,6 +3481,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0042-The-Cinnabar-Fen.png",
       "work": []
+    },
+    {
+      "id": "ACR-0043",
+      "title": "The Inkspine Thicket · Velvet Quills",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "charcoal succulent trunks",
+        "burgundy quills",
+        "copper ferns",
+        "velvet undergrowth",
+        "volcanic moss",
+        "lime growth nodes"
+      ],
+      "description": "Dense alien thicket of ribbed black-violet succulent trunks, sweeping burgundy quills, delicate copper fern offshoots and deep jade velvet undergrowth on wet volcanic rock. Warm copper shafts against blue-indigo layered vegetation and tiny lime luminescent nodes. Original natural side-on composition, no manufactured platforms, people or lettering.",
+      "stage": "reference",
+      "image": "art/ACR-0043.png",
+      "thumbnail": "thumbs/ACR-0043.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3460697,
+      "sha256": "c94c45af98d978bcdb38d017528ab1993f2baf5931eaf249be752b833c394560",
+      "prompt": "prompts/ACR-0043.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0043 The Inkspine Thicket - Velvet Quills.png",
+      "work": []
     }
   ]
 };
