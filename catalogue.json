@@ -3777,6 +3777,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0053 The Oblique Barrens - Saffron Bladeleaf Forest.png",
       "work": []
+    },
+    {
+      "id": "ACR-0054",
+      "title": "The Latticed Estuary · Glassroot Mangrove",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "mangrove roots",
+        "braided freshwater",
+        "emerald canopy",
+        "wetland",
+        "layered forest",
+        "filtered light"
+      ],
+      "description": "Intertwined exposed root banks divide jade-green water beneath a delicate copper-barked woodland. Filtered daylight and multiple misty forest layers contrast with dark substrate and small mint-green foliage; foreground has natural water channels and tangled root silhouettes, with landscape depth rather than a strict flat cutaway.",
+      "stage": "reference",
+      "image": "art/ACR-0054.png",
+      "thumbnail": "thumbs/ACR-0054.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3669173,
+      "sha256": "de31f305207da3a1bdd2bbe5cac89db5cb19c8300a0f6420588ba227d159396c",
+      "prompt": "prompts/ACR-0054.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0054 The Latticed Estuary - Glassroot Mangrove.png",
+      "work": []
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "id": "ACR-0054",
+  "title": "The Latticed Estuary · Glassroot Mangrove",
+  "prompt": "Create an original high-detail, wide 2:1 landscape concept illustration for a side-on exploration game environment, entitled internally 'The Latticed Estuary · Glassroot Mangrove' (do NOT print the title). Maximum native landscape resolution. Strict orthographic SIDE ELEVATION like a very very wide map-scale section, camera zoomed out about 8x from close concept art; show the entire natural estuary from bank to bank and hundreds of meters of complex terrain. No isometric, no tilted camera, no perspective distortion of the foreground. Natural organic topography unlike rolling hills, caves or slanted rock fins: a wide gently irregular tidal woodland divided by intersecting channels of dark jade freshwater, with tall slender clustered glass-green mangrove roots that rise from the dark bed and intertwine beneath a high translucent emerald canopy; bioluminescent pale cyan flat leaves and faint copper bark, clusters of very tiny minute amphibious fern-like vegetation, subtle floating foliage, exposed tangled root cross sections above the visible black silt substrate. Make many narrow interconnected open spaces, graceful root arches, bracketing vegetation and continuous varied low and high ground, but no straight platform shapes or recognizable game geometry. No literal sand, beach, dunes, desert colors, manmade architecture, stairs, railings, catwalks, buildings, industrial objects, creatures, characters, humans, text, annotations, border or HUD. Visually dense but naturally coherent, sweeping interwoven silhouettes, believable dark wet roots and finely textured foliage, pale overcast sea-green daylight filtered in shafts through translucent upper canopy, misty blue-green distant forest layers and deep ink-blue shadow pockets. Distinct palette of bottle-green, aquamarine, indigo, copper bark and tiny pale mint accents. Show many tiny trees and plants rather than giant close foreground subjects, with broad mappable side-on extents and three distinct naturally connected channels. Painterly cinematic geological/botanical concept art with physically plausible natural illumination and rich layered depth; no collage, no pixel art, no diagram, no arrows, no labels.",
+  "sha256": "de31f305207da3a1bdd2bbe5cac89db5cb19c8300a0f6420588ba227d159396c",
+  "native_dimensions": [
+    1774,
+    887
+  ],
+  "reference_ids": [],
+  "generated_on": "2027-01-02"
+}
