@@ -3696,6 +3696,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0050 The Lapis Sinklands - Bellfruit Rainforest.png",
       "work": []
+    },
+    {
+      "id": "ACR-0051",
+      "title": "The Argent Mounds · Pearlspore Woodland",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "pearlspore woodland",
+        "undulating peat mounds",
+        "maroon featherleaf trees",
+        "pale fungus groves",
+        "porous substrata",
+        "broad organic slope"
+      ],
+      "description": "A sweeping broad organic hillside of maroon featherleaf groves, pearl-white fungi, violet humus, ochre root filaments and pale porous substrata. Apricot backlight separates layered distant woodland from the continuous irregular foreground. A distinct rolling terrain and material-strata reference; no built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0051.png",
+      "thumbnail": "thumbs/ACR-0051.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3244625,
+      "sha256": "d535ba304d81a219cf750de29d8a3a4c44f3fe0f5e01deb957ecb7323c1234e2",
+      "prompt": "prompts/ACR-0051.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0051 The Argent Mounds - Pearlspore Woodland.png",
+      "work": []
     }
   ]
 }
