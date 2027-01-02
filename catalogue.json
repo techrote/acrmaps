@@ -3561,6 +3561,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0045 The Carmine Fold - Windcarved Groves.png",
       "work": []
+    },
+    {
+      "id": "ACR-0046",
+      "title": "The Moonbrine Shelf · Indigo Halophyte Forest",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "indigo saltwood",
+        "moonlit wetlands",
+        "mineral crust",
+        "root cross-section",
+        "natural channels",
+        "map-scale topography"
+      ],
+      "description": "A broad moonlit indigo alien woodland spans eroded pale limestone shelves, dark raised peat hummocks and turquoise seep channels. The exposed root-rich lower cross-section reveals branching natural cavities, mineral strata and tiny blue fungi; distant clouded forest layers separate the natural foreground. No manufactured structures, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0046.png",
+      "thumbnail": "thumbs/ACR-0046.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3682640,
+      "sha256": "560d4836e803086fff23b903dfa2531fbd4588219eedcd183f0ecf4e2dc63278",
+      "prompt": "prompts/ACR-0046.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0046 The Moonbrine Shelf - Indigo Halophyte Forest.png",
+      "work": []
     }
   ]
 }
