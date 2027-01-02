@@ -3669,6 +3669,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0049 The Viridian Loom - Ribbonfern Wilds.png",
       "work": []
+    },
+    {
+      "id": "ACR-0050",
+      "title": "The Lapis Sinklands · Bellfruit Rainforest",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "bellfruit rainforest",
+        "root-arched sinklands",
+        "coral-pink woodland",
+        "lapis ravines",
+        "deep forest strata",
+        "map-scale topography"
+      ],
+      "description": "A broad side-on alien rainforest spans three organic sinkhole bowls and a root arch. Tiny pink bellfruit crowns and vine-fringed blue rock slopes create a vivid, naturally varied map-scale silhouette, layered against a teal distant canopy. No built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0050.png",
+      "thumbnail": "thumbs/ACR-0050.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3313794,
+      "sha256": "47b811ec19d5db0fd50fbb20b3d294bcf424281dd32416cba8782462c7ba64d2",
+      "prompt": "prompts/ACR-0050.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0050 The Lapis Sinklands - Bellfruit Rainforest.png",
+      "work": []
     }
   ]
 }
