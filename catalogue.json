@@ -3615,6 +3615,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0047 The Emberglass Divide - Highland Cinderleaf.png",
       "work": []
+    },
+    {
+      "id": "ACR-0048",
+      "title": "The Frostweave Expanse · Glacial Needlewood",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "glacial needlewood",
+        "amethyst frost foliage",
+        "frozen basin",
+        "root cross-section",
+        "violet dawn",
+        "map-scale topography"
+      ],
+      "description": "A cold alien woodland spreads across a broad frozen glacial basin, with amethyst frost-needle crowns, irregular ice plates, lavender dawn and a subtle mint aurora. The foreground reveals deep root webs and layered blue slate, while distant groves provide atmospheric scale. No built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0048.png",
+      "thumbnail": "thumbs/ACR-0048.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3357235,
+      "sha256": "07945bad24355b07f2ce93fe31909e3c81ba707748f3b00bf142e475cdbada59",
+      "prompt": "prompts/ACR-0048.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0048 The Frostweave Expanse - Glacial Needlewood.png",
+      "work": []
     }
   ]
 }
