@@ -1,0 +1,30 @@
+{
+  "actors": 0,
+  "actual_steps": 0,
+  "current_admitted_source": "1a0cf79f7e2fdfb38128436b532822f3336f4812",
+  "full_native_bytes": 6291456,
+  "full_play_reopen_exact": true,
+  "lights": 6,
+  "native_current_qualification_pending": false,
+  "native_rectangles_exact": true,
+  "native_water_cells": 15236,
+  "native_water_surface_width": 362,
+  "native_workers": 2,
+  "no_route_claim": true,
+  "passed": true,
+  "rear_base_exact_to_source": true,
+  "rear_reopen_exact": true,
+  "rear_sha256": {
+    "background": "c092e4ef819a08fa251b5b793d97a84a1ea89012aa1fc35ef55fc89ad9eb4307",
+    "effects": "35af8c38cc17637f0b0a117121817b0af459572114e854de8497dba73b4d9a9e",
+    "scripted": "e509f80fad6808afc1e2e88fd71ffacab17b98c808c8e16bcec50d7f7d8b8b12"
+  },
+  "rectangles": {
+    "background": 3598,
+    "effects": 184,
+    "scripted": 24949
+  },
+  "renderer": "headless",
+  "runtime_source": "1a0cf79f7e2fdfb38128436b532822f3336f4812",
+  "source_raw_sha256": "57ce854d110d6c2dffc5ca6fad57184ee7c266914fe6c35e975d2655fce3f0de"
+}

@@ -1,0 +1,22 @@
+{
+  "source_commit": "1a0cf79f7e2fdfb38128436b532822f3336f4812",
+  "source_tree": "cba1b4f581a9a37ec81a638c4568fbc01d9768ee",
+  "run": 53200966212,
+  "native_artifact": 18424814457,
+  "native_artifact_sha256": "8cbed452b40d06b42a27dffe1862ffac463a0db999212dbe58f230a3e826cb89",
+  "candidate_dll_sha256": "33043257eca25098379dae2a20bd54abdb7b3af12e8ee73955129ae49078c017",
+  "lfs_artifact": 18426460659,
+  "lfs_artifact_sha256": "0aeaf343d661e2da4ec8fa20afba8c4dbe1a27476cc38b2b4e54ac3d0ba123a3",
+  "rapier_dll_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "engine": {
+    "Godot_v4.7-stable_win64.exe": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "Godot_v4.7-stable_win64_console.exe": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c"
+  },
+  "godot_tracked_count": 3080,
+  "exact_raw_files": 2957,
+  "normalized_crlf_files": 121,
+  "verified_runtime_lfs_objects": 1,
+  "native_candidate_overlay_preimage_blob": "6aede8ef1fba7806a4613ddbd555100f91d257c4",
+  "source_inputs_manifest_sha256": "7880ee9c85336b5cbe3b450b9607f24e6f6e957eac3c684f4a7994d112f32d99",
+  "root_source_immutable_donor": true
+}

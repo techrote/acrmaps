@@ -3604,6 +3604,30 @@
         {
           "path": "maps/ACR-0045/R01/palette-diagnostic.png",
           "label": "R01 - Unlit authored-palette diagnostic (NOT native capture)"
+        },
+        {
+          "path": "maps/ACR-0045/R01/witness-current-r01.gd",
+          "label": "R01 current - exact admitted native witness"
+        },
+        {
+          "path": "maps/ACR-0045/R01/receipt-current-headless.json",
+          "label": "R01 current - actual admitted save/reopen receipt"
+        },
+        {
+          "path": "maps/ACR-0045/R01/native-current-headless.log",
+          "label": "R01 current - actual headless native pass log"
+        },
+        {
+          "path": "maps/ACR-0045/R01/runtime-current-identity.json",
+          "label": "R01 current - verified source/runtime/CI identity"
+        },
+        {
+          "path": "maps/ACR-0045/R01/runtime-current-candidate-provenance.json",
+          "label": "R01 current - exact CI native candidate provenance"
+        },
+        {
+          "path": "maps/ACR-0045/R01/setup-Carmine_Fold_R01-current.zip",
+          "label": "R01 current - ordinary editable named Workbench save"
         }
       ]
     },
