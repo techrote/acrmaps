@@ -3751,6 +3751,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0052 The Noctilucent Vault - Hanging Cloudwood.png",
       "work": []
+    },
+    {
+      "id": "ACR-0053",
+      "title": "The Oblique Barrens · Saffron Bladeleaf Forest",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "saffron bladeleaf",
+        "inclined shale fins",
+        "gold forest",
+        "diagonal strata",
+        "cloudbreak sunlight",
+        "map-scale rock silhouettes"
+      ],
+      "description": "Three immense naturally inclined dark shale fins frame gold bladeleaf groves in fissures and along sloping strata. Cloudbreak sunlight makes the contrasting rock and tiny plant silhouettes legible against distant forested uplands. Dramatic broad-scale topography and natural materials, no built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0053.png",
+      "thumbnail": "thumbs/ACR-0053.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2743084,
+      "sha256": "54924be690c5dd948b583621c5850d1be0db1554f7730c7790f406f3149be703",
+      "prompt": "prompts/ACR-0053.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0053 The Oblique Barrens - Saffron Bladeleaf Forest.png",
+      "work": []
     }
   ]
 };
