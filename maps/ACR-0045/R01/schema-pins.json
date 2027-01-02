@@ -1,0 +1,37 @@
+{
+  "current_admitted_source": "1a0cf79f7e2fdfb38128436b532822f3336f4812",
+  "ancestor_runtime_source": "122e011916072f9d6ba2db3342da888a02a69f45",
+  "ancestor_is_admitted_ancestor": true,
+  "paths": {
+    "godot/scripts/workbench_exemplar_maps.gd": {
+      "ancestor": "8a494bb90a2041227cc09eac5d3dd3b4ce7395ab",
+      "current": "6c4b9f258e81f5f3889cfbd0f815d6fd2d7a79b9"
+    },
+    "godot/scripts/workbench_material_baseline.gd": {
+      "ancestor": "5f767700b14af637cdb63e39afca6f98bc4c5503",
+      "current": "5f767700b14af637cdb63e39afca6f98bc4c5503"
+    },
+    "godot/scripts/workbench_generated_map.gd": {
+      "ancestor": "4727a5d2c3bd79fea36bebf4c208520f7eddab65",
+      "current": "4727a5d2c3bd79fea36bebf4c208520f7eddab65"
+    },
+    "godot/scripts/depth/workbench_layer_document.gd": {
+      "ancestor": "f8332ff32cc25e9d20950cbb9241ccf68377a670",
+      "current": "ced0629a0041b774ce0d932a4fb755adb351832a"
+    },
+    "godot/scripts/workbench_setup.gd": {
+      "ancestor": "864bd6da3cac8a19179b9cf81fccef3ac53b93af",
+      "current": "48dfa5ad50158b92d7c29e10fe5bf1d0e7a7224c"
+    },
+    "godot/scripts/material_finish.gd": {
+      "ancestor": "6ddbadd9584d448a99515866c1ebd4a421011fbc",
+      "current": "6ddbadd9584d448a99515866c1ebd4a421011fbc"
+    }
+  },
+  "ancestor_runtime_sha256": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447",
+  "ancestor_godot_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+  "ancestor_rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "concept_raw_sha256_verified": "4ed792bd624a237e5b72930d97112c0297741842f75aae229ff7c3eb0b220e48",
+  "concept_bytes": 3329802,
+  "current_native_pending": true
+}

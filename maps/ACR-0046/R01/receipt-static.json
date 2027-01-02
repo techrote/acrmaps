@@ -1,0 +1,81 @@
+{
+  "reference_sha256": "560d4836e803086fff23b903dfa2531fbd4588219eedcd183f0ecf4e2dc63278",
+  "reference_git_blob": "58d1012d6860d4434d387c15b9aeceb9d512620e",
+  "native_raw_sha256": "d207d576c2f6662a6c3b1291471d983d9c33e952f326a83d5f3670e950f3711f",
+  "extent": [
+    2048,
+    1024
+  ],
+  "rectangles": {
+    "background": 26876,
+    "scripted": 7304,
+    "effects": 186
+  },
+  "play_cells": {
+    "0": 1132248,
+    "99": 142132,
+    "196654": 16556,
+    "720942": 36096,
+    "38": 254780,
+    "1048616": 125088,
+    "100": 270832,
+    "1114152": 17396,
+    "201": 30608,
+    "49": 5876,
+    "202": 46364,
+    "3": 13124,
+    "24": 6052
+  },
+  "anchored_solid_cells": 945728,
+  "isolated_construction_removed": 8,
+  "wet_pockets": [
+    {
+      "range": [
+        512,
+        708
+      ],
+      "level": 557,
+      "material": 3,
+      "cells": 6616,
+      "reachable_void_or_liquid_below_level": 6616,
+      "no_outer_edge_below_level": true
+    },
+    {
+      "range": [
+        821,
+        1037
+      ],
+      "level": 568,
+      "material": 24,
+      "cells": 5160,
+      "reachable_void_or_liquid_below_level": 5160,
+      "no_outer_edge_below_level": true
+    },
+    {
+      "range": [
+        1168,
+        1370
+      ],
+      "level": 579,
+      "material": 3,
+      "cells": 6508,
+      "reachable_void_or_liquid_below_level": 6508,
+      "no_outer_edge_below_level": true
+    },
+    {
+      "range": [
+        1495,
+        1660
+      ],
+      "level": 574,
+      "material": 24,
+      "cells": 892,
+      "reachable_void_or_liquid_below_level": 896,
+      "no_outer_edge_below_level": true
+    }
+  ],
+  "lights": 8,
+  "cavities_authored": 19,
+  "concept_pixels_sampled": 0,
+  "no_route_claim": true
+}

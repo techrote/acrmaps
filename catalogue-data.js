@@ -3551,7 +3551,7 @@ window.ACR_CATALOGUE = {
         "map-scale topography"
       ],
       "description": "Sweeping folded carmine and violet slate slopes descend into a broad freshwater hollow, rising to pale mineral tors on the right. Hundreds of wind-shaped blue-green crowns, rust-red fern beds, moss and fine cascades suggest an immense continuous landscape. Layered cloud-covered highland forest background and natural cavities; no manufactured platforms, people or text.",
-      "stage": "reference",
+      "stage": "wip",
       "image": "art/ACR-0045.png",
       "thumbnail": "thumbs/ACR-0045.webp",
       "width": 1774,
@@ -3561,7 +3561,52 @@ window.ACR_CATALOGUE = {
       "prompt": "prompts/ACR-0045.json",
       "reference_ids": [],
       "source_filename": "ACR-0045 The Carmine Fold - Windcarved Groves.png",
-      "work": []
+      "work": [
+        {
+          "path": "maps/ACR-0045/R01/README.md",
+          "label": "R01 - Original folded valley design and compatibility scope"
+        },
+        {
+          "path": "maps/ACR-0045/R01/make-r01.py",
+          "label": "R01 - Reproducible original native authoring"
+        },
+        {
+          "path": "maps/ACR-0045/R01/sheet-carmine-fold-r01.json",
+          "label": "R01 - Editable layered native recipe"
+        },
+        {
+          "path": "maps/ACR-0045/R01/sheet-carmine-fold-r01.play",
+          "label": "R01 - Native compressed Play plane"
+        },
+        {
+          "path": "maps/ACR-0045/R01/receipt-static.json",
+          "label": "R01 - Authoring receipt and current schema identity"
+        },
+        {
+          "path": "maps/ACR-0045/R01/schema-pins.json",
+          "label": "R01 - Admitted source and ancestor runtime exact identity"
+        },
+        {
+          "path": "maps/ACR-0045/R01/witness-r01.gd",
+          "label": "R01 - Native compatibility witness"
+        },
+        {
+          "path": "maps/ACR-0045/R01/receipt-ancestor-headless.json",
+          "label": "R01 - Actual admitted-ancestor native save/reopen receipt"
+        },
+        {
+          "path": "maps/ACR-0045/R01/native-ancestor-headless.log",
+          "label": "R01 - Native compatibility pass log"
+        },
+        {
+          "path": "maps/ACR-0045/R01/setup-Carmine_Fold_R01-ancestor.zip",
+          "label": "R01 - Ordinary editable native save (admitted ancestor; current pending)"
+        },
+        {
+          "path": "maps/ACR-0045/R01/palette-diagnostic.png",
+          "label": "R01 - Unlit authored-palette diagnostic (NOT native capture)"
+        }
+      ]
     },
     {
       "id": "ACR-0046",
@@ -3578,7 +3623,7 @@ window.ACR_CATALOGUE = {
         "map-scale topography"
       ],
       "description": "A broad moonlit indigo alien woodland spans eroded pale limestone shelves, dark raised peat hummocks and turquoise seep channels. The exposed root-rich lower cross-section reveals branching natural cavities, mineral strata and tiny blue fungi; distant clouded forest layers separate the natural foreground. No manufactured structures, people or text.",
-      "stage": "reference",
+      "stage": "wip",
       "image": "art/ACR-0046.png",
       "thumbnail": "thumbs/ACR-0046.webp",
       "width": 1774,
@@ -3588,7 +3633,56 @@ window.ACR_CATALOGUE = {
       "prompt": "prompts/ACR-0046.json",
       "reference_ids": [],
       "source_filename": "ACR-0046 The Moonbrine Shelf - Indigo Halophyte Forest.png",
-      "work": []
+      "work": [
+        {
+          "path": "maps/ACR-0046/R01/README.md",
+          "label": "Moonbrine R01 - Editable mineral woodland, release limits and evidence"
+        },
+        {
+          "path": "maps/ACR-0046/R01/make-r01.py",
+          "label": "Moonbrine R01 - Reproducible organic polygon and branching-ribbon authoring"
+        },
+        {
+          "path": "maps/ACR-0046/R01/sheet-moonbrine-shelf-r01.json",
+          "label": "Moonbrine R01 - Native editable 4-layer recipe and 8 lights"
+        },
+        {
+          "path": "maps/ACR-0046/R01/sheet-moonbrine-shelf-r01.play",
+          "label": "Moonbrine R01 - Exact compressed native Play plane"
+        },
+        {
+          "path": "maps/ACR-0046/R01/receipt-static.json",
+          "label": "Moonbrine R01 - Authored extent, physical geometry and seep pockets"
+        },
+        {
+          "path": "maps/ACR-0046/R01/pack-r01.py",
+          "label": "Moonbrine R01 - Independent cell-scale geometry and deterministic package verification"
+        },
+        {
+          "path": "maps/ACR-0046/R01/receipt-geometry.json",
+          "label": "Moonbrine R01 - Independent solid anchoring and connected liquid pockets"
+        },
+        {
+          "path": "maps/ACR-0046/R01/witness-r01.gd",
+          "label": "Moonbrine R01 - Native ordinary named save/reopen witness"
+        },
+        {
+          "path": "maps/ACR-0046/R01/receipt-headless.json",
+          "label": "Moonbrine R01 - Exact headless native retained-runtime proof"
+        },
+        {
+          "path": "maps/ACR-0046/R01/native-headless.log",
+          "label": "Moonbrine R01 - Actual Rapier2D CPU-native log"
+        },
+        {
+          "path": "maps/ACR-0046/R01/setup-Moonbrine_Shelf_R01.zip",
+          "label": "Moonbrine R01 - Ordinary editable Workbench native save"
+        },
+        {
+          "path": "maps/ACR-0046/R01/palette-diagnostic.png",
+          "label": "Moonbrine R01 - Unlit native-palette diagnostic (not Vulkan)"
+        }
+      ]
     },
     {
       "id": "ACR-0047",

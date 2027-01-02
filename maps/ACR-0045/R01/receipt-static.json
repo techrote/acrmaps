@@ -1,0 +1,43 @@
+{
+  "reference_sha256": "4ed792bd624a237e5b72930d97112c0297741842f75aae229ff7c3eb0b220e48",
+  "admitted_schema_commit": "1a0cf79f7e2fdfb38128436b532822f3336f4812",
+  "native_raw_sha256": "57ce854d110d6c2dffc5ca6fad57184ee7c266914fe6c35e975d2655fce3f0de",
+  "extent": [
+    2048,
+    1024
+  ],
+  "rectangles": {
+    "background": 3598,
+    "scripted": 24949,
+    "effects": 184
+  },
+  "play_cells": {
+    "0": 1537124,
+    "38": 22652,
+    "1179688": 19412,
+    "98": 4380,
+    "204": 273312,
+    "1441889": 5312,
+    "1048616": 57228,
+    "1572961": 1296,
+    "1114152": 60304,
+    "49": 100896,
+    "3": 15236
+  },
+  "lights": 6,
+  "concept_pixels_sampled": 0,
+  "water_surface_y": 912,
+  "water_cell_count": 15236,
+  "water_surface_width": 362,
+  "water_bounds": [
+    888,
+    1249,
+    912,
+    965
+  ],
+  "rear_crowns": 136,
+  "front_crowns": 68,
+  "authoring_method": "original deterministic curved terrain, cropped folded strata, tapered branches, independent editable native planes",
+  "no_route_claim": true,
+  "native_current_qualification_pending": true
+}

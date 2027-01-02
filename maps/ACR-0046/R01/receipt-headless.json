@@ -1,0 +1,25 @@
+{
+  "actors": 0,
+  "actual_steps": 0,
+  "full_native_bytes": 6291456,
+  "full_play_reopen_exact": true,
+  "lights": 8,
+  "native_rectangles_exact": true,
+  "native_workers": 2,
+  "no_route_claim": true,
+  "passed": true,
+  "rear_base_exact_to_source": true,
+  "rear_reopen_exact": true,
+  "rear_sha256": {
+    "background": "c8628f7e2705f16f644bc36251941966152b0dbf91bec827a056c76df46ffe61",
+    "effects": "80fce4e748482406517ddcbbc4850cb34f5032fd59ef4b96db1e34178c2d461e",
+    "scripted": "5e6ef068fcb61ebfe4d9bf941ae0092a0d8ab8d727be09a1feb2d9630c386266"
+  },
+  "rectangles": {
+    "background": 26876,
+    "effects": 186,
+    "scripted": 7304
+  },
+  "renderer": "headless",
+  "source_raw_sha256": "d207d576c2f6662a6c3b1291471d983d9c33e952f326a83d5f3670e950f3711f"
+}

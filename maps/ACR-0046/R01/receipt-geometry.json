@@ -1,0 +1,73 @@
+{
+  "extent": [
+    2048,
+    1024
+  ],
+  "actual_raw_sha256": "d207d576c2f6662a6c3b1291471d983d9c33e952f326a83d5f3670e950f3711f",
+  "bottom_anchored_solid_cells": 945728,
+  "isolated_solid_cells": 0,
+  "no_sand": true,
+  "liquid_pockets_independent_cell_scale": [
+    {
+      "range": [
+        512,
+        708
+      ],
+      "actual_waterline": 556,
+      "material": 3,
+      "connected_liquid_cells": 6616,
+      "reachable_cells_below_line": 6616,
+      "outer_side_or_bottom_reachable": false
+    },
+    {
+      "range": [
+        821,
+        1037
+      ],
+      "actual_waterline": 568,
+      "material": 24,
+      "connected_liquid_cells": 5160,
+      "reachable_cells_below_line": 5160,
+      "outer_side_or_bottom_reachable": false
+    },
+    {
+      "range": [
+        1168,
+        1370
+      ],
+      "actual_waterline": 578,
+      "material": 3,
+      "connected_liquid_cells": 6508,
+      "reachable_cells_below_line": 6508,
+      "outer_side_or_bottom_reachable": false
+    },
+    {
+      "range": [
+        1495,
+        1660
+      ],
+      "actual_waterline": 574,
+      "material": 24,
+      "connected_liquid_cells": 892,
+      "reachable_cells_below_line": 896,
+      "outer_side_or_bottom_reachable": false
+    }
+  ],
+  "literal_raster_embedded": false,
+  "actual_simulation_steps": 0,
+  "reproducible_byte_exact": {
+    "sheet-moonbrine-shelf-r01.json": "d288355b6979fa4563afdee9989a9564829577685a9296018122fdebcec172fc",
+    "sheet-moonbrine-shelf-r01.play": "3216aa2b667c5310abc9a1d4e47d06604708279d071bda2a2dc54d10ee135af7",
+    "palette-diagnostic.png": "df1bc6c40aad95847c5dcb78b55b2a7c41d583791b790ec8fa657f4fb66de26d",
+    "receipt-static.json": "53c23757f997dd80f4e1ce32648ffd716579abc4dc7dab0f9594638ce17d0e03"
+  },
+  "current_main_source_contract": {
+    "material_finish_blob": "6ddbadd9584d448a99515866c1ebd4a421011fbc",
+    "baseline_blob": "5f767700b14af637cdb63e39afca6f98bc4c5503",
+    "layer_document_blob": "ced0629a0041b774ce0d932a4fb755adb351832a",
+    "exemplar_blob": "6c4b9f258e81f5f3889cfbd0f815d6fd2d7a79b9",
+    "retained_layer_document_blob": "f8332ff32cc25e9d20950cbb9241ccf68377a670",
+    "retained_exemplar_blob": "bf9eff126a60b690603beb56386cba1e7c370ea6",
+    "current_main_contract_audit": "Current main accepts Strata legacy v1, v2 Classic, optional optical v3; same max32768 rectangles, extent multiple64, total layout writes cap16M; baseline and finish blobs exact match retained runtime; Maps.make retains extent, planes, actors, route, presentation lights/depth/fog/parallax. No v3 optics used, no #1101. Exact current native runtime not executed."
+  }
+}
