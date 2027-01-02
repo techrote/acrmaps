@@ -3643,6 +3643,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0048 The Frostweave Expanse - Glacial Needlewood.png",
       "work": []
+    },
+    {
+      "id": "ACR-0049",
+      "title": "The Viridian Loom · Ribbonfern Wilds",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "ribbonfern forest",
+        "chartreuse fronds",
+        "horsetail groves",
+        "violet leaf litter",
+        "root cross-section",
+        "organic canopy"
+      ],
+      "description": "A rich close-to-mid-scale orthographic ribbonfern forest of lime green curved fronds and slender horsetail stems, vivid turquoise distant silhouettes, violet litter, copper-red blossoms and intricate root cross-section. Strong organic silhouettes and distinct canopy brush inspiration; no built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0049.png",
+      "thumbnail": "thumbs/ACR-0049.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3599248,
+      "sha256": "6bb3d430a7b3c65481284f18221033075e2565c3b557274985f6ee3f9bc30b64",
+      "prompt": "prompts/ACR-0049.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0049 The Viridian Loom - Ribbonfern Wilds.png",
+      "work": []
     }
   ]
 };
