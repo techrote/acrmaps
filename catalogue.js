@@ -3724,6 +3724,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0051 The Argent Mounds - Pearlspore Woodland.png",
       "work": []
+    },
+    {
+      "id": "ACR-0052",
+      "title": "The Noctilucent Vault · Hanging Cloudwood",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "hanging cloudwood",
+        "inverted canopy",
+        "subterranean forest",
+        "teal bioluminescence",
+        "lime groves",
+        "layered slate"
+      ],
+      "description": "A vast double-canopy cavern woodland with turquoise hanging colonies opposite miniature lime-green forest groves, a luminous river and mineral-veined slate ceiling and floor. Broad foreground cutaway and atmospheric layered depth; no built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0052.png",
+      "thumbnail": "thumbs/ACR-0052.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2884040,
+      "sha256": "cbc145fbed2e2e6bec30b22e83272aa1ef12705953f5745c92abecec1ba15aef",
+      "prompt": "prompts/ACR-0052.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0052 The Noctilucent Vault - Hanging Cloudwood.png",
+      "work": []
     }
   ]
 };
