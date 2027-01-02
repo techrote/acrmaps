@@ -3588,6 +3588,33 @@
       "reference_ids": [],
       "source_filename": "ACR-0046 The Moonbrine Shelf - Indigo Halophyte Forest.png",
       "work": []
+    },
+    {
+      "id": "ACR-0047",
+      "title": "The Emberglass Divide · Highland Cinderleaf",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "cinderleaf highlands",
+        "orange jade woodland",
+        "volcanic ridges",
+        "exposed roots",
+        "golden backlight",
+        "map-scale topography"
+      ],
+      "description": "An orange and jade alien highland woodland covers a continuous dark igneous ridge, with an asymmetric central buttress, exposed root systems and a broad saddle. Golden sunbeams contrast against cooler distant cloud forests; the strong natural side-on silhouette is suited to future map authoring. No built platforms, people or text.",
+      "stage": "reference",
+      "image": "art/ACR-0047.png",
+      "thumbnail": "thumbs/ACR-0047.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3144899,
+      "sha256": "b01b10dad369030aa2cde39da429d85abf148de1e58464057ba2d088a113f10c",
+      "prompt": "prompts/ACR-0047.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0047 The Emberglass Divide - Highland Cinderleaf.png",
+      "work": []
     }
   ]
 }
