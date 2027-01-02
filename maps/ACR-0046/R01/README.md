@@ -10,3 +10,8 @@ Retained compatible admitted Deckwalker III runtime de8cf55b6b2c, Godot4.7 / Rap
 
 Run python make-r01.py to reproduce ordering and compressed source. pack-r01.py independently verifies full native cell-scale physical anchoring and liquid pocket topology, recipe extents/limits, deterministic byte output and corresponding retained-runtime proof. The compressed setup JSON is an ordinary editable Workbench save. Headless witness expects own isolated profile with recipe directory and output directory after Godot's user argument separator. No engine modifications.
 
+
+
+## R01 current admitted runtime qualification (subsequent)
+
+On 2 January 2027, the exact same archived construction passed ordinary native headless load, named save and reopen on admitted CyberSand main `1a0cf79f7e2fdfb38128436b532822f3336f4812` (tree `cba1b4f581a9a37ec81a638c4568fbc01d9768ee`). All 6,291,456 Play bytes, all three rear source/reopen planes and 26,876/7,304/186 rectangle records, eight lights and zero actors/steps matched. The ordinary named save JSON was byte-identical to the earlier ancestor-qualified R01 save (`39ed0d37658dd2298ae0e946d3b222e9f6bd5fd3d2ec30646800477c2199cb95`). No geometry or recipe changed. See the current-runtime identity, receipt and editable save appended in this directory. Actual native Vulkan and simulation/play remain pending.

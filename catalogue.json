@@ -3704,6 +3704,22 @@
         {
           "path": "maps/ACR-0046/R01/palette-diagnostic.png",
           "label": "Moonbrine R01 - Unlit native-palette diagnostic (not Vulkan)"
+        },
+        {
+          "path": "maps/ACR-0046/R01/runtime-identity-current-1a0cf79f.json",
+          "label": "Moonbrine R01 - Exact admitted main native runtime and CI provenance"
+        },
+        {
+          "path": "maps/ACR-0046/R01/receipt-headless-current-1a0cf79f.json",
+          "label": "Moonbrine R01 - Current main ordinary native save/reopen qualification"
+        },
+        {
+          "path": "maps/ACR-0046/R01/native-headless-current-1a0cf79f.log",
+          "label": "Moonbrine R01 - Current main actual native headless log"
+        },
+        {
+          "path": "maps/ACR-0046/R01/setup-Moonbrine_Shelf_R01-current-1a0cf79f.zip",
+          "label": "Moonbrine R01 - Exact current main editable named Workbench save"
         }
       ]
     },

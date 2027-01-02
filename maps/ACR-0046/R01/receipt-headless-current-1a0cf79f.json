@@ -1,0 +1,51 @@
+{
+  "repository": "techrote/acrmaps",
+  "archive_commit": "c9674e9b54ae1b52879c9077326f474b580181b7",
+  "revision": "R01",
+  "source_recipe_blob": "839abe6dd78cf30b11d77ebd827a8e5e0c1af002",
+  "compressed_play_blob": "f1455ab6caf6f6558a7dbef12ffeaf8e61a06cd9",
+  "archived_exact_witness_blob": "a5681113e9d122169ebe705472c76f6cbb3f5449",
+  "runtime_source_commit": "1a0cf79f7e2fdfb38128436b532822f3336f4812",
+  "runtime_source_tree": "cba1b4f581a9a37ec81a638c4568fbc01d9768ee",
+  "native_candidate_overlay_sha256": "33043257eca25098379dae2a20bd54abdb7b3af12e8ee73955129ae49078c017",
+  "source_ci_run": 53200966212,
+  "native_artifact_id": 18424814457,
+  "actual_native_process_exit": 0,
+  "ordinary_current_main_load_save_reopen": {
+    "actors": 0,
+    "actual_steps": 0,
+    "full_native_bytes": 6291456,
+    "full_play_reopen_exact": true,
+    "lights": 8,
+    "native_rectangles_exact": true,
+    "native_workers": 2,
+    "no_route_claim": true,
+    "passed": true,
+    "rear_base_exact_to_source": true,
+    "rear_reopen_exact": true,
+    "rear_sha256": {
+      "background": "c8628f7e2705f16f644bc36251941966152b0dbf91bec827a056c76df46ffe61",
+      "effects": "80fce4e748482406517ddcbbc4850cb34f5032fd59ef4b96db1e34178c2d461e",
+      "scripted": "5e6ef068fcb61ebfe4d9bf941ae0092a0d8ab8d727be09a1feb2d9630c386266"
+    },
+    "rectangles": {
+      "background": 26876,
+      "effects": 186,
+      "scripted": 7304
+    },
+    "renderer": "headless",
+    "source_raw_sha256": "d207d576c2f6662a6c3b1291471d983d9c33e952f326a83d5f3670e950f3711f"
+  },
+  "ordinary_current_save_bytes": 7026521,
+  "ordinary_current_save_sha256": "39ed0d37658dd2298ae0e946d3b222e9f6bd5fd3d2ec30646800477c2199cb95",
+  "ordinary_current_save_byte_exact_to_archived_ancestor": true,
+  "current_native_receipt_exact_to_prior_native_receipt": true,
+  "zip_bytes": 211054,
+  "zip_sha256": "6352a49a71e4aaf31db7bad9410e5aa3c255c6cc031b9666d0658065377a1122",
+  "native_log_sha256": "be3f6bf0b41cf97a80f14a35f72ef747a52ebe17fefc1db734fa0e71dfce301b",
+  "runtime_identity_sha256": "54e17299c7787260a2abe339ce3bae2bd3109ced8105965e6c354b40523c065b",
+  "no_geometry_or_recipe_change": true,
+  "graphical_vulkan_pending": true,
+  "no_new_simulation_or_traversal_claim": true,
+  "current_main_verified_identical_at_check": true
+}
