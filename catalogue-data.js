@@ -3899,6 +3899,33 @@ window.ACR_CATALOGUE = {
       "reference_ids": [],
       "source_filename": "ACR-0054 The Latticed Estuary - Glassroot Mangrove.png",
       "work": []
+    },
+    {
+      "id": "ACR-0055",
+      "title": "The Coppersteppe · Veilgrass Forest",
+      "category": "Alien biome",
+      "batch": "Organic Biomes",
+      "date": "2027-01-02",
+      "tags": [
+        "copper veilgrass",
+        "alien steppe",
+        "silver filament fronds",
+        "violet bedrock",
+        "lateral mineral seams",
+        "warm sunset"
+      ],
+      "description": "A broad copper-red veilgrass plateau under amber clouds, with blue-violet fan plants and delicate pale fronds at distant woodland scale. Dark plum bedrock is exposed in a shallow natural side-section with irregular mineral seams and tiny rooted clusters. Atmospheric upper landscape has perspective, while the lower cross-section is legible side-on.",
+      "stage": "reference",
+      "image": "art/ACR-0055.png",
+      "thumbnail": "thumbs/ACR-0055.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3013846,
+      "sha256": "7edc3e3e38a8422e13da181ad8af89980985252bfee08e565965e9dd2d8b3a3f",
+      "prompt": "prompts/ACR-0055.json",
+      "reference_ids": [],
+      "source_filename": "ACR-0055 The Coppersteppe - Veilgrass Forest.png",
+      "work": []
     }
   ]
 };
